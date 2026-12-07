@@ -1,0 +1,2186 @@
+{
+  "full": {
+    "mode": "full",
+    "with_history": true,
+    "turns": 16,
+    "joint_correct": 15,
+    "answer_correct": 15,
+    "reference_correct": 15,
+    "recall_correct": 14,
+    "recall_total": 14,
+    "median_seconds": 8.791,
+    "by_kind": {
+      "visual": {
+        "correct": 9,
+        "total": 10
+      },
+      "audio": {
+        "correct": 3,
+        "total": 3
+      },
+      "unsupported": {
+        "correct": 2,
+        "total": 2
+      },
+      "both": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "results": [
+      {
+        "dialogue": "dock-followup",
+        "turn": 1,
+        "question": "Dock D4 擴充座第一步連接主機時，用的是哪種連接埠？",
+        "terms": [
+          [
+            "USB-C",
+            "USB C",
+            "Type-C"
+          ]
+        ],
+        "reference": "dock-01",
+        "kind": "visual",
+        "answer": "USB-C",
+        "references": [
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.83673,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.83673,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"USB-C\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 10.998,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "dock-followup",
+        "turn": 2,
+        "question": "插上螢幕線後，旁白說要等幾秒？",
+        "terms": [
+          [
+            "5秒",
+            "五秒"
+          ]
+        ],
+        "reference": "dock-02",
+        "kind": "audio",
+        "answer": "5秒鐘",
+        "references": [
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.84303,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.84303,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          },
+          {
+            "id": "dock-03",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/dock-03-2.jpg",
+            "score": 0.64548,
+            "transcript": "卻認設定前,請把螢幕接換為延伸模式。",
+            "caption": "被選取的按鈕：Check resolution\n右側面板顯示的欄位與值：Resolution\n欄位值：2560 × 1440\n顯示項目：解析度"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"5秒鐘\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 0.607,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "dock-followup",
+        "turn": 3,
+        "question": "最後畫面上顯示的解析度是多少？",
+        "terms": [
+          [
+            "2560"
+          ],
+          [
+            "1440"
+          ]
+        ],
+        "reference": "dock-03",
+        "kind": "visual",
+        "answer": "2560 × 1440",
+        "references": [
+          {
+            "id": "dock-03",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/dock-03-2.jpg",
+            "score": 0.71401,
+            "transcript": "卻認設定前,請把螢幕接換為延伸模式。",
+            "caption": "被選取的按鈕：Check resolution\n右側面板顯示的欄位與值：Resolution\n欄位值：2560 × 1440\n顯示項目：解析度"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-03",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/dock-03-2.jpg",
+            "score": 0.71401,
+            "transcript": "卻認設定前,請把螢幕接換為延伸模式。",
+            "caption": "被選取的按鈕：Check resolution\n右側面板顯示的欄位與值：Resolution\n欄位值：2560 × 1440\n顯示項目：解析度"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"2560 × 1440\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 11.589,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "dock-followup",
+        "turn": 4,
+        "question": "這個產品的保固有幾年？",
+        "terms": [],
+        "reference": null,
+        "kind": "unsupported",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [
+          {
+            "id": "dock-03",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/dock-03-2.jpg",
+            "score": 0.40691,
+            "transcript": "卻認設定前,請把螢幕接換為延伸模式。",
+            "caption": "被選取的按鈕：Check resolution\n右側面板顯示的欄位與值：Resolution\n欄位值：2560 × 1440\n顯示項目：解析度"
+          },
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.39999,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "{\"answer\":\"證據不足\",\"refs\":[],\"insufficient\":true}",
+        "latency_s": 11.199,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": null,
+        "joint": true
+      },
+      {
+        "dialogue": "keyboard-followup",
+        "turn": 1,
+        "question": "Key Mini 鍵盤示範選的是第幾個藍牙頻道？",
+        "terms": [
+          [
+            "CH2",
+            "頻道2",
+            "第2",
+            "第二",
+            "2號",
+            "通道2"
+          ]
+        ],
+        "reference": "keyboard-01",
+        "kind": "both",
+        "answer": "CH 2",
+        "references": [
+          {
+            "id": "keyboard-01",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/keyboard-01-2.jpg",
+            "score": 0.92234,
+            "transcript": "這次是飯食用第二組藍牙頻道。",
+            "caption": "被選取的按鈕：Select channel\n右側面板顯示的欄位與值：Bluetooth channel, CH 2\n顯示項目：藍牙頻道"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-01",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/keyboard-01-2.jpg",
+            "score": 0.92234,
+            "transcript": "這次是飯食用第二組藍牙頻道。",
+            "caption": "被選取的按鈕：Select channel\n右側面板顯示的欄位與值：Bluetooth channel, CH 2\n顯示項目：藍牙頻道"
+          },
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.60356,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "```json\n{\"answer\":\"CH 2\",\"refs\":[1],\"insufficient\":false}\n```",
+        "latency_s": 11.496,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "keyboard-followup",
+        "turn": 2,
+        "question": "旁白說配對鍵要長按多久？",
+        "terms": [
+          [
+            "3秒",
+            "三秒"
+          ]
+        ],
+        "reference": "keyboard-02",
+        "kind": "audio",
+        "answer": "長按3秒",
+        "references": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.65414,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.65414,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          },
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.51037,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"長按3秒\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 0.634,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "keyboard-followup",
+        "turn": 3,
+        "question": "配對時狀態燈是什麼顏色，有沒有閃爍？",
+        "terms": [
+          [
+            "藍",
+            "blue"
+          ],
+          [
+            "閃",
+            "blink"
+          ]
+        ],
+        "reference": "keyboard-02",
+        "kind": "visual",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.74173,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          },
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.48156,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": true,
+        "valid_json": false,
+        "raw": "{\"answer\":\"藍色/閃爍\",\"refs\":[1]}",
+        "latency_s": 10.074,
+        "mode": "full",
+        "answer_ok": false,
+        "reference_ok": false,
+        "recall": true,
+        "joint": false
+      },
+      {
+        "dialogue": "keyboard-followup",
+        "turn": 4,
+        "question": "最後畫面顯示連線裝置是什麼名稱？",
+        "terms": [
+          [
+            "Key Mini"
+          ]
+        ],
+        "reference": "keyboard-03",
+        "kind": "visual",
+        "answer": "Key Mini",
+        "references": [
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.81405,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.81405,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"Key Mini\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.814,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 1,
+        "question": "Charge C2 行動電源的初始顯示電量是多少？",
+        "terms": [
+          [
+            "75%",
+            "百分之75",
+            "百分之七十五"
+          ]
+        ],
+        "reference": "battery-01",
+        "kind": "visual",
+        "answer": "75%",
+        "references": [
+          {
+            "id": "battery-01",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/battery-01-2.jpg",
+            "score": 0.73095,
+            "transcript": "",
+            "caption": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "battery-01",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/battery-01-2.jpg",
+            "score": 0.73095,
+            "transcript": "",
+            "caption": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+          }
+        ],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"75%\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.831,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 2,
+        "question": "開啟低電流模式後，狀態燈是什麼顏色？",
+        "terms": [
+          [
+            "綠",
+            "green"
+          ]
+        ],
+        "reference": "battery-02",
+        "kind": "visual",
+        "answer": "綠色",
+        "references": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.74576,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.74576,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          },
+          {
+            "id": "battery-01",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/battery-01-2.jpg",
+            "score": 0.47209,
+            "transcript": "",
+            "caption": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+          }
+        ],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "```json\n{\"answer\":\"綠色\",\"refs\":[1],\"insufficient\":false}\n```",
+        "latency_s": 8.805,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 3,
+        "question": "最後接配件用了哪種輸出連接埠？",
+        "terms": [
+          [
+            "USB-A",
+            "USB A",
+            "Type-A"
+          ]
+        ],
+        "reference": "battery-03",
+        "kind": "visual",
+        "answer": "USB-A",
+        "references": [
+          {
+            "id": "battery-03",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/battery-03-2.jpg",
+            "score": 0.80971,
+            "transcript": "",
+            "caption": "被選取的按鈕：Connect accessory\n右側面板顯示的欄位與值：Output port, USB-A\n顯示項目：輸出連接埠"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "battery-03",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/battery-03-2.jpg",
+            "score": 0.80971,
+            "transcript": "",
+            "caption": "被選取的按鈕：Connect accessory\n右側面板顯示的欄位與值：Output port, USB-A\n顯示項目：輸出連接埠"
+          }
+        ],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"USB-A\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.777,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 4,
+        "question": "它目前有多少庫存？",
+        "terms": [],
+        "reference": null,
+        "kind": "unsupported",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [
+          {
+            "id": "battery-01",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/battery-01-2.jpg",
+            "score": 0.45909,
+            "transcript": "",
+            "caption": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+          },
+          {
+            "id": "battery-03",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/battery-03-2.jpg",
+            "score": 0.41676,
+            "transcript": "",
+            "caption": "被選取的按鈕：Connect accessory\n右側面板顯示的欄位與值：Output port, USB-A\n顯示項目：輸出連接埠"
+          }
+        ],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "{\"answer\":\"證據不足\",\"refs\":[],\"insufficient\":true}",
+        "latency_s": 8.693,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": null,
+        "joint": true
+      },
+      {
+        "dialogue": "switch",
+        "turn": 1,
+        "question": "擴充座接螢幕時，畫面右側的 Display output 顯示什麼？",
+        "terms": [
+          [
+            "HDMI2",
+            "HDMI第2",
+            "HDMI二"
+          ]
+        ],
+        "reference": "dock-02",
+        "kind": "visual",
+        "answer": "HDMI 2",
+        "references": [
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.84504,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.84504,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          },
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.62323,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"HDMI 2\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.774,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "switch",
+        "turn": 2,
+        "question": "換到藍牙鍵盤，示範進入配對模式時燈號是什麼顏色？",
+        "terms": [
+          [
+            "藍",
+            "blue"
+          ]
+        ],
+        "reference": "keyboard-02",
+        "kind": "visual",
+        "answer": "藍色",
+        "references": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.83327,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.83327,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          },
+          {
+            "id": "keyboard-01",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/keyboard-01-2.jpg",
+            "score": 0.62789,
+            "transcript": "這次是飯食用第二組藍牙頻道。",
+            "caption": "被選取的按鈕：Select channel\n右側面板顯示的欄位與值：Bluetooth channel, CH 2\n顯示項目：藍牙頻道"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"藍色\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.669,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "switch",
+        "turn": 3,
+        "question": "最後已連上的裝置名稱呢？",
+        "terms": [
+          [
+            "Key Mini"
+          ]
+        ],
+        "reference": "keyboard-03",
+        "kind": "visual",
+        "answer": "Key Mini",
+        "references": [
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.79258,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.79258,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"Key Mini\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.687,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "switch",
+        "turn": 4,
+        "question": "換回擴充座，外接螢幕之前旁白說電源最少幾瓦？",
+        "terms": [
+          [
+            "60W",
+            "60瓦",
+            "六十瓦"
+          ]
+        ],
+        "reference": "dock-01",
+        "kind": "audio",
+        "answer": "60瓦",
+        "references": [
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.79042,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.79042,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          },
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.63886,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"60瓦\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 0.569,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      }
+    ]
+  },
+  "no_history": {
+    "mode": "full",
+    "with_history": false,
+    "turns": 16,
+    "joint_correct": 15,
+    "answer_correct": 15,
+    "reference_correct": 15,
+    "recall_correct": 14,
+    "recall_total": 14,
+    "median_seconds": 8.715,
+    "by_kind": {
+      "visual": {
+        "correct": 9,
+        "total": 10
+      },
+      "audio": {
+        "correct": 3,
+        "total": 3
+      },
+      "unsupported": {
+        "correct": 2,
+        "total": 2
+      },
+      "both": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "results": [
+      {
+        "dialogue": "dock-followup",
+        "turn": 1,
+        "question": "Dock D4 擴充座第一步連接主機時，用的是哪種連接埠？",
+        "terms": [
+          [
+            "USB-C",
+            "USB C",
+            "Type-C"
+          ]
+        ],
+        "reference": "dock-01",
+        "kind": "visual",
+        "answer": "USB-C",
+        "references": [
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.83673,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.83673,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"USB-C\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 10.998,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "dock-followup",
+        "turn": 2,
+        "question": "插上螢幕線後，旁白說要等幾秒？",
+        "terms": [
+          [
+            "5秒",
+            "五秒"
+          ]
+        ],
+        "reference": "dock-02",
+        "kind": "audio",
+        "answer": "5秒",
+        "references": [
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.84303,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.84303,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          },
+          {
+            "id": "dock-03",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/dock-03-2.jpg",
+            "score": 0.64548,
+            "transcript": "卻認設定前,請把螢幕接換為延伸模式。",
+            "caption": "被選取的按鈕：Check resolution\n右側面板顯示的欄位與值：Resolution\n欄位值：2560 × 1440\n顯示項目：解析度"
+          }
+        ],
+        "scope": [],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"5秒\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 0.54,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "dock-followup",
+        "turn": 3,
+        "question": "最後畫面上顯示的解析度是多少？",
+        "terms": [
+          [
+            "2560"
+          ],
+          [
+            "1440"
+          ]
+        ],
+        "reference": "dock-03",
+        "kind": "visual",
+        "answer": "2560 × 1440",
+        "references": [
+          {
+            "id": "dock-03",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/dock-03-2.jpg",
+            "score": 0.71401,
+            "transcript": "卻認設定前,請把螢幕接換為延伸模式。",
+            "caption": "被選取的按鈕：Check resolution\n右側面板顯示的欄位與值：Resolution\n欄位值：2560 × 1440\n顯示項目：解析度"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-03",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/dock-03-2.jpg",
+            "score": 0.71401,
+            "transcript": "卻認設定前,請把螢幕接換為延伸模式。",
+            "caption": "被選取的按鈕：Check resolution\n右側面板顯示的欄位與值：Resolution\n欄位值：2560 × 1440\n顯示項目：解析度"
+          },
+          {
+            "id": "battery-03",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/battery-03-2.jpg",
+            "score": 0.42074,
+            "transcript": "",
+            "caption": "被選取的按鈕：Connect accessory\n右側面板顯示的欄位與值：Output port, USB-A\n顯示項目：輸出連接埠"
+          }
+        ],
+        "scope": [],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"2560 × 1440\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.86,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "dock-followup",
+        "turn": 4,
+        "question": "這個產品的保固有幾年？",
+        "terms": [],
+        "reference": null,
+        "kind": "unsupported",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.42941,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          },
+          {
+            "id": "dock-03",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/dock-03-2.jpg",
+            "score": 0.40691,
+            "transcript": "卻認設定前,請把螢幕接換為延伸模式。",
+            "caption": "被選取的按鈕：Check resolution\n右側面板顯示的欄位與值：Resolution\n欄位值：2560 × 1440\n顯示項目：解析度"
+          }
+        ],
+        "scope": [],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "{\"answer\":\"證據不足\",\"refs\":[],\"insufficient\":true}",
+        "latency_s": 8.6,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": null,
+        "joint": true
+      },
+      {
+        "dialogue": "keyboard-followup",
+        "turn": 1,
+        "question": "Key Mini 鍵盤示範選的是第幾個藍牙頻道？",
+        "terms": [
+          [
+            "CH2",
+            "頻道2",
+            "第2",
+            "第二",
+            "2號",
+            "通道2"
+          ]
+        ],
+        "reference": "keyboard-01",
+        "kind": "both",
+        "answer": "CH 2",
+        "references": [
+          {
+            "id": "keyboard-01",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/keyboard-01-2.jpg",
+            "score": 0.92234,
+            "transcript": "這次是飯食用第二組藍牙頻道。",
+            "caption": "被選取的按鈕：Select channel\n右側面板顯示的欄位與值：Bluetooth channel, CH 2\n顯示項目：藍牙頻道"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-01",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/keyboard-01-2.jpg",
+            "score": 0.92234,
+            "transcript": "這次是飯食用第二組藍牙頻道。",
+            "caption": "被選取的按鈕：Select channel\n右側面板顯示的欄位與值：Bluetooth channel, CH 2\n顯示項目：藍牙頻道"
+          },
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.60356,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "```json\n{\"answer\":\"CH 2\",\"refs\":[1],\"insufficient\":false}\n```",
+        "latency_s": 11.496,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "keyboard-followup",
+        "turn": 2,
+        "question": "旁白說配對鍵要長按多久？",
+        "terms": [
+          [
+            "3秒",
+            "三秒"
+          ]
+        ],
+        "reference": "keyboard-02",
+        "kind": "audio",
+        "answer": "長按3秒",
+        "references": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.65414,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.65414,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          },
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.52671,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          }
+        ],
+        "scope": [],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"長按3秒\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 0.598,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "keyboard-followup",
+        "turn": 3,
+        "question": "配對時狀態燈是什麼顏色，有沒有閃爍？",
+        "terms": [
+          [
+            "藍",
+            "blue"
+          ],
+          [
+            "閃",
+            "blink"
+          ]
+        ],
+        "reference": "keyboard-02",
+        "kind": "visual",
+        "answer": "藍色，有閃爍",
+        "references": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.74173,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.76503,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          },
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.74173,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          }
+        ],
+        "scope": [],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"藍色，有閃爍\",\"refs\":[2],\"insufficient\":false}",
+        "latency_s": 8.887,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "keyboard-followup",
+        "turn": 4,
+        "question": "最後畫面顯示連線裝置是什麼名稱？",
+        "terms": [
+          [
+            "Key Mini"
+          ]
+        ],
+        "reference": "keyboard-03",
+        "kind": "visual",
+        "answer": "Key Mini",
+        "references": [
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.81405,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.81405,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          },
+          {
+            "id": "battery-03",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/battery-03-2.jpg",
+            "score": 0.51867,
+            "transcript": "",
+            "caption": "被選取的按鈕：Connect accessory\n右側面板顯示的欄位與值：Output port, USB-A\n顯示項目：輸出連接埠"
+          }
+        ],
+        "scope": [],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"Key Mini\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.656,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 1,
+        "question": "Charge C2 行動電源的初始顯示電量是多少？",
+        "terms": [
+          [
+            "75%",
+            "百分之75",
+            "百分之七十五"
+          ]
+        ],
+        "reference": "battery-01",
+        "kind": "visual",
+        "answer": "75%",
+        "references": [
+          {
+            "id": "battery-01",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/battery-01-2.jpg",
+            "score": 0.73095,
+            "transcript": "",
+            "caption": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "battery-01",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/battery-01-2.jpg",
+            "score": 0.73095,
+            "transcript": "",
+            "caption": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+          }
+        ],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"75%\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.831,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 2,
+        "question": "開啟低電流模式後，狀態燈是什麼顏色？",
+        "terms": [
+          [
+            "綠",
+            "green"
+          ]
+        ],
+        "reference": "battery-02",
+        "kind": "visual",
+        "answer": "綠色",
+        "references": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.74576,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.74576,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          },
+          {
+            "id": "battery-01",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/battery-01-2.jpg",
+            "score": 0.47209,
+            "transcript": "",
+            "caption": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+          }
+        ],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"綠色\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.65,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 3,
+        "question": "最後接配件用了哪種輸出連接埠？",
+        "terms": [
+          [
+            "USB-A",
+            "USB A",
+            "Type-A"
+          ]
+        ],
+        "reference": "battery-03",
+        "kind": "visual",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [
+          {
+            "id": "battery-03",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/battery-03-2.jpg",
+            "score": 0.80971,
+            "transcript": "",
+            "caption": "被選取的按鈕：Connect accessory\n右側面板顯示的欄位與值：Output port, USB-A\n顯示項目：輸出連接埠"
+          },
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.51077,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "scope": [],
+        "insufficient": true,
+        "valid_json": false,
+        "raw": "{\"answer\":\"USB-A\",\"refs\":[1]}",
+        "latency_s": 8.577,
+        "mode": "full",
+        "answer_ok": false,
+        "reference_ok": false,
+        "recall": true,
+        "joint": false
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 4,
+        "question": "它目前有多少庫存？",
+        "terms": [],
+        "reference": null,
+        "kind": "unsupported",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [
+          {
+            "id": "battery-01",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/battery-01-2.jpg",
+            "score": 0.45909,
+            "transcript": "",
+            "caption": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+          },
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.42503,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "scope": [],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "{\"answer\":\"證據不足\",\"refs\":[],\"insufficient\":true}",
+        "latency_s": 8.654,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": null,
+        "joint": true
+      },
+      {
+        "dialogue": "switch",
+        "turn": 1,
+        "question": "擴充座接螢幕時，畫面右側的 Display output 顯示什麼？",
+        "terms": [
+          [
+            "HDMI2",
+            "HDMI第2",
+            "HDMI二"
+          ]
+        ],
+        "reference": "dock-02",
+        "kind": "visual",
+        "answer": "HDMI 2",
+        "references": [
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.84504,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.84504,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          },
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.62323,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"HDMI 2\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 8.774,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "switch",
+        "turn": 2,
+        "question": "換到藍牙鍵盤，示範進入配對模式時燈號是什麼顏色？",
+        "terms": [
+          [
+            "藍",
+            "blue"
+          ]
+        ],
+        "reference": "keyboard-02",
+        "kind": "visual",
+        "answer": "藍色",
+        "references": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.83327,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.83327,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          },
+          {
+            "id": "keyboard-01",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/keyboard-01-2.jpg",
+            "score": 0.62789,
+            "transcript": "這次是飯食用第二組藍牙頻道。",
+            "caption": "被選取的按鈕：Select channel\n右側面板顯示的欄位與值：Bluetooth channel, CH 2\n顯示項目：藍牙頻道"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "```json\n{\n  \"answer\": \"藍色\",\n  \"refs\": [1],\n  \"insufficient\": false\n}\n```",
+        "latency_s": 9.074,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "switch",
+        "turn": 3,
+        "question": "最後已連上的裝置名稱呢？",
+        "terms": [
+          [
+            "Key Mini"
+          ]
+        ],
+        "reference": "keyboard-03",
+        "kind": "visual",
+        "answer": "Key Mini",
+        "references": [
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.79258,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.79258,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          },
+          {
+            "id": "battery-03",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/battery-03-2.jpg",
+            "score": 0.51738,
+            "transcript": "",
+            "caption": "被選取的按鈕：Connect accessory\n右側面板顯示的欄位與值：Output port, USB-A\n顯示項目：輸出連接埠"
+          }
+        ],
+        "scope": [],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"Key Mini\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 9.956,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      {
+        "dialogue": "switch",
+        "turn": 4,
+        "question": "換回擴充座，外接螢幕之前旁白說電源最少幾瓦？",
+        "terms": [
+          [
+            "60W",
+            "60瓦",
+            "六十瓦"
+          ]
+        ],
+        "reference": "dock-01",
+        "kind": "audio",
+        "answer": "60瓦",
+        "references": [
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.79042,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.79042,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          },
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.63886,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"60瓦\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 0.611,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      }
+    ]
+  },
+  "asr_only": {
+    "mode": "asr_only",
+    "with_history": true,
+    "turns": 3,
+    "joint_correct": 0,
+    "answer_correct": 0,
+    "reference_correct": 0,
+    "recall_correct": 0,
+    "recall_total": 3,
+    "median_seconds": 0.003,
+    "by_kind": {
+      "visual": {
+        "correct": 0,
+        "total": 3
+      }
+    },
+    "results": [
+      {
+        "dialogue": "silent-followup",
+        "turn": 1,
+        "question": "Charge C2 行動電源的初始顯示電量是多少？",
+        "terms": [
+          [
+            "75%",
+            "百分之75",
+            "百分之七十五"
+          ]
+        ],
+        "reference": "battery-01",
+        "kind": "visual",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "",
+        "latency_s": 0.004,
+        "mode": "asr_only",
+        "answer_ok": false,
+        "reference_ok": false,
+        "recall": false,
+        "joint": false
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 2,
+        "question": "開啟低電流模式後，狀態燈是什麼顏色？",
+        "terms": [
+          [
+            "綠",
+            "green"
+          ]
+        ],
+        "reference": "battery-02",
+        "kind": "visual",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "",
+        "latency_s": 0.003,
+        "mode": "asr_only",
+        "answer_ok": false,
+        "reference_ok": false,
+        "recall": false,
+        "joint": false
+      },
+      {
+        "dialogue": "silent-followup",
+        "turn": 3,
+        "question": "最後接配件用了哪種輸出連接埠？",
+        "terms": [
+          [
+            "USB-A",
+            "USB A",
+            "Type-A"
+          ]
+        ],
+        "reference": "battery-03",
+        "kind": "visual",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "",
+        "latency_s": 0.003,
+        "mode": "asr_only",
+        "answer_ok": false,
+        "reference_ok": false,
+        "recall": false,
+        "joint": false
+      }
+    ]
+  },
+  "visual_only": {
+    "mode": "visual_only",
+    "with_history": true,
+    "turns": 3,
+    "joint_correct": 0,
+    "answer_correct": 0,
+    "reference_correct": 0,
+    "recall_correct": 3,
+    "recall_total": 3,
+    "median_seconds": 11.329,
+    "by_kind": {
+      "audio": {
+        "correct": 0,
+        "total": 3
+      }
+    },
+    "results": [
+      {
+        "dialogue": "dock-followup",
+        "turn": 2,
+        "question": "插上螢幕線後，旁白說要等幾秒？",
+        "terms": [
+          [
+            "5秒",
+            "五秒"
+          ]
+        ],
+        "reference": "dock-02",
+        "kind": "audio",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.60204,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          },
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.548,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "{\"answer\":\"證據不足\",\"refs\":[],\"insufficient\":true}",
+        "latency_s": 11.329,
+        "mode": "visual_only",
+        "answer_ok": false,
+        "reference_ok": false,
+        "recall": true,
+        "joint": false
+      },
+      {
+        "dialogue": "keyboard-followup",
+        "turn": 2,
+        "question": "旁白說配對鍵要長按多久？",
+        "terms": [
+          [
+            "3秒",
+            "三秒"
+          ]
+        ],
+        "reference": "keyboard-02",
+        "kind": "audio",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.50185,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          },
+          {
+            "id": "keyboard-01",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/keyboard-01-2.jpg",
+            "score": 0.49377,
+            "transcript": "這次是飯食用第二組藍牙頻道。",
+            "caption": "被選取的按鈕：Select channel\n右側面板顯示的欄位與值：Bluetooth channel, CH 2\n顯示項目：藍牙頻道"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "{\"answer\":\"證據不足\",\"refs\":[],\"insufficient\":true}",
+        "latency_s": 11.447,
+        "mode": "visual_only",
+        "answer_ok": false,
+        "reference_ok": false,
+        "recall": true,
+        "joint": false
+      },
+      {
+        "dialogue": "switch",
+        "turn": 4,
+        "question": "換回擴充座，外接螢幕之前旁白說電源最少幾瓦？",
+        "terms": [
+          [
+            "60W",
+            "60瓦",
+            "六十瓦"
+          ]
+        ],
+        "reference": "dock-01",
+        "kind": "audio",
+        "answer": "這批影片沒有足夠的證據回答。",
+        "references": [],
+        "retrieved": [
+          {
+            "id": "dock-01",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/dock-01-2.jpg",
+            "score": 0.56158,
+            "transcript": "外接螢幕以前,電源至少需要60瓦。",
+            "caption": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+          },
+          {
+            "id": "dock-02",
+            "video": "dock",
+            "title": "Dock D4 擴充座 · 外接螢幕",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/dock-02-2.jpg",
+            "score": 0.52822,
+            "transcript": "插上螢幕線後,請等待5秒鐘。",
+            "caption": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+          }
+        ],
+        "scope": [
+          "dock"
+        ],
+        "insufficient": true,
+        "valid_json": true,
+        "raw": "{\"answer\":\"證據不足\",\"refs\":[],\"insufficient\":true}",
+        "latency_s": 9.919,
+        "mode": "visual_only",
+        "answer_ok": false,
+        "reference_ok": false,
+        "recall": true,
+        "joint": false
+      }
+    ]
+  }
+}

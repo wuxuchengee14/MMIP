@@ -1,0 +1,19 @@
+{
+  "method": "Use Homework 2's intentionally authored answers. Refine video state spans by matching the workbench panel in decoded frames at 10 fps. Refine narrated spans to the first/last audible energy in each required utterance using FFmpeg silence detection at -34 dB for at least 0.20 s. Interior speech pauses remain included. End times are exclusive. Audio spans are approximate utterance boundaries, not word-level alignment.",
+  "sources_sha256": {
+    "battery": "2c8183d3cdca51b2cec4f2a929e70e7e0e2b24505d9d9a878993d3811dc93814",
+    "dock": "53ab43e19471ff6d4c061b945e530980a5e1909879518bf2da646eccc1a21758",
+    "keyboard": "08777e705ca9e31f09955652ce1f8c3bd23ceead0ddc2a22cd4b62d0746f4f49"
+  },
+  "events": {
+    "dock-01": {"facts": {"visual": "Dock D4 第一個狀態的主機連接埠為 USB-C。", "audio": "Dock D4 外接螢幕之前需要至少 60 W 電源。"}, "windows": [{"video": "dock", "modality": "visual", "start": 0.3, "end": 7.3}, {"video": "dock", "modality": "audio", "start": 0.448, "end": 4.155}]},
+    "dock-02": {"facts": {"visual": "Dock D4 的 Display output 顯示 HDMI 2。", "audio": "Dock D4 插上螢幕線後等待 5 秒。"}, "windows": [{"video": "dock", "modality": "visual", "start": 7.3, "end": 14.3}, {"video": "dock", "modality": "audio", "start": 7.439, "end": 10.456}]},
+    "dock-03": {"facts": {"visual": "Dock D4 最後顯示的解析度為 2560 × 1440。"}, "windows": [{"video": "dock", "modality": "visual", "start": 14.3, "end": 21.0}]},
+    "keyboard-01": {"facts": {"both": "Key Mini 選用第 2 組藍牙頻道，顯示 CH 2。"}, "windows": [{"video": "keyboard", "modality": "visual", "start": 0.2, "end": 7.2}, {"video": "keyboard", "modality": "audio", "start": 0.449, "end": 3.408}]},
+    "keyboard-02": {"facts": {"visual": "Key Mini 配對的狀態燈為藍色，畫面顯示 BLINKING。", "audio": "Key Mini 的配對按鈕須長按 3 秒。"}, "windows": [{"video": "keyboard", "modality": "visual", "start": 7.2, "end": 14.2}, {"video": "keyboard", "modality": "audio", "start": 7.506, "end": 11.102}]},
+    "keyboard-03": {"facts": {"visual": "Key Mini 示範最後顯示連線裝置名稱為 Key Mini。"}, "windows": [{"video": "keyboard", "modality": "visual", "start": 14.2, "end": 21.0}]},
+    "battery-01": {"facts": {"visual": "Charge C2 的初始電量為 75%。"}, "windows": [{"video": "battery", "modality": "visual", "start": 0.2, "end": 7.2}]},
+    "battery-02": {"facts": {"visual": "Charge C2 的低電流模式狀態燈為綠色。"}, "windows": [{"video": "battery", "modality": "visual", "start": 7.2, "end": 14.2}]},
+    "battery-03": {"facts": {"visual": "Charge C2 連接配件的輸出連接埠為 USB-A。"}, "windows": [{"video": "battery", "modality": "visual", "start": 14.2, "end": 21.0}]}
+  }
+}

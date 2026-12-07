@@ -1,0 +1,131 @@
+﻿set,id,kind,answerable,question,response,insufficient,format_ok,gold_ids,references,answer_ok,joint_original,ragas_context_precision,ragas_context_recall,ragas_faithfulness,temporal_retrieval_hit,coverage_retrieval_hit,cited_tiou,cited_coverage,temporal_citation_precision,temporal_joint
+text_full,test-01/1,explicit,True,請問 EX-179，接筆電充電最多幾瓦？,100 W,False,True,['EX-179-01:0'],['EX-179-01:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-01/2,follow_up,True,那它的保固期限是多久？用月數回答。,12 個月,False,True,['EX-179-06:0'],['EX-179-06:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-01/3,switch,True,我改看 EX-221。換這款後，隨盒附的主機線長幾公分？,50 公分,False,True,['EX-221-05:0'],['EX-221-05:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-01/4,unanswerable,False,可以告訴我這款商品目前的售價嗎？,知識庫沒有足夠資料回答這個問題。,True,True,[],[],True,True,,,,,,,,,
+text_full,test-02/1,explicit,True,請問 EX-196，有限保固幾個月？,有限保固期限為 36 個月。,False,True,['EX-196-06:0'],['EX-196-06:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-02/2,follow_up,True,它附的主機線有多長？用公分回答。,100 公分,False,True,['EX-196-05:0'],['EX-196-05:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-02/3,switch,True,我改看 晨峰桌面 04。這台的 USB 資料埠共有幾個？,4個,False,True,['EX-212-04:0'],['EX-212-04:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-02/4,unanswerable,False,它現在還有多少庫存？,知識庫沒有足夠資料回答這個問題。,True,True,[],[],True,True,,,,,,,,,
+text_full,test-03/1,explicit,True,請問 EX-232，盒內的主機線長幾公分？,100 公分,False,True,['EX-232-05:0'],['EX-232-05:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-03/2,follow_up,True,同一款商品，最晚幾天內可以申請退貨？,到貨隔天起 10 天內可以線上提出退貨申請。,False,True,['EX-232-07:0'],['EX-232-07:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-03/3,switch,True,我改看 EX-204。這款在商城測試會到攝氏幾度？,攝氏 47 度,False,True,['EX-204-08:0'],['EX-204-08:0'],True,True,0.9999999999,1.0,0.0,,,,,,
+text_full,test-03/4,follow_up,True,那它的保固期限是多久？用月數回答。,36 個月,False,True,['EX-204-06:0'],['EX-204-06:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-04/1,explicit,True,請問 EX-229，盒內的主機線長幾公分？,50 公分,False,True,['EX-229-05:0'],['EX-229-05:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-04/2,follow_up,True,它能傳資料的 USB 埠有多少個？,6 個,False,True,['EX-229-04:0'],['EX-229-04:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-04/3,switch,True,我改看 遠帆桌面 05。換這台後，PD 對筆電的上限是多少瓦？,120 W,False,True,['EX-177-01:0'],['EX-177-01:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-04/4,follow_up,True,那它的保固期限是多久？用月數回答。,12 個月,False,True,['EX-177-06:0'],['EX-177-06:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-05/1,explicit,True,請問 EX-207，有幾個能傳資料的 USB 插孔？,4個,False,True,['EX-207-04:0'],['EX-207-04:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-05/2,follow_up,True,如果用多螢幕，最多能接幾台？,知識庫沒有足夠資料回答這個問題。,True,False,['EX-207-02:0'],[],False,False,0.9999999999,1.0,,,,,,,
+text_full,test-05/3,switch,True,我改看 EX-184。換這款，最高有線網速幾 Gbps？,5 Gbps,False,True,['EX-184-03:0'],['EX-184-03:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-05/4,unanswerable,False,可以告訴我這款商品目前的售價嗎？,知識庫沒有足夠資料回答這個問題。,True,True,[],[],True,True,,,,,,,,,
+text_full,test-06/1,explicit,True,請問 EX-242，有幾個能傳資料的 USB 插孔？,6個,False,True,['EX-242-04:0'],['EX-242-04:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-06/2,follow_up,True,那實測外殼最高攝氏幾度？,50 度,False,True,['EX-242-08:0'],['EX-242-08:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-06/3,switch,True,我改看 遠帆桌面 02。換這台後，PD 對筆電的上限是多少瓦？,120 W,False,True,['EX-174-01:0'],['EX-174-01:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-06/4,unanswerable,False,它現在還有多少庫存？,知識庫沒有足夠資料回答這個問題。,True,True,[],[],True,True,,,,,,,,,
+text_full,test-07/1,explicit,True,請問 EX-223，有線網路的最高速度是多少 Gbps？,2.5 Gbps,False,True,['EX-223-03:0'],['EX-223-03:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-07/2,follow_up,True,那它的保固期限是多久？用月數回答。,12 個月,False,True,['EX-223-06:0'],['EX-223-06:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-07/3,switch,True,我改看 EX-187。這款最多能接多少台外部顯示器？,最多可同時連接 1 台外接螢幕。,False,True,['EX-187-02:0'],['EX-187-02:0'],True,True,0.49999999995,1.0,1.0,,,,,,
+text_full,test-07/4,follow_up,True,它能傳資料的 USB 埠有多少個？,2 個,False,True,['EX-187-04:0'],['EX-187-04:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-08/1,explicit,True,請問 EX-243，盒內的主機線長幾公分？,50 公分,False,True,['EX-243-05:0'],['EX-243-05:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-08/2,follow_up,True,如果用多螢幕，最多能接幾台？,最多可同時連接 3 台外接螢幕。,False,True,['EX-243-02:0'],['EX-243-02:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-08/3,switch,True,我改看 晨峰工作站 08。這台的線上退貨窗口是幾天？,到貨隔天起 7 天內可以線上提出退貨申請。,False,True,['EX-240-07:0'],['EX-240-07:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-08/4,follow_up,True,它能傳資料的 USB 埠有多少個？,3個,False,True,['EX-240-04:0'],['EX-240-04:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-09/1,explicit,True,請問 EX-239，有線網路的最高速度是多少 Gbps？,5 Gbps,False,True,['EX-239-03:0'],['EX-239-03:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-09/2,follow_up,True,那實測外殼最高攝氏幾度？,38 度,False,True,['EX-239-08:0'],['EX-239-08:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-09/3,switch,True,我改看 EX-185。換這台後，PD 對筆電的上限是多少瓦？,85 W,False,True,['EX-185-01:0'],['EX-185-01:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-09/4,unanswerable,False,可以告訴我這款商品目前的售價嗎？,知識庫沒有足夠資料回答這個問題。,True,True,[],[],True,True,,,,,,,,,
+text_full,test-10/1,explicit,True,請問 EX-233，到貨後幾天內能申請退貨？,到貨隔天起 7 天內可以線上提出退貨申請。,False,True,['EX-233-07:0'],['EX-233-07:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-10/2,follow_up,True,它的乙太網路埠最快幾 Gbps？,5 Gbps,False,True,['EX-233-03:0'],['EX-233-03:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-10/3,switch,True,我改看 遠帆通勤 09。這款最多能接多少台外部顯示器？,最多可同時連接 3 台外接螢幕。,False,True,['EX-193-02:0'],['EX-193-02:0'],True,True,0.249999999975,1.0,1.0,,,,,,
+text_full,test-10/4,unanswerable,False,它現在還有多少庫存？,知識庫沒有足夠資料回答這個問題。,True,True,[],[],True,True,,,,,,,,,
+text_full,test-11/1,explicit,True,請問 EX-237，可以同時接幾台外接螢幕？,最多可同時連接 3 台外接螢幕。,False,True,['EX-237-02:0'],['EX-237-02:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-11/2,follow_up,True,同一款商品，最晚幾天內可以申請退貨？,到貨隔天起 14 天內可以線上提出退貨申請。,False,True,['EX-237-07:0'],['EX-237-07:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-11/3,switch,True,我改看 EX-209。換這款，最高有線網速幾 Gbps？,5 Gbps,False,True,['EX-209-03:0'],['EX-209-03:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-11/4,follow_up,True,它附的主機線有多長？用公分回答。,50 公分,False,True,['EX-209-05:0'],['EX-209-05:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-12/1,explicit,True,請問 EX-220，有幾個能傳資料的 USB 插孔？,2個,False,True,['EX-220-04:0'],['EX-220-04:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-12/2,follow_up,True,它附的主機線有多長？用公分回答。,150 公分,False,True,['EX-220-05:0'],['EX-220-05:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-12/3,switch,True,我改看 遠帆通勤 10。這款在商城測試會到攝氏幾度？,攝氏 44 度,False,True,['EX-194-08:0'],['EX-194-08:0'],True,True,0.9999999999,1.0,0.0,,,,,,
+text_full,test-12/4,follow_up,True,它的乙太網路埠最快幾 Gbps？,2.5 Gbps,False,True,['EX-194-03:0'],['EX-194-03:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-13/1,explicit,True,請問 EX-183，外殼在散熱測試中最高幾度？,攝氏 50 度,False,True,['EX-183-08:0'],['EX-183-08:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-13/2,follow_up,True,如果用多螢幕，最多能接幾台？,最多可同時連接 2 台外接螢幕。,False,True,['EX-183-02:0'],['EX-183-02:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-13/3,switch,True,我改看 EX-189。這台的保固有幾個月？,12 個月,False,True,['EX-189-06:0'],['EX-189-06:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-13/4,unanswerable,False,可以告訴我這款商品目前的售價嗎？,知識庫沒有足夠資料回答這個問題。,True,True,[],[],True,True,,,,,,,,,
+text_full,test-14/1,explicit,True,請問 EX-213，接筆電充電最多幾瓦？,45 W,False,True,['EX-213-01:0'],['EX-213-01:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-14/2,follow_up,True,那實測外殼最高攝氏幾度？,41 度,False,True,['EX-213-08:0'],['EX-213-08:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-14/3,switch,True,我改看 遠帆桌面 01。這款最多能接多少台外部顯示器？,最多可同時連接 1 台外接螢幕。,False,True,['EX-173-02:0'],['EX-173-02:0'],True,True,0.49999999995,1.0,1.0,,,,,,
+text_full,test-14/4,unanswerable,False,它現在還有多少庫存？,知識庫沒有足夠資料回答這個問題。,True,True,[],[],True,True,,,,,,,,,
+text_full,test-15/1,explicit,True,請問 EX-211，有限保固幾個月？,有限保固期限為 36 個月。,False,True,['EX-211-06:0'],['EX-211-06:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-15/2,follow_up,True,如果用多螢幕，最多能接幾台？,最多可同時連接 3 台外接螢幕。,False,True,['EX-211-02:0'],['EX-211-02:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-15/3,switch,True,我改看 EX-244。換這台後，PD 對筆電的上限是多少瓦？,120 W,False,True,['EX-244-01:0'],['EX-244-01:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-15/4,follow_up,True,它的乙太網路埠最快幾 Gbps？,5 Gbps,False,True,['EX-244-03:0'],['EX-244-03:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-16/1,explicit,True,請問 EX-216，可以同時接幾台外接螢幕？,EX-216 最多可同時連接 1 台外接螢幕。,False,True,['EX-216-02:0'],['EX-216-02:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-16/2,follow_up,True,它能傳資料的 USB 埠有多少個？,3個,False,True,['EX-216-04:0'],['EX-216-04:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_full,test-16/3,switch,True,我改看 晨峰通勤 02。這款在商城測試會到攝氏幾度？,攝氏 44 度,False,True,['EX-222-08:0'],['EX-222-08:0'],True,True,0.9999999999,1.0,0.0,,,,,,
+text_full,test-16/4,follow_up,True,那它的保固期限是多久？用月數回答。,30 個月,False,True,['EX-222-06:0'],['EX-222-06:0'],True,True,0.9999999999,1.0,1.0,,,,,,
+text_no_history,test-01/2,follow_up,True,那它的保固期限是多久？用月數回答。,36 個月,False,True,['EX-179-06:0'],"['EX-204-06:0', 'EX-207-06:0']",False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-02/2,follow_up,True,它附的主機線有多長？用公分回答。,80 公分,False,True,['EX-196-05:0'],['EX-207-05:0'],False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-03/2,follow_up,True,同一款商品，最晚幾天內可以申請退貨？,不同商品的退貨期限不同，例如EX-209為10天，EX-220為7天，EX-212為14天，EX-210為14天。,False,True,['EX-232-07:0'],"['EX-209-07:0', 'EX-220-07:0', 'EX-212-07:0', 'EX-210-07:0']",True,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-03/4,follow_up,True,那它的保固期限是多久？用月數回答。,36 個月,False,True,['EX-204-06:0'],"['EX-204-06:0', 'EX-207-06:0']",True,True,0.9999999999,1.0,1.0,,,,,,
+text_no_history,test-04/2,follow_up,True,它能傳資料的 USB 埠有多少個？,6個,False,True,['EX-229-04:0'],"['EX-128-04:0', 'EX-199-04:0', 'EX-125-04:0', 'EX-204-04:0']",True,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-04/4,follow_up,True,那它的保固期限是多久？用月數回答。,36 個月,False,True,['EX-177-06:0'],"['EX-204-06:0', 'EX-207-06:0']",False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-05/2,follow_up,True,如果用多螢幕，最多能接幾台？,最多可同時連接 3 台外接螢幕。,False,True,['EX-207-02:0'],"['EX-110-02:0', 'EX-200-02:0', 'EX-108-02:0', 'EX-104-02:0']",False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-06/2,follow_up,True,那實測外殼最高攝氏幾度？,47度,False,True,['EX-242-08:0'],['EX-204-08:0'],False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-07/2,follow_up,True,那它的保固期限是多久？用月數回答。,36 個月,False,True,['EX-223-06:0'],"['EX-204-06:0', 'EX-207-06:0']",False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-07/4,follow_up,True,它能傳資料的 USB 埠有多少個？,6個,False,True,['EX-187-04:0'],"['EX-128-04:0', 'EX-199-04:0', 'EX-125-04:0', 'EX-204-04:0']",False,False,0.0,0.0,0.0,,,,,,
+text_no_history,test-08/2,follow_up,True,如果用多螢幕，最多能接幾台？,最多可同時連接 3 台外接螢幕。,False,True,['EX-243-02:0'],"['EX-110-02:0', 'EX-200-02:0', 'EX-108-02:0', 'EX-104-02:0']",True,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-08/4,follow_up,True,它能傳資料的 USB 埠有多少個？,6個,False,True,['EX-240-04:0'],"['EX-128-04:0', 'EX-199-04:0', 'EX-125-04:0', 'EX-204-04:0']",False,False,0.0,0.0,0.0,,,,,,
+text_no_history,test-09/2,follow_up,True,那實測外殼最高攝氏幾度？,47度,False,True,['EX-239-08:0'],['EX-204-08:0'],False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-10/2,follow_up,True,它的乙太網路埠最快幾 Gbps？,2.5 Gbps,False,True,['EX-233-03:0'],"['EX-134-03:0', 'EX-135-03:0', 'EX-131-03:0']",False,False,0.0,0.0,0.0,,,,,,
+text_no_history,test-11/2,follow_up,True,同一款商品，最晚幾天內可以申請退貨？,不同商品的退貨期限不同，例如EX-209為10天，EX-220為7天，EX-212為14天，EX-210為14天。,False,True,['EX-237-07:0'],"['EX-209-07:0', 'EX-220-07:0', 'EX-212-07:0', 'EX-210-07:0']",True,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-11/4,follow_up,True,它附的主機線有多長？用公分回答。,80 公分,False,True,['EX-209-05:0'],['EX-207-05:0'],False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-12/2,follow_up,True,它附的主機線有多長？用公分回答。,80 公分,False,True,['EX-220-05:0'],['EX-207-05:0'],False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-12/4,follow_up,True,它的乙太網路埠最快幾 Gbps？,2.5 Gbps,False,True,['EX-194-03:0'],"['EX-134-03:0', 'EX-135-03:0', 'EX-131-03:0']",True,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-13/2,follow_up,True,如果用多螢幕，最多能接幾台？,最多可同時連接 3 台外接螢幕。,False,True,['EX-183-02:0'],"['EX-110-02:0', 'EX-200-02:0', 'EX-108-02:0', 'EX-104-02:0']",False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-14/2,follow_up,True,那實測外殼最高攝氏幾度？,47度,False,True,['EX-213-08:0'],['EX-204-08:0'],False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-15/2,follow_up,True,如果用多螢幕，最多能接幾台？,最多可同時連接 3 台外接螢幕。,False,True,['EX-211-02:0'],"['EX-110-02:0', 'EX-200-02:0', 'EX-108-02:0', 'EX-104-02:0']",True,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-15/4,follow_up,True,它的乙太網路埠最快幾 Gbps？,2.5 Gbps,False,True,['EX-244-03:0'],"['EX-134-03:0', 'EX-135-03:0', 'EX-131-03:0']",False,False,0.0,0.0,0.0,,,,,,
+text_no_history,test-16/2,follow_up,True,它能傳資料的 USB 埠有多少個？,6個,False,True,['EX-216-04:0'],"['EX-128-04:0', 'EX-199-04:0', 'EX-125-04:0', 'EX-204-04:0']",False,False,0.0,0.0,1.0,,,,,,
+text_no_history,test-16/4,follow_up,True,那它的保固期限是多久？用月數回答。,36 個月,False,True,['EX-222-06:0'],"['EX-204-06:0', 'EX-207-06:0']",False,False,0.0,0.0,1.0,,,,,,
+video_full,dock-followup/1,visual,True,Dock D4 擴充座第一步連接主機時，用的是哪種連接埠？,USB-C,False,True,['dock-01'],['dock-01'],True,True,0.9999999999,1.0,1.0,True,True,0.9178082191780822,0.9571428571428572,1.0,True
+video_full,dock-followup/2,audio,True,插上螢幕線後，旁白說要等幾秒？,5秒鐘,False,True,['dock-02'],['dock-02'],True,True,0.9999999999,1.0,1.0,False,True,0.43099999999999994,1.0,1.0,True
+video_full,dock-followup/3,visual,True,最後畫面上顯示的解析度是多少？,2560 × 1440,False,True,['dock-03'],['dock-03'],True,True,0.9999999999,1.0,1.0,True,True,0.9571428571428571,1.0,1.0,True
+video_full,dock-followup/4,unsupported,False,這個產品的保固有幾年？,這批影片沒有足夠的證據回答。,True,True,[],[],True,True,,,,,,,,,True
+video_full,keyboard-followup/1,both,True,Key Mini 鍵盤示範選的是第幾個藍牙頻道？,CH 2,False,True,['keyboard-01'],['keyboard-01'],True,True,0.9999999999,1.0,1.0,True,True,0.9444444444444444,1.0,1.0,True
+video_full,keyboard-followup/2,audio,True,旁白說配對鍵要長按多久？,長按3秒,False,True,['keyboard-02'],['keyboard-02'],True,True,0.9999999999,1.0,1.0,True,True,0.5137142857142857,1.0,1.0,True
+video_full,keyboard-followup/3,visual,True,配對時狀態燈是什麼顏色，有沒有閃爍？,這批影片沒有足夠的證據回答。,True,False,['keyboard-02'],[],False,False,0.9999999999,1.0,,True,True,0.0,0.0,0.0,False
+video_full,keyboard-followup/4,visual,True,最後畫面顯示連線裝置是什麼名稱？,Key Mini,False,True,['keyboard-03'],['keyboard-03'],True,True,0.9999999999,1.0,1.0,True,True,0.9714285714285715,1.0,1.0,True
+video_full,silent-followup/1,visual,True,Charge C2 行動電源的初始顯示電量是多少？,75%,False,True,['battery-01'],['battery-01'],True,True,0.9999999999,1.0,0.0,True,True,0.9444444444444444,0.9714285714285714,1.0,True
+video_full,silent-followup/2,visual,True,開啟低電流模式後，狀態燈是什麼顏色？,綠色,False,True,['battery-02'],['battery-02'],True,True,0.9999999999,1.0,1.0,True,True,0.9444444444444444,0.9714285714285715,1.0,True
+video_full,silent-followup/3,visual,True,最後接配件用了哪種輸出連接埠？,USB-A,False,True,['battery-03'],['battery-03'],True,True,0.9999999999,1.0,1.0,True,True,0.9714285714285715,1.0,1.0,True
+video_full,silent-followup/4,unsupported,False,它目前有多少庫存？,這批影片沒有足夠的證據回答。,True,True,[],[],True,True,,,,,,,,,True
+video_full,switch/1,visual,True,擴充座接螢幕時，畫面右側的 Display output 顯示什麼？,HDMI 2,False,True,['dock-02'],['dock-02'],True,True,0.9999999999,1.0,1.0,True,True,0.9178082191780822,0.9571428571428571,1.0,True
+video_full,switch/2,visual,True,換到藍牙鍵盤，示範進入配對模式時燈號是什麼顏色？,藍色,False,True,['keyboard-02'],['keyboard-02'],True,True,0.9999999999,1.0,1.0,True,True,0.9444444444444444,0.9714285714285715,1.0,True
+video_full,switch/3,visual,True,最後已連上的裝置名稱呢？,Key Mini,False,True,['keyboard-03'],['keyboard-03'],True,True,0.9999999999,1.0,1.0,True,True,0.9714285714285715,1.0,1.0,True
+video_full,switch/4,audio,True,換回擴充座，外接螢幕之前旁白說電源最少幾瓦？,60瓦,False,True,['dock-01'],['dock-01'],True,True,0.9999999999,1.0,1.0,True,True,0.5295714285714286,1.0,1.0,True
+video_no_history,dock-followup/1,visual,True,Dock D4 擴充座第一步連接主機時，用的是哪種連接埠？,USB-C,False,True,['dock-01'],['dock-01'],True,True,0.9999999999,1.0,1.0,True,True,0.9178082191780822,0.9571428571428572,1.0,True
+video_no_history,dock-followup/2,audio,True,插上螢幕線後，旁白說要等幾秒？,5秒,False,True,['dock-02'],['dock-02'],True,True,0.9999999999,1.0,1.0,False,True,0.43099999999999994,1.0,1.0,True
+video_no_history,dock-followup/3,visual,True,最後畫面上顯示的解析度是多少？,2560 × 1440,False,True,['dock-03'],['dock-03'],True,True,0.9999999999,1.0,1.0,True,True,0.9571428571428571,1.0,1.0,True
+video_no_history,dock-followup/4,unsupported,False,這個產品的保固有幾年？,這批影片沒有足夠的證據回答。,True,True,[],[],True,True,,,,,,,,,True
+video_no_history,keyboard-followup/1,both,True,Key Mini 鍵盤示範選的是第幾個藍牙頻道？,CH 2,False,True,['keyboard-01'],['keyboard-01'],True,True,0.9999999999,1.0,1.0,True,True,0.9444444444444444,1.0,1.0,True
+video_no_history,keyboard-followup/2,audio,True,旁白說配對鍵要長按多久？,長按3秒,False,True,['keyboard-02'],['keyboard-02'],True,True,0.9999999999,1.0,1.0,True,True,0.5137142857142857,1.0,1.0,True
+video_no_history,keyboard-followup/3,visual,True,配對時狀態燈是什麼顏色，有沒有閃爍？,藍色，有閃爍,False,True,['keyboard-02'],['keyboard-02'],True,True,0.49999999995,1.0,1.0,True,True,0.9444444444444444,0.9714285714285715,1.0,True
+video_no_history,keyboard-followup/4,visual,True,最後畫面顯示連線裝置是什麼名稱？,Key Mini,False,True,['keyboard-03'],['keyboard-03'],True,True,0.9999999999,1.0,1.0,True,True,0.9714285714285715,1.0,1.0,True
+video_no_history,silent-followup/1,visual,True,Charge C2 行動電源的初始顯示電量是多少？,75%,False,True,['battery-01'],['battery-01'],True,True,0.9999999999,1.0,0.0,True,True,0.9444444444444444,0.9714285714285714,1.0,True
+video_no_history,silent-followup/2,visual,True,開啟低電流模式後，狀態燈是什麼顏色？,綠色,False,True,['battery-02'],['battery-02'],True,True,0.9999999999,1.0,1.0,True,True,0.9444444444444444,0.9714285714285715,1.0,True
+video_no_history,silent-followup/3,visual,True,最後接配件用了哪種輸出連接埠？,這批影片沒有足夠的證據回答。,True,False,['battery-03'],[],False,False,0.9999999999,1.0,,True,True,0.0,0.0,0.0,False
+video_no_history,silent-followup/4,unsupported,False,它目前有多少庫存？,這批影片沒有足夠的證據回答。,True,True,[],[],True,True,,,,,,,,,True
+video_no_history,switch/1,visual,True,擴充座接螢幕時，畫面右側的 Display output 顯示什麼？,HDMI 2,False,True,['dock-02'],['dock-02'],True,True,0.9999999999,1.0,1.0,True,True,0.9178082191780822,0.9571428571428571,1.0,True
+video_no_history,switch/2,visual,True,換到藍牙鍵盤，示範進入配對模式時燈號是什麼顏色？,藍色,False,True,['keyboard-02'],['keyboard-02'],True,True,0.9999999999,1.0,1.0,True,True,0.9444444444444444,0.9714285714285715,1.0,True
+video_no_history,switch/3,visual,True,最後已連上的裝置名稱呢？,Key Mini,False,True,['keyboard-03'],['keyboard-03'],True,True,0.9999999999,1.0,1.0,True,True,0.9714285714285715,1.0,1.0,True
+video_no_history,switch/4,audio,True,換回擴充座，外接螢幕之前旁白說電源最少幾瓦？,60瓦,False,True,['dock-01'],['dock-01'],True,True,0.9999999999,1.0,1.0,True,True,0.5295714285714286,1.0,1.0,True
+video_asr_only,silent-followup/1,visual,True,Charge C2 行動電源的初始顯示電量是多少？,這批影片沒有足夠的證據回答。,True,True,['battery-01'],[],False,False,0.0,0.0,,False,False,0.0,0.0,0.0,False
+video_asr_only,silent-followup/2,visual,True,開啟低電流模式後，狀態燈是什麼顏色？,這批影片沒有足夠的證據回答。,True,True,['battery-02'],[],False,False,0.0,0.0,,False,False,0.0,0.0,0.0,False
+video_asr_only,silent-followup/3,visual,True,最後接配件用了哪種輸出連接埠？,這批影片沒有足夠的證據回答。,True,True,['battery-03'],[],False,False,0.0,0.0,,False,False,0.0,0.0,0.0,False
+video_visual_only,dock-followup/2,audio,True,插上螢幕線後，旁白說要等幾秒？,這批影片沒有足夠的證據回答。,True,True,['dock-02'],[],False,False,0.9999999999,1.0,,False,False,0.0,0.0,0.0,False
+video_visual_only,keyboard-followup/2,audio,True,旁白說配對鍵要長按多久？,這批影片沒有足夠的證據回答。,True,True,['keyboard-02'],[],False,False,0.9999999999,1.0,,False,False,0.0,0.0,0.0,False
+video_visual_only,switch/4,audio,True,換回擴充座，外接螢幕之前旁白說電源最少幾瓦？,這批影片沒有足夠的證據回答。,True,True,['dock-01'],[],False,False,0.9999999999,1.0,,False,False,0.0,0.0,0.0,False
+video_context_with_history,disambiguation/1,visual,True,那狀態燈是什麼顏色？,藍色,False,True,['keyboard-02'],['keyboard-02'],True,True,0.9999999999,1.0,1.0,True,True,0.9444444444444444,0.9714285714285715,1.0,True
+video_context_with_history,disambiguation/2,visual,True,那狀態燈是什麼顏色？,綠色,False,True,['battery-02'],['battery-02'],True,True,0.9999999999,1.0,1.0,True,True,0.9444444444444444,0.9714285714285715,1.0,True
+video_context_without_history,disambiguation/1,visual,True,那狀態燈是什麼顏色？,綠色,False,True,['keyboard-02'],['battery-02'],False,False,0.49999999995,1.0,1.0,True,True,0.0,0.0,0.0,False
+video_context_without_history,disambiguation/2,visual,True,那狀態燈是什麼顏色？,綠色,False,True,['battery-02'],['battery-02'],True,True,0.9999999999,1.0,1.0,True,True,0.9444444444444444,0.9714285714285715,1.0,True

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "dock",
+    "title": "Dock D4 擴充座 · 外接螢幕",
+    "aliases": [
+      "擴充座",
+      "Dock D4",
+      "D4"
+    ],
+    "file": "videos/dock.mp4",
+    "audio": "synthesized_zh_tw",
+    "segment_seconds": 7,
+    "duration_seconds": 21
+  },
+  {
+    "id": "keyboard",
+    "title": "Key Mini 鍵盤 · 藍牙配對",
+    "aliases": [
+      "鍵盤",
+      "Key Mini"
+    ],
+    "file": "videos/keyboard.mp4",
+    "audio": "synthesized_zh_tw",
+    "segment_seconds": 7,
+    "duration_seconds": 21
+  },
+  {
+    "id": "battery",
+    "title": "Charge C2 行動電源 · 低電流模式",
+    "aliases": [
+      "行動電源",
+      "低電流模式",
+      "Charge C2",
+      "C2"
+    ],
+    "file": "videos/battery.mp4",
+    "audio": "none",
+    "segment_seconds": 7,
+    "duration_seconds": 21
+  }
+]

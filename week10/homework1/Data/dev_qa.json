@@ -1,0 +1,914 @@
+[
+  {
+    "id": "dev-01",
+    "turns": [
+      {
+        "question": "請問 EX-159，有幾個能傳資料的 USB 插孔？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-159",
+            "section_id": "EX-159-04",
+            "value": "3",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 3 個。"
+          }
+        ]
+      },
+      {
+        "question": "這台對主機可提供多少瓦？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-159",
+            "section_id": "EX-159-01",
+            "value": "45",
+            "unit": "W",
+            "evidence": "主機充電功率上限為 45 W。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 EX-128。換這款，最高有線網速幾 Gbps？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-128",
+            "section_id": "EX-128-03",
+            "value": "1",
+            "unit": "Gbps",
+            "evidence": "有線網路連接埠最高速率為 1 Gbps。"
+          }
+        ]
+      },
+      {
+        "question": "可以告訴我這款商品目前的售價嗎？",
+        "kind": "unanswerable",
+        "answerable": false,
+        "gold": []
+      }
+    ]
+  },
+  {
+    "id": "dev-02",
+    "turns": [
+      {
+        "question": "請問 EX-110，有幾個能傳資料的 USB 插孔？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-110",
+            "section_id": "EX-110-04",
+            "value": "3",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 3 個。"
+          }
+        ]
+      },
+      {
+        "question": "那它的保固期限是多久？用月數回答。",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-110",
+            "section_id": "EX-110-06",
+            "value": "24",
+            "unit": "個月",
+            "evidence": "有限保固期限為 24 個月。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 北辰通勤 04。換這款後，隨盒附的主機線長幾公分？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-116",
+            "section_id": "EX-116-05",
+            "value": "30",
+            "unit": "公分",
+            "evidence": "盒內附的主機連接線長度為 30 公分。"
+          }
+        ]
+      },
+      {
+        "question": "它現在還有多少庫存？",
+        "kind": "unanswerable",
+        "answerable": false,
+        "gold": []
+      }
+    ]
+  },
+  {
+    "id": "dev-03",
+    "turns": [
+      {
+        "question": "請問 EX-149，外殼在散熱測試中最高幾度？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-149",
+            "section_id": "EX-149-08",
+            "value": "47",
+            "unit": "度",
+            "evidence": "散熱測試中量得的外殼溫度上限為攝氏 47 度。"
+          }
+        ]
+      },
+      {
+        "question": "同一款商品，最晚幾天內可以申請退貨？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-149",
+            "section_id": "EX-149-07",
+            "value": "21",
+            "unit": "天",
+            "evidence": "到貨隔天起 21 天內可以線上提出退貨申請。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 EX-160。換這款，最高有線網速幾 Gbps？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-160",
+            "section_id": "EX-160-03",
+            "value": "2.5",
+            "unit": "Gbps",
+            "evidence": "有線網路連接埠最高速率為 2.5 Gbps。"
+          }
+        ]
+      },
+      {
+        "question": "那它的保固期限是多久？用月數回答。",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-160",
+            "section_id": "EX-160-06",
+            "value": "18",
+            "unit": "個月",
+            "evidence": "有限保固期限為 18 個月。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dev-04",
+    "turns": [
+      {
+        "question": "請問 EX-144，有幾個能傳資料的 USB 插孔？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-144",
+            "section_id": "EX-144-04",
+            "value": "4",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 4 個。"
+          }
+        ]
+      },
+      {
+        "question": "同一款商品，最晚幾天內可以申請退貨？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-144",
+            "section_id": "EX-144-07",
+            "value": "30",
+            "unit": "天",
+            "evidence": "到貨隔天起 30 天內可以線上提出退貨申請。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 星燈工作站 09。換這款後，隨盒附的主機線長幾公分？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-169",
+            "section_id": "EX-169-05",
+            "value": "80",
+            "unit": "公分",
+            "evidence": "盒內附的主機連接線長度為 80 公分。"
+          }
+        ]
+      },
+      {
+        "question": "那實測外殼最高攝氏幾度？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-169",
+            "section_id": "EX-169-08",
+            "value": "38",
+            "unit": "度",
+            "evidence": "散熱測試中量得的外殼溫度上限為攝氏 38 度。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dev-05",
+    "turns": [
+      {
+        "question": "請問 EX-163，有幾個能傳資料的 USB 插孔？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-163",
+            "section_id": "EX-163-04",
+            "value": "6",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 6 個。"
+          }
+        ]
+      },
+      {
+        "question": "那它的保固期限是多久？用月數回答。",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-163",
+            "section_id": "EX-163-06",
+            "value": "24",
+            "unit": "個月",
+            "evidence": "有限保固期限為 24 個月。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 EX-106。換這款後，隨盒附的主機線長幾公分？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-106",
+            "section_id": "EX-106-05",
+            "value": "30",
+            "unit": "公分",
+            "evidence": "盒內附的主機連接線長度為 30 公分。"
+          }
+        ]
+      },
+      {
+        "question": "可以告訴我這款商品目前的售價嗎？",
+        "kind": "unanswerable",
+        "answerable": false,
+        "gold": []
+      }
+    ]
+  },
+  {
+    "id": "dev-06",
+    "turns": [
+      {
+        "question": "請問 EX-109，接筆電充電最多幾瓦？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-109",
+            "section_id": "EX-109-01",
+            "value": "65",
+            "unit": "W",
+            "evidence": "主機充電功率上限為 65 W。"
+          }
+        ]
+      },
+      {
+        "question": "它能傳資料的 USB 埠有多少個？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-109",
+            "section_id": "EX-109-04",
+            "value": "6",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 6 個。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 北辰通勤 03。這款最多能接多少台外部顯示器？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-115",
+            "section_id": "EX-115-02",
+            "value": "1",
+            "unit": "台",
+            "evidence": "最多可同時連接 1 台外接螢幕。"
+          }
+        ]
+      },
+      {
+        "question": "它現在還有多少庫存？",
+        "kind": "unanswerable",
+        "answerable": false,
+        "gold": []
+      }
+    ]
+  },
+  {
+    "id": "dev-07",
+    "turns": [
+      {
+        "question": "請問 EX-138，到貨後幾天內能申請退貨？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-138",
+            "section_id": "EX-138-07",
+            "value": "14",
+            "unit": "天",
+            "evidence": "到貨隔天起 14 天內可以線上提出退貨申請。"
+          }
+        ]
+      },
+      {
+        "question": "它附的主機線有多長？用公分回答。",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-138",
+            "section_id": "EX-138-05",
+            "value": "100",
+            "unit": "公分",
+            "evidence": "盒內附的主機連接線長度為 100 公分。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 EX-153。換這款，最高有線網速幾 Gbps？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-153",
+            "section_id": "EX-153-03",
+            "value": "2.5",
+            "unit": "Gbps",
+            "evidence": "有線網路連接埠最高速率為 2.5 Gbps。"
+          }
+        ]
+      },
+      {
+        "question": "這台對主機可提供多少瓦？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-153",
+            "section_id": "EX-153-01",
+            "value": "45",
+            "unit": "W",
+            "evidence": "主機充電功率上限為 45 W。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dev-08",
+    "turns": [
+      {
+        "question": "請問 EX-102，外殼在散熱測試中最高幾度？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-102",
+            "section_id": "EX-102-08",
+            "value": "47",
+            "unit": "度",
+            "evidence": "散熱測試中量得的外殼溫度上限為攝氏 47 度。"
+          }
+        ]
+      },
+      {
+        "question": "它的乙太網路埠最快幾 Gbps？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-102",
+            "section_id": "EX-102-03",
+            "value": "5",
+            "unit": "Gbps",
+            "evidence": "有線網路連接埠最高速率為 5 Gbps。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 北辰桌面 03。換這台後，PD 對筆電的上限是多少瓦？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-103",
+            "section_id": "EX-103-01",
+            "value": "100",
+            "unit": "W",
+            "evidence": "主機充電功率上限為 100 W。"
+          }
+        ]
+      },
+      {
+        "question": "那它的保固期限是多久？用月數回答。",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-103",
+            "section_id": "EX-103-06",
+            "value": "18",
+            "unit": "個月",
+            "evidence": "有限保固期限為 18 個月。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dev-09",
+    "turns": [
+      {
+        "question": "請問 EX-161，盒內的主機線長幾公分？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-161",
+            "section_id": "EX-161-05",
+            "value": "150",
+            "unit": "公分",
+            "evidence": "盒內附的主機連接線長度為 150 公分。"
+          }
+        ]
+      },
+      {
+        "question": "它能傳資料的 USB 埠有多少個？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-161",
+            "section_id": "EX-161-04",
+            "value": "3",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 3 個。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 EX-107。這台的保固有幾個月？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-107",
+            "section_id": "EX-107-06",
+            "value": "30",
+            "unit": "個月",
+            "evidence": "有限保固期限為 30 個月。"
+          }
+        ]
+      },
+      {
+        "question": "可以告訴我這款商品目前的售價嗎？",
+        "kind": "unanswerable",
+        "answerable": false,
+        "gold": []
+      }
+    ]
+  },
+  {
+    "id": "dev-10",
+    "turns": [
+      {
+        "question": "請問 EX-145，可以同時接幾台外接螢幕？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-145",
+            "section_id": "EX-145-02",
+            "value": "2",
+            "unit": "台",
+            "evidence": "最多可同時連接 2 台外接螢幕。"
+          }
+        ]
+      },
+      {
+        "question": "那它的保固期限是多久？用月數回答。",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-145",
+            "section_id": "EX-145-06",
+            "value": "36",
+            "unit": "個月",
+            "evidence": "有限保固期限為 36 個月。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 星燈工作站 02。這台的 USB 資料埠共有幾個？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-162",
+            "section_id": "EX-162-04",
+            "value": "3",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 3 個。"
+          }
+        ]
+      },
+      {
+        "question": "它現在還有多少庫存？",
+        "kind": "unanswerable",
+        "answerable": false,
+        "gold": []
+      }
+    ]
+  },
+  {
+    "id": "dev-11",
+    "turns": [
+      {
+        "question": "請問 EX-139，接筆電充電最多幾瓦？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-139",
+            "section_id": "EX-139-01",
+            "value": "100",
+            "unit": "W",
+            "evidence": "主機充電功率上限為 100 W。"
+          }
+        ]
+      },
+      {
+        "question": "它附的主機線有多長？用公分回答。",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-139",
+            "section_id": "EX-139-05",
+            "value": "30",
+            "unit": "公分",
+            "evidence": "盒內附的主機連接線長度為 30 公分。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 EX-134。這台的 USB 資料埠共有幾個？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-134",
+            "section_id": "EX-134-04",
+            "value": "4",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 4 個。"
+          }
+        ]
+      },
+      {
+        "question": "同一款商品，最晚幾天內可以申請退貨？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-134",
+            "section_id": "EX-134-07",
+            "value": "10",
+            "unit": "天",
+            "evidence": "到貨隔天起 10 天內可以線上提出退貨申請。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dev-12",
+    "turns": [
+      {
+        "question": "請問 EX-119，到貨後幾天內能申請退貨？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-119",
+            "section_id": "EX-119-07",
+            "value": "14",
+            "unit": "天",
+            "evidence": "到貨隔天起 14 天內可以線上提出退貨申請。"
+          }
+        ]
+      },
+      {
+        "question": "它能傳資料的 USB 埠有多少個？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-119",
+            "section_id": "EX-119-04",
+            "value": "2",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 2 個。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 北辰桌面 12。這台的保固有幾個月？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-112",
+            "section_id": "EX-112-06",
+            "value": "36",
+            "unit": "個月",
+            "evidence": "有限保固期限為 36 個月。"
+          }
+        ]
+      },
+      {
+        "question": "那實測外殼最高攝氏幾度？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-112",
+            "section_id": "EX-112-08",
+            "value": "44",
+            "unit": "度",
+            "evidence": "散熱測試中量得的外殼溫度上限為攝氏 44 度。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dev-13",
+    "turns": [
+      {
+        "question": "請問 EX-148，盒內的主機線長幾公分？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-148",
+            "section_id": "EX-148-05",
+            "value": "150",
+            "unit": "公分",
+            "evidence": "盒內附的主機連接線長度為 150 公分。"
+          }
+        ]
+      },
+      {
+        "question": "那它的保固期限是多久？用月數回答。",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-148",
+            "section_id": "EX-148-06",
+            "value": "18",
+            "unit": "個月",
+            "evidence": "有限保固期限為 18 個月。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 EX-127。換這台後，PD 對筆電的上限是多少瓦？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-127",
+            "section_id": "EX-127-01",
+            "value": "85",
+            "unit": "W",
+            "evidence": "主機充電功率上限為 85 W。"
+          }
+        ]
+      },
+      {
+        "question": "可以告訴我這款商品目前的售價嗎？",
+        "kind": "unanswerable",
+        "answerable": false,
+        "gold": []
+      }
+    ]
+  },
+  {
+    "id": "dev-14",
+    "turns": [
+      {
+        "question": "請問 EX-167，外殼在散熱測試中最高幾度？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-167",
+            "section_id": "EX-167-08",
+            "value": "41",
+            "unit": "度",
+            "evidence": "散熱測試中量得的外殼溫度上限為攝氏 41 度。"
+          }
+        ]
+      },
+      {
+        "question": "同一款商品，最晚幾天內可以申請退貨？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-167",
+            "section_id": "EX-167-07",
+            "value": "30",
+            "unit": "天",
+            "evidence": "到貨隔天起 30 天內可以線上提出退貨申請。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 星燈工作站 06。換這台後，PD 對筆電的上限是多少瓦？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-166",
+            "section_id": "EX-166-01",
+            "value": "100",
+            "unit": "W",
+            "evidence": "主機充電功率上限為 100 W。"
+          }
+        ]
+      },
+      {
+        "question": "它現在還有多少庫存？",
+        "kind": "unanswerable",
+        "answerable": false,
+        "gold": []
+      }
+    ]
+  },
+  {
+    "id": "dev-15",
+    "turns": [
+      {
+        "question": "請問 EX-147，盒內的主機線長幾公分？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-147",
+            "section_id": "EX-147-05",
+            "value": "50",
+            "unit": "公分",
+            "evidence": "盒內附的主機連接線長度為 50 公分。"
+          }
+        ]
+      },
+      {
+        "question": "同一款商品，最晚幾天內可以申請退貨？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-147",
+            "section_id": "EX-147-07",
+            "value": "30",
+            "unit": "天",
+            "evidence": "到貨隔天起 30 天內可以線上提出退貨申請。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 EX-156。換這台後，PD 對筆電的上限是多少瓦？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-156",
+            "section_id": "EX-156-01",
+            "value": "120",
+            "unit": "W",
+            "evidence": "主機充電功率上限為 120 W。"
+          }
+        ]
+      },
+      {
+        "question": "那實測外殼最高攝氏幾度？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-156",
+            "section_id": "EX-156-08",
+            "value": "41",
+            "unit": "度",
+            "evidence": "散熱測試中量得的外殼溫度上限為攝氏 41 度。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dev-16",
+    "turns": [
+      {
+        "question": "請問 EX-137，有幾個能傳資料的 USB 插孔？",
+        "kind": "explicit",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-137",
+            "section_id": "EX-137-04",
+            "value": "3",
+            "unit": "個",
+            "evidence": "可用於資料傳輸的 USB 埠共有 3 個。"
+          }
+        ]
+      },
+      {
+        "question": "它附的主機線有多長？用公分回答。",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-137",
+            "section_id": "EX-137-05",
+            "value": "80",
+            "unit": "公分",
+            "evidence": "盒內附的主機連接線長度為 80 公分。"
+          }
+        ]
+      },
+      {
+        "question": "我改看 星燈桌面 04。這款最多能接多少台外部顯示器？",
+        "kind": "switch",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-140",
+            "section_id": "EX-140-02",
+            "value": "3",
+            "unit": "台",
+            "evidence": "最多可同時連接 3 台外接螢幕。"
+          }
+        ]
+      },
+      {
+        "question": "同一款商品，最晚幾天內可以申請退貨？",
+        "kind": "follow_up",
+        "answerable": true,
+        "gold": [
+          {
+            "doc_id": "EX-140",
+            "section_id": "EX-140-07",
+            "value": "10",
+            "unit": "天",
+            "evidence": "到貨隔天起 10 天內可以線上提出退貨申請。"
+          }
+        ]
+      }
+    ]
+  }
+]

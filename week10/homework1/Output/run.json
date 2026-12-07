@@ -1,0 +1,26 @@
+{
+  "documents": 144,
+  "sections": 1152,
+  "qa_turns": 128,
+  "dev_turns": 64,
+  "test_turns": 64,
+  "embedding": [
+    "BAAI/bge-small-zh-v1.5",
+    "7999e1d3359715c523056ef9478215996d62a620"
+  ],
+  "generator": [
+    "Qwen/Qwen3-1.7B",
+    "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+  ],
+  "embedding_device": "cuda",
+  "generator_device": "cuda",
+  "seconds": 298.1991672999866,
+  "selected": {
+    "size": 152,
+    "overlap": 0,
+    "k": 4,
+    "vectors": 1152,
+    "dimension": 512,
+    "prompt": "structured"
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {"id":"dock-followup","turns":[
+    {"question":"Dock D4 擴充座第一步連接主機時，用的是哪種連接埠？","terms":[["USB-C","USB C","Type-C"]],"reference":"dock-01","kind":"visual"},
+    {"question":"插上螢幕線後，旁白說要等幾秒？","terms":[["5秒","五秒"]],"reference":"dock-02","kind":"audio"},
+    {"question":"最後畫面上顯示的解析度是多少？","terms":[["2560"],["1440"]],"reference":"dock-03","kind":"visual"},
+    {"question":"這個產品的保固有幾年？","terms":[],"reference":null,"kind":"unsupported"}
+  ]},
+  {"id":"keyboard-followup","turns":[
+    {"question":"Key Mini 鍵盤示範選的是第幾個藍牙頻道？","terms":[["CH2","頻道2","第2","第二","2號","通道2"]],"reference":"keyboard-01","kind":"both"},
+    {"question":"旁白說配對鍵要長按多久？","terms":[["3秒","三秒"]],"reference":"keyboard-02","kind":"audio"},
+    {"question":"配對時狀態燈是什麼顏色，有沒有閃爍？","terms":[["藍","blue"],["閃","blink"]],"reference":"keyboard-02","kind":"visual"},
+    {"question":"最後畫面顯示連線裝置是什麼名稱？","terms":[["Key Mini"]],"reference":"keyboard-03","kind":"visual"}
+  ]},
+  {"id":"silent-followup","turns":[
+    {"question":"Charge C2 行動電源的初始顯示電量是多少？","terms":[["75%","百分之75","百分之七十五"]],"reference":"battery-01","kind":"visual"},
+    {"question":"開啟低電流模式後，狀態燈是什麼顏色？","terms":[["綠","green"]],"reference":"battery-02","kind":"visual"},
+    {"question":"最後接配件用了哪種輸出連接埠？","terms":[["USB-A","USB A","Type-A"]],"reference":"battery-03","kind":"visual"},
+    {"question":"它目前有多少庫存？","terms":[],"reference":null,"kind":"unsupported"}
+  ]},
+  {"id":"switch","turns":[
+    {"question":"擴充座接螢幕時，畫面右側的 Display output 顯示什麼？","terms":[["HDMI2","HDMI第2","HDMI二"]],"reference":"dock-02","kind":"visual"},
+    {"question":"換到藍牙鍵盤，示範進入配對模式時燈號是什麼顏色？","terms":[["藍","blue"]],"reference":"keyboard-02","kind":"visual"},
+    {"question":"最後已連上的裝置名稱呢？","terms":[["Key Mini"]],"reference":"keyboard-03","kind":"visual"},
+    {"question":"換回擴充座，外接螢幕之前旁白說電源最少幾瓦？","terms":[["60W","60瓦","六十瓦"]],"reference":"dock-01","kind":"audio"}
+  ]}
+]

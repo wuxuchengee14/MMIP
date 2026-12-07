@@ -1,0 +1,217 @@
+{
+  "question": "那狀態燈是什麼顏色？",
+  "rows": [
+    {
+      "previous": "我在看 Key Mini 鍵盤的藍牙配對示範。",
+      "expected": "keyboard-02",
+      "with_history": {
+        "answer": "藍色",
+        "references": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.65415,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.65415,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          },
+          {
+            "id": "keyboard-03",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 14,
+            "end": 21,
+            "frame": "frames/keyboard-03-2.jpg",
+            "score": 0.37174,
+            "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+            "caption": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+          }
+        ],
+        "scope": [
+          "keyboard"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"藍色\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 11.448,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      "without_history": {
+        "answer": "綠色",
+        "references": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.66376,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.66376,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          },
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.65415,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          }
+        ],
+        "scope": [],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"綠色\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 12.23,
+        "mode": "full",
+        "answer_ok": false,
+        "reference_ok": false,
+        "recall": true,
+        "joint": false
+      }
+    },
+    {
+      "previous": "我在看 Charge C2 行動電源的低電流模式示範。",
+      "expected": "battery-02",
+      "with_history": {
+        "answer": "綠色",
+        "references": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.66376,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.66376,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          },
+          {
+            "id": "battery-01",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 0,
+            "end": 7,
+            "frame": "frames/battery-01-2.jpg",
+            "score": 0.35471,
+            "transcript": "",
+            "caption": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+          }
+        ],
+        "scope": [
+          "battery"
+        ],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"綠色\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 11.459,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      },
+      "without_history": {
+        "answer": "綠色",
+        "references": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.66376,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          }
+        ],
+        "retrieved": [
+          {
+            "id": "battery-02",
+            "video": "battery",
+            "title": "Charge C2 行動電源 · 低電流模式",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/battery-02-2.jpg",
+            "score": 0.66376,
+            "transcript": "",
+            "caption": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+          },
+          {
+            "id": "keyboard-02",
+            "video": "keyboard",
+            "title": "Key Mini 鍵盤 · 藍牙配對",
+            "start": 7,
+            "end": 14,
+            "frame": "frames/keyboard-02-2.jpg",
+            "score": 0.65415,
+            "transcript": "開始配對時,配對件需要長暗3秒。",
+            "caption": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+          }
+        ],
+        "scope": [],
+        "insufficient": false,
+        "valid_json": true,
+        "raw": "{\"answer\":\"綠色\",\"refs\":[1],\"insufficient\":false}",
+        "latency_s": 12.23,
+        "mode": "full",
+        "answer_ok": true,
+        "reference_ok": true,
+        "recall": true,
+        "joint": true
+      }
+    }
+  ]
+}

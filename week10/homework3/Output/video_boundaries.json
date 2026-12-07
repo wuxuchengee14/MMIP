@@ -1,0 +1,106 @@
+{
+  "video_fps": 10,
+  "audio_threshold_db": -34,
+  "audio_pause_s": 0.2,
+  "events": {
+    "battery-01": {
+      "video_sha256": "2c8183d3cdca51b2cec4f2a929e70e7e0e2b24505d9d9a878993d3811dc93814",
+      "panel_probe_s": 3,
+      "visible_state_s": [
+        0.2,
+        7.2
+      ],
+      "utterance_activity_s": null
+    },
+    "battery-02": {
+      "video_sha256": "2c8183d3cdca51b2cec4f2a929e70e7e0e2b24505d9d9a878993d3811dc93814",
+      "panel_probe_s": 10,
+      "visible_state_s": [
+        7.2,
+        14.2
+      ],
+      "utterance_activity_s": null
+    },
+    "battery-03": {
+      "video_sha256": "2c8183d3cdca51b2cec4f2a929e70e7e0e2b24505d9d9a878993d3811dc93814",
+      "panel_probe_s": 17,
+      "visible_state_s": [
+        14.2,
+        21.0
+      ],
+      "utterance_activity_s": null
+    },
+    "dock-01": {
+      "video_sha256": "53ab43e19471ff6d4c061b945e530980a5e1909879518bf2da646eccc1a21758",
+      "panel_probe_s": 3,
+      "visible_state_s": [
+        0.3,
+        7.3
+      ],
+      "utterance_activity_s": [
+        0.448,
+        4.155
+      ]
+    },
+    "dock-02": {
+      "video_sha256": "53ab43e19471ff6d4c061b945e530980a5e1909879518bf2da646eccc1a21758",
+      "panel_probe_s": 10,
+      "visible_state_s": [
+        7.3,
+        14.3
+      ],
+      "utterance_activity_s": [
+        7.439,
+        10.456
+      ]
+    },
+    "dock-03": {
+      "video_sha256": "53ab43e19471ff6d4c061b945e530980a5e1909879518bf2da646eccc1a21758",
+      "panel_probe_s": 17,
+      "visible_state_s": [
+        14.3,
+        21.0
+      ],
+      "utterance_activity_s": [
+        14.443,
+        18.375
+      ]
+    },
+    "keyboard-01": {
+      "video_sha256": "08777e705ca9e31f09955652ce1f8c3bd23ceead0ddc2a22cd4b62d0746f4f49",
+      "panel_probe_s": 3,
+      "visible_state_s": [
+        0.2,
+        7.2
+      ],
+      "utterance_activity_s": [
+        0.449,
+        3.408
+      ]
+    },
+    "keyboard-02": {
+      "video_sha256": "08777e705ca9e31f09955652ce1f8c3bd23ceead0ddc2a22cd4b62d0746f4f49",
+      "panel_probe_s": 10,
+      "visible_state_s": [
+        7.2,
+        14.2
+      ],
+      "utterance_activity_s": [
+        7.506,
+        11.102
+      ]
+    },
+    "keyboard-03": {
+      "video_sha256": "08777e705ca9e31f09955652ce1f8c3bd23ceead0ddc2a22cd4b62d0746f4f49",
+      "panel_probe_s": 17,
+      "visible_state_s": [
+        14.2,
+        21.0
+      ],
+      "utterance_activity_s": [
+        14.449,
+        18.005
+      ]
+    }
+  }
+}

@@ -1,0 +1,8462 @@
+[
+  {
+    "size": 152,
+    "overlap": 0,
+    "k": 4,
+    "vectors": 1152,
+    "dimension": 512,
+    "n": 56,
+    "recall": 1,
+    "mrr": 0.96875,
+    "recall_ci": [
+      1.0,
+      1.0
+    ],
+    "mrr_ci": [
+      0.9339622641509434,
+      1.0
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.011598215808459957,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.0686999992467463
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.018300022929906845
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015199999324977398
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01270000939257443
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010000017937272787
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009500014130026102
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009500014130026102
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009500014130026102
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009499985026195645
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "switch",
+        "search_ms": 0.010300020221620798
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009499985026195645
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009599985787644982
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010200019460171461
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009599985787644982
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00969998654909432
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.00999998883344233
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010300020221620798
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009399984264746308
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010000017937272787
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.00999998883344233
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009499985026195645
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010800024028867483
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009399984264746308
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009599985787644982
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009700015652924776
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00969998654909432
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01090002479031682
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009800016414374113
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009400013368576765
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      }
+    ]
+  },
+  {
+    "size": 152,
+    "overlap": 28,
+    "k": 4,
+    "vectors": 1152,
+    "dimension": 512,
+    "n": 56,
+    "recall": 1,
+    "mrr": 0.96875,
+    "recall_ci": [
+      1.0,
+      1.0
+    ],
+    "mrr_ci": [
+      0.9339622641509434,
+      1.0
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.010592857246852614,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.031200004741549492
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01270000939257443
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.010600022505968809
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00969998654909432
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009799987310543656
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009499985026195645
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009499985026195645
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "switch",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009400013368576765
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009200011845678091
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009299983503296971
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010100018698722124
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009000010322779417
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009100011084228754
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010300020221620798
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.00999998883344233
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010200019460171461
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.00999998883344233
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009500014130026102
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009199982741847634
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009100011084228754
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010500021744519472
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009399984264746308
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009099981980398297
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009200011845678091
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010100018698722124
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009100011084228754
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009400013368576765
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009299983503296971
+      }
+    ]
+  },
+  {
+    "size": 152,
+    "overlap": 0,
+    "k": 6,
+    "vectors": 1152,
+    "dimension": 512,
+    "n": 56,
+    "recall": 1,
+    "mrr": 0.96875,
+    "recall_ci": [
+      1.0,
+      1.0
+    ],
+    "mrr_ci": [
+      0.9339622641509434,
+      1.0
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.012760714785794594,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.02139998832717538
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010700023267418146
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010000017937272787
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009899988071992993
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010300020221620798
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009899988071992993
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00969998654909432
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "switch",
+        "search_ms": 0.010500021744519472
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010600022505968809
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009799987310543656
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00969998654909432
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.015700003132224083
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009899988071992993
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009799987310543656
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.009899988071992993
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00969998654909432
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.009800016414374113
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010200019460171461
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009700015652924776
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010000017937272787
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009800016414374113
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009899988071992993
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.11680001625791192
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.02720000338740647
+      }
+    ]
+  },
+  {
+    "size": 152,
+    "overlap": 28,
+    "k": 6,
+    "vectors": 1152,
+    "dimension": 512,
+    "n": 56,
+    "recall": 1,
+    "mrr": 0.96875,
+    "recall_ci": [
+      1.0,
+      1.0
+    ],
+    "mrr_ci": [
+      0.9339622641509434,
+      1.0
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.012014285727803196,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.04689997876994312
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.014599994756281376
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01300001167692244
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012199976481497288
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009899988071992993
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "switch",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009700015652924776
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009799987310543656
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01179997343569994
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01309998333454132
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010200019460171461
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01309998333454132
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.019700004486367106
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009899988071992993
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010000017937272787
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010100018698722124
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009899988071992993
+      }
+    ]
+  },
+  {
+    "size": 152,
+    "overlap": 0,
+    "k": 2,
+    "vectors": 1152,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.9821428571428571,
+    "mrr": 0.9642857142857143,
+    "recall_ci": [
+      0.9433962264150944,
+      1.0
+    ],
+    "mrr_ci": [
+      0.9210526315789473,
+      1.0
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.012212501003107588,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.09929999941959977
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.019400002202019095
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014699995517730713
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013399985618889332
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012500007869675756
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012600008631125093
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00999998883344233
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009500014130026102
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009400013368576765
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009199982741847634
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009299983503296971
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011099997209385037
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009299983503296971
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011100026313215494
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009199982741847634
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009299983503296971
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011099997209385037
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009400013368576765
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009200011845678091
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010000017937272787
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009000010322779417
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009100011084228754
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01090002479031682
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009199982741847634
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010600022505968809
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009500014130026102
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009400013368576765
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009200011845678091
+      }
+    ]
+  },
+  {
+    "size": 152,
+    "overlap": 28,
+    "k": 2,
+    "vectors": 1152,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.9821428571428571,
+    "mrr": 0.9642857142857143,
+    "recall_ci": [
+      0.9433962264150944,
+      1.0
+    ],
+    "mrr_ci": [
+      0.9210526315789473,
+      1.0
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.01155357261138436,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.08289999095723033
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01650000922381878
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01400001929141581
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012699980288743973
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009799987310543656
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.011200027074664831
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009700015652924776
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009599985787644982
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009099981980398297
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009400013368576765
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009100011084228754
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009200011845678091
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009099981980398297
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009499985026195645
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.00969998654909432
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009000010322779417
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.009800016414374113
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009200011845678091
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.00969998654909432
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.00990001717582345
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009100011084228754
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010700023267418146
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009499985026195645
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009700015652924776
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009500014130026102
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009199982741847634
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00969998654909432
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009300012607127428
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009100011084228754
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.010000017937272787
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00890000956133008
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009100011084228754
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.009800016414374113
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.008800008799880743
+      }
+    ]
+  },
+  {
+    "size": 72,
+    "overlap": 0,
+    "k": 4,
+    "vectors": 2448,
+    "dimension": 512,
+    "n": 56,
+    "recall": 1,
+    "mrr": 0.9092261904761905,
+    "recall_ci": [
+      1.0,
+      1.0
+    ],
+    "mrr_ci": [
+      0.8511904761904762,
+      0.9613095238095238
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.015324999237366552,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.08719999459572136
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01969997538253665
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.017799990018829703
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "explicit",
+        "search_ms": 0.015199999324977398
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012900010915473104
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01610000617802143
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014899997040629387
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012900010915473104
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.02340000355616212
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.01580000389367342
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.012600008631125093
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "explicit",
+        "search_ms": 0.014300021575763822
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012399978004395962
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015300000086426735
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015099998563528061
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014100020052865148
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01270000939257443
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014400022337213159
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012399978004395962
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014599994756281376
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01379998866468668
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011999974958598614
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013999990187585354
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013500015484169126
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013999990187585354
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.01179997343569994
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014699995517730713
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012500007869675756
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015600002370774746
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012600008631125093
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.015400000847876072
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014899997040629387
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014600023860111833
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.012599979527294636
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014300021575763822
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012900010915473104
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01379998866468668
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012199976481497288
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01270000939257443
+      }
+    ]
+  },
+  {
+    "size": 72,
+    "overlap": 0,
+    "k": 6,
+    "vectors": 2448,
+    "dimension": 512,
+    "n": 56,
+    "recall": 1,
+    "mrr": 0.9092261904761905,
+    "recall_ci": [
+      1.0,
+      1.0
+    ],
+    "mrr_ci": [
+      0.8511904761904762,
+      0.9613095238095238
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.014433929858829029,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.06540000322274864
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.015600002370774746
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01619997783564031
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "explicit",
+        "search_ms": 0.015400000847876072
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015099998563528061
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.015500001609325409
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012600008631125093
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015500001609325409
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012500007869675756
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.015400000847876072
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015500001609325409
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "explicit",
+        "search_ms": 0.014699995517730713
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014699995517730713
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014200020814314485
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014500023098662496
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013500015484169126
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01379998866468668
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01179997343569994
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013299984857439995
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013100012438371778
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01470002462156117
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013900018529966474
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01400001929141581
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014699995517730713
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014999997802078724
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014500023098662496
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01209997572004795
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      }
+    ]
+  },
+  {
+    "size": 72,
+    "overlap": 0,
+    "k": 2,
+    "vectors": 2448,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.9107142857142857,
+    "mrr": 0.8839285714285714,
+    "recall_ci": [
+      0.8363636363636363,
+      0.9818181818181818
+    ],
+    "mrr_ci": [
+      0.8090909090909091,
+      0.9545454545454546
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.023244644710627784,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.5701000045519322
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.036900019040331244
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01920000067912042
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.016400008462369442
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01300001167692244
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01479999627918005
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.0137000170070678
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.01379998866468668
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01379998866468668
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013500015484169126
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01379998866468668
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013399985618889332
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013500015484169126
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013100012438371778
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013100012438371778
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01300001167692244
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012900010915473104
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012600008631125093
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012500007869675756
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013100012438371778
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013100012438371778
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012900010915473104
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01400001929141581
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013400014722719789
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013500015484169126
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013399985618889332
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013399985618889332
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.01379998866468668
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012899981811642647
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      }
+    ]
+  },
+  {
+    "size": 104,
+    "overlap": 28,
+    "k": 6,
+    "vectors": 2138,
+    "dimension": 512,
+    "n": 56,
+    "recall": 1,
+    "mrr": 0.8517857142857143,
+    "recall_ci": [
+      1.0,
+      1.0
+    ],
+    "mrr_ci": [
+      0.7720238095238096,
+      0.9260233918128654
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.013058926145147,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.0638000201433897
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.013299984857439995
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.015099998563528061
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "explicit",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.017200014553964138
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014899997040629387
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014599994756281376
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.2,
+        "kind": "switch",
+        "search_ms": 0.012999982573091984
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.012800010154023767
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011099997209385037
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013499986380338669
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01090002479031682
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.012899981811642647
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013399985618889332
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.012399978004395962
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010800024028867483
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.012899981811642647
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013100012438371778
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "switch",
+        "search_ms": 0.012399978004395962
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013399985618889332
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011100026313215494
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011999974958598614
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.012399978004395962
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010800024028867483
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013100012438371778
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012599979527294636
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010700023267418146
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012600008631125093
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010700023267418146
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012899981811642647
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012399978004395962
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.01279998105019331
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.011999974958598614
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      }
+    ]
+  },
+  {
+    "size": 104,
+    "overlap": 28,
+    "k": 4,
+    "vectors": 2138,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.9821428571428571,
+    "mrr": 0.8482142857142857,
+    "recall_ci": [
+      0.9454545454545454,
+      1.0
+    ],
+    "mrr_ci": [
+      0.7704678362573099,
+      0.9248366013071895
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.012853570037155546,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.066100008552894
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.018499995348975062
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.01610000617802143
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "explicit",
+        "search_ms": 0.015199999324977398
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01479999627918005
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014200020814314485
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011099997209385037
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.01300001167692244
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.01309998333454132
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.010800024028867483
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013499986380338669
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010600022505968809
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.012599979527294636
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01270000939257443
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "switch",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010600022505968809
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012499978765845299
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010300020221620798
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011899974197149277
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011599971912801266
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012499978765845299
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01309998333454132
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010200019460171461
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01270000939257443
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012699980288743973
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010300020221620798
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.013499986380338669
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      }
+    ]
+  },
+  {
+    "size": 72,
+    "overlap": 28,
+    "k": 6,
+    "vectors": 3456,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.9642857142857143,
+    "mrr": 0.8229166666666666,
+    "recall_ci": [
+      0.9122807017543859,
+      1.0
+    ],
+    "mrr_ci": [
+      0.7586206896551724,
+      0.8866666666666667
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.014882141320932922,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.16666666666666666,
+        "kind": "explicit",
+        "search_ms": 0.0641999940853566
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.019400002202019095
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.017900019884109497
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "explicit",
+        "search_ms": 0.016099977074190974
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012800010154023767
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.016000005416572094
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.015199999324977398
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.012600008631125093
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.015400000847876072
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.01580000389367342
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015400000847876072
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015499972505494952
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.014899997040629387
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014899997040629387
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013999990187585354
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.022799998987466097
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.015700003132224083
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01270000939257443
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014599994756281376
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014599994756281376
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01479999627918005
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014400022337213159
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011999974958598614
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011999974958598614
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.0137000170070678
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.01179997343569994
+      }
+    ]
+  },
+  {
+    "size": 72,
+    "overlap": 28,
+    "k": 4,
+    "vectors": 3456,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.9464285714285714,
+    "mrr": 0.8199404761904762,
+    "recall_ci": [
+      0.8888888888888888,
+      1.0
+    ],
+    "mrr_ci": [
+      0.7530303030303029,
+      0.8839285714285714
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.013707140169572085,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.025800021830946207
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.016700010746717453
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "explicit",
+        "search_ms": 0.015400000847876072
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012299977242946625
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015199999324977398
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.014699995517730713
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.015099998563528061
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015199999324977398
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014899997040629387
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013300013961270452
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.014899997040629387
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.014400022337213159
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.015500001609325409
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01179997343569994
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014899997040629387
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.01179997343569994
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.013999990187585354
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01379998866468668
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01479999627918005
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013999990187585354
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011899974197149277
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015300000086426735
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013699987903237343
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.013900018529966474
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013999990187585354
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011699972674250603
+      }
+    ]
+  },
+  {
+    "size": 72,
+    "overlap": 28,
+    "k": 2,
+    "vectors": 3456,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.8928571428571429,
+    "mrr": 0.8035714285714286,
+    "recall_ci": [
+      0.8214285714285714,
+      0.9636363636363636
+    ],
+    "mrr_ci": [
+      0.7327586206896551,
+      0.875
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.014648214606235601,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.09370001498609781
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.018999999156221747
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.017700018361210823
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.0158999755512923
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014899997040629387
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.015699974028393626
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.014200020814314485
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011999974958598614
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.01479999627918005
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015600002370774746
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014600023860111833
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013999990187585354
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.013999990187585354
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011200027074664831
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014599994756281376
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013900018529966474
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.0137000170070678
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013800017768517137
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01379998866468668
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013399985618889332
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013200013199821115
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01400001929141581
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014599994756281376
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013500015484169126
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014199991710484028
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.014499993994832039
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011200027074664831
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013899989426136017
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011099997209385037
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.013400014722719789
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.014399993233382702
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.011399999493733048
+      }
+    ]
+  },
+  {
+    "size": 104,
+    "overlap": 28,
+    "k": 2,
+    "vectors": 2138,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.8571428571428571,
+    "mrr": 0.8125,
+    "recall_ci": [
+      0.7592592592592593,
+      0.9454545454545454
+    ],
+    "mrr_ci": [
+      0.7090909090909091,
+      0.9090909090909091
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.012887500945778032,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.08379999781027436
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.018799997633323073
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.01610000617802143
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.014599994756281376
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013299984857439995
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013399985618889332
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.01209997572004795
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010500021744519472
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.013200013199821115
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012600008631125093
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012500007869675756
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012499978765845299
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009800016414374113
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010100018698722124
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012300006346777081
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010500021744519472
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010300020221620798
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00999998883344233
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010300020221620798
+      }
+    ]
+  },
+  {
+    "size": 104,
+    "overlap": 0,
+    "k": 6,
+    "vectors": 2138,
+    "dimension": 512,
+    "n": 56,
+    "recall": 1,
+    "mrr": 0.7675595238095239,
+    "recall_ci": [
+      1.0,
+      1.0
+    ],
+    "mrr_ci": [
+      0.6666666666666666,
+      0.8577380952380952
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.014037496709663953,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.10289999772794545
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.019400002202019095
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.017699989257380366
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.01729998621158302
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.015099998563528061
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.015099998563528061
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 0.2,
+        "kind": "switch",
+        "search_ms": 0.013999990187585354
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.014299992471933365
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.013500015484169126
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.012600008631125093
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.013300013961270452
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012999982573091984
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 0.16666666666666666,
+        "kind": "switch",
+        "search_ms": 0.01279998105019331
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013299984857439995
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "follow_up",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.2,
+        "kind": "switch",
+        "search_ms": 0.013199984095990658
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.010899995686486363
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012800010154023767
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012900010915473104
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011999974958598614
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012399978004395962
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012199976481497288
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "follow_up",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012500007869675756
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010799994925037026
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013200013199821115
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011099997209385037
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.012599979527294636
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011999974958598614
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.012499978765845299
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010700023267418146
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.013599987141788006
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010700023267418146
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010599993402138352
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.012800010154023767
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "follow_up",
+        "search_ms": 0.0109999964479357
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.01409999094903469
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010899995686486363
+      }
+    ]
+  },
+  {
+    "size": 104,
+    "overlap": 0,
+    "k": 4,
+    "vectors": 2138,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.9464285714285714,
+    "mrr": 0.7574404761904762,
+    "recall_ci": [
+      0.8909090909090909,
+      1.0
+    ],
+    "mrr_ci": [
+      0.653954802259887,
+      0.8515151515151516
+    ],
+    "follow_up_recall": 1,
+    "mean_search_ms": 0.008958928187244706,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.07360000745393336
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.014400022337213159
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006999995093792677
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.009399984264746308
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.008899980457499623
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00689999433234334
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.008100003469735384
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006900023436173797
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.008300004992634058
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006599992047995329
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.008500006515532732
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006499991286545992
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.008199975127354264
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006699992809444666
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.008800008799880743
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.008500006515532732
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006400019628927112
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.00790000194683671
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.008300004992634058
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "follow_up",
+        "search_ms": 0.006699992809444666
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.008100003469735384
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.006300018867477775
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.008400005754083395
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00689999433234334
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.007700000423938036
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006599992047995329
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.008100003469735384
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006600021151825786
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.008200004231184721
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.007399998139590025
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006799993570894003
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.007800001185387373
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.008100003469735384
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "follow_up",
+        "search_ms": 0.006399990525096655
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.008299975888803601
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006599992047995329
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.00790000194683671
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006699992809444666
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.008499977411702275
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006199989002197981
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.008100003469735384
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009099981980398297
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.008400005754083395
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.00790000194683671
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006500020390376449
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.008000002708286047
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.007599999662488699
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006499991286545992
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.008000002708286047
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006199989002197981
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.25,
+        "kind": "explicit",
+        "search_ms": 0.008000002708286047
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "follow_up",
+        "search_ms": 0.006199989002197981
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 0.3333333333333333,
+        "kind": "switch",
+        "search_ms": 0.007800001185387373
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.006100017344579101
+      }
+    ]
+  },
+  {
+    "size": 104,
+    "overlap": 0,
+    "k": 2,
+    "vectors": 2138,
+    "dimension": 512,
+    "n": 56,
+    "recall": 0.7678571428571429,
+    "mrr": 0.7053571428571429,
+    "recall_ci": [
+      0.6346153846153846,
+      0.8833333333333333
+    ],
+    "mrr_ci": [
+      0.5648148148148148,
+      0.8269230769230769
+    ],
+    "follow_up_recall": 0.875,
+    "mean_search_ms": 0.01291250009671785,
+    "records": [
+      {
+        "id": "dev-01/1",
+        "dialogue": "dev-01",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.0957000011112541
+      },
+      {
+        "id": "dev-01/2",
+        "dialogue": "dev-01",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.018099992303177714
+      },
+      {
+        "id": "dev-01/3",
+        "dialogue": "dev-01",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.016699981642886996
+      },
+      {
+        "id": "dev-02/1",
+        "dialogue": "dev-02",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.016000005416572094
+      },
+      {
+        "id": "dev-02/2",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.01069999416358769
+      },
+      {
+        "id": "dev-02/3",
+        "dialogue": "dev-02",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.013400014722719789
+      },
+      {
+        "id": "dev-03/1",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.013399985618889332
+      },
+      {
+        "id": "dev-03/2",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010700023267418146
+      },
+      {
+        "id": "dev-03/3",
+        "dialogue": "dev-03",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.012100004823878407
+      },
+      {
+        "id": "dev-03/4",
+        "dialogue": "dev-03",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-04/1",
+        "dialogue": "dev-04",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.012500007869675756
+      },
+      {
+        "id": "dev-04/2",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010200019460171461
+      },
+      {
+        "id": "dev-04/3",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.01200000406242907
+      },
+      {
+        "id": "dev-04/4",
+        "dialogue": "dev-04",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010499992640689015
+      },
+      {
+        "id": "dev-05/1",
+        "dialogue": "dev-05",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-05/2",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010100018698722124
+      },
+      {
+        "id": "dev-05/3",
+        "dialogue": "dev-05",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-06/1",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-06/2",
+        "dialogue": "dev-06",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-06/3",
+        "dialogue": "dev-06",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-07/1",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-07/2",
+        "dialogue": "dev-07",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-07/3",
+        "dialogue": "dev-07",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-07/4",
+        "dialogue": "dev-07",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "follow_up",
+        "search_ms": 0.009899988071992993
+      },
+      {
+        "id": "dev-08/1",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011900003300979733
+      },
+      {
+        "id": "dev-08/2",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010399991879239678
+      },
+      {
+        "id": "dev-08/3",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011500000255182385
+      },
+      {
+        "id": "dev-08/4",
+        "dialogue": "dev-08",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-09/1",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-09/2",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.00999998883344233
+      },
+      {
+        "id": "dev-09/3",
+        "dialogue": "dev-09",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-10/1",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-10/2",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-10/3",
+        "dialogue": "dev-10",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-11/1",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-11/2",
+        "dialogue": "dev-11",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "follow_up",
+        "search_ms": 0.00999998883344233
+      },
+      {
+        "id": "dev-11/3",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-11/4",
+        "dialogue": "dev-11",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010200019460171461
+      },
+      {
+        "id": "dev-12/1",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.01170000177808106
+      },
+      {
+        "id": "dev-12/2",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-12/3",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.012400007108226418
+      },
+      {
+        "id": "dev-12/4",
+        "dialogue": "dev-12",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010199990356341004
+      },
+      {
+        "id": "dev-13/1",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.011800002539530396
+      },
+      {
+        "id": "dev-13/2",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010400020983070135
+      },
+      {
+        "id": "dev-13/3",
+        "dialogue": "dev-13",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011600001016631722
+      },
+      {
+        "id": "dev-14/1",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "explicit",
+        "search_ms": 0.011399999493733048
+      },
+      {
+        "id": "dev-14/2",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-14/3",
+        "dialogue": "dev-14",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "switch",
+        "search_ms": 0.012200005585327744
+      },
+      {
+        "id": "dev-15/1",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 0.5,
+        "kind": "explicit",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-15/2",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010099989594891667
+      },
+      {
+        "id": "dev-15/3",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "switch",
+        "search_ms": 0.011099997209385037
+      },
+      {
+        "id": "dev-15/4",
+        "dialogue": "dev-15",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.010299991117790341
+      },
+      {
+        "id": "dev-16/1",
+        "dialogue": "dev-16",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "explicit",
+        "search_ms": 0.011299998732283711
+      },
+      {
+        "id": "dev-16/2",
+        "dialogue": "dev-16",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "follow_up",
+        "search_ms": 0.009800016414374113
+      },
+      {
+        "id": "dev-16/3",
+        "dialogue": "dev-16",
+        "hit": 0,
+        "rr": 0.0,
+        "kind": "switch",
+        "search_ms": 0.011199997970834374
+      },
+      {
+        "id": "dev-16/4",
+        "dialogue": "dev-16",
+        "hit": 1,
+        "rr": 1.0,
+        "kind": "follow_up",
+        "search_ms": 0.009799987310543656
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+﻿method,id,kind,question,reference_answer,generated_answer,expected_sources,retrieved,ref_ids,retrieval_recall,answer_ok,refs_cover_all,format_ok,joint
+dense,Q01,fact,論文實作選哪個影片模型來取得檢索向量？,InternVideo2。,InternVideo2,P02,P05 P02 P26,P02,1.0,True,True,True,True
+dense,Q02,fact,為了縮小選幀搜尋，作者用什麼分群演算法？每一群用哪張畫面當代表？,使用 k-means++ 分群，每一群取距離群中心最近的畫格。,作者使用 k-means++ 分群演算法；每一群使用距離群中心最近的一張畫面當代表。,P06,P07 P06 P05,P06,1.0,True,True,True,True
+dense,Q03,fact,人工評估使用幾道題、幾位評審，以及幾點量尺？,50 道問題、12 位評審，採五點 Likert 量尺。,人工評估使用50道題、12位評審，以及五點量尺。,P22,P22 P15 P08,P22,1.0,True,True,True,True
+dense,Q04,fact,附錄的生成畫格評分器使用哪個視覺模型的特徵？加上幾層 MLP，如何比較畫格和問題？,CLIP 特徵上加三層 MLP，對平均畫格表示和問題表示做內積。,附錄的生成畫格評分器使用 CLIP 特徵，加上三層 MLP，通過對平均畫格表示和問題表示做內積來比較畫格和問題。,P08,P08 P11 P16,P08,1.0,True,True,True,True
+dense,Q05,fact,論文使用哪四種自動指標衡量答案品質？,ROUGE-L、BLEU-4、BERTScore 和 G-Eval。,ROUGE-L、BLEU-4、BERTScore、G-Eval,P14,P14 P15 P20,P14,1.0,True,True,True,True
+dense,Q06,fact,附錄 A.1 的生成實作最後使用幾支檢索影片？增加影片數的代價是什麼？,使用一支影片。加入更多影片計算成本變高，生成表現差異有限。,1支,P26,P26 P05 P16,P26,1.0,False,True,True,False
+dense,Q07,fact,自動產生的教學問答，為什麼要避免只問某一個畫格的偶然細節？,較通用的查詢能由多支相關影片回答，也更適合在大型影片庫檢索。,避免只問某一個畫格的偶然細節，是因為這樣的問題無法由多部相關影片共同回答，缺乏一般性與教學價值；相反地，改問較一般的教學問題，能讓學生從多個情境中學習，提升理解的廣度與深度。此設計透過大型視覺語言模型從個別影片產生合成問答，並刻意避免綁死單一畫面的偶然細節（如氣球顏色），以確保問題具有可解釋性與教學意義。此做法在「合成題避免綁死單一畫面」（P11）中明確提出，作為教學問答設計的原則。,P11,P11 P04 P08,P11,1.0,True,True,True,True
+dense,Q08,fact,在論文的融合設定中，文字權重 α 約落在哪個範圍時最佳？,約 0.5 到 0.7。,0.5到0.7,P18,P18 P24 P11,P18,1.0,True,True,True,True
+dense,Q09,number,表 2 的 R@10 究竟是多少？請分別提供純視覺、純文字和特徵融合的三個值。,純視覺 0.288、純文字 0.388、融合 0.442。,"純視覺: 0.288, 純文字: 0.388, 特徵融合: 0.442",P17,P17 P19 P20,P17,1.0,True,True,True,True
+dense,Q10,number,依表 3，均勻取樣和自適應畫格取樣的生成 ROUGE-L 各是多少？,均勻取樣 21.04，自適應取樣 23.24。,均勻取樣：21.04，自適應取樣：23.24,P20,P20 P08 P19,P20,1.0,True,True,True,True
+dense,Q11,number,表 5 人工評分中，Naïve 與 VideoRAG-VT 的平均各是多少？,Naïve 1.833，VideoRAG-VT 4.043。,"Naïve: 1.833, VideoRAG-VT: 4.043",P23,P23 P22 P20,P23,1.0,True,True,True,True
+dense,Q12,number,表 4 在 VideoRAG-VT 加入一般文字文件前後，G-Eval 各是多少？,加入前 2.104，加入後 2.048。,加入前：2.104，加入後：2.048,P24,P24 P14 P15,P24,1.0,True,True,True,True
+dense,Q13,number,表 6 的隨機影片、模型檢索影片、Oracle 影片，ROUGE-L 各是多少？,隨機 24.29、模型檢索 25.42、Oracle 26.19。,隨機影片：24.29，模型檢索影片：25.42，Oracle 影片：26.19,P25,P25 P26 P17,P25,1.0,True,True,True,True
+dense,Q14,number,表 3 的純視覺檢索 R@5，從均勻取樣改為自適應畫格後是多少到多少？,由 0.193 改為 0.249。,0.193到0.249,P19,P19 P20 P08,P19,1.0,True,True,True,True
+dense,Q15,multi,資料沒有字幕時，作者用哪個模型補出文字？補出的文字可用在哪兩個階段？,Whisper 將音訊轉成文字，補上的文字可用於影片檢索與回答生成。,作者使用 Whisper 模型補出文字；補出的文字可用在影片檢索和回答生成兩個階段。,P09 P16,P03 P09 P16,P09 P16,1.0,True,True,True,True
+dense,Q16,multi,把一則文字查詢對到影片時，哪個編碼模型提供表示？最後又用什麼相似度對影片排名？,以 InternVideo2 編碼，使用餘弦相似度排名。,影片使用 InternVideo2 的影片編碼器進行表示，文字問題使用文字編碼器編碼；最後使用餘弦相似度對影片進行排名。,P01 P02,P03 P01 P02,P02 P01,1.0,True,True,True,True
+dense,Q17,multi,等距抽畫格有什麼風險？以表 3 純視覺檢索為例，替代方案將 R@1 從多少推到多少？,可能錯過關鍵畫格而保留重複或無關畫格。自適應取樣將純視覺 R@1 由 0.054 提到 0.079。,提供的論文證據沒有足夠資料回答。,P04 P19,P16 P08 P04,,0.5,False,False,True,False
+dense,Q18,multi,檢索和生成各自選幀時，哪個階段會額外用問題決定選哪些畫格？論文中兩個階段各設定多少張畫格？,只有生成階段會用問題來選幀。檢索實作用 4 張，生成用 32 張。,檢索階段不會額外用問題決定選哪些畫格，生成階段會用問題決定選哪些畫格。檢索階段設定為 4 張畫格，生成階段設定為 32 張畫格。,P05 P16,P05 P08 P16,P05 P16,1.0,True,True,True,True
+dense,Q19,multi,Oracle 從哪裡拿到影片？在附錄 B 裡，它和模型檢索的 ROUGE-L 各是多少？,Oracle 取 HowTo100M 與題目預先標註配對的正確影片，ROUGE-L 26.19；模型檢索是 25.42。,提供的論文證據沒有足夠資料回答。,P21 P25,P25 P26 P21,,1.0,False,False,True,False
+dense,Q20,multi,有人工參考答案的原始教學題庫是什麼？實驗使用哪個檢索影片庫，又從前者抽幾題做人評？,WikiHowQA 提供人工問答，檢索影片來源 HowTo100M，人工評估抽 50 題。,有人工參考答案的原始教學題庫是 WikiHowQA；實驗使用 HowTo100M 作為檢索影片庫；從 WikiHowQA 抽題做人評。,P10 P22,P10 P05 P02,P10,0.5,False,False,True,False
+dense,Q21,multi,VideoRAG-V 和 VideoRAG-VT 的生成上下文差在哪裡？VT 在人工評估中平均幾分？,V 只用影片畫格，VT 加入影片的字幕或轉錄文字。VT 的人工平均分為 4.043。,VideoRAG-V 的生成上下文只包含影片畫格，而 VideoRAG-VT 的生成上下文同時包含影片畫格和影片文字轉錄。VideoRAG-VT 在人工評估中平均得分为 4.043。,P13 P23,P23 P13 P22,P13 P23,1.0,True,True,True,True
+dense,Q22,multi,表 2 為何文字特徵通常比純視覺更擅長對齊查詢？兩者融合後 R@1 是多少？,文字查詢和文字特徵在語意上較接近，純視覺存在模態落差，融合的 R@1 是 0.103。,文字特徵通常比純視覺更擅長對齊查詢，是因為文字問題在語意上更靠近影片的文字特徵，且模態落差導致純視覺特徵表現較差；融合後的檢索表現最佳，其 R@1 為 0.103。,P17 P18,P17 P18 P19,P17 P18,1.0,True,True,True,True
+dense,Q23,unsupported,論文有多少毫秒的 RTX 4090 平均單次作答延遲？請給精確數值。,所提供的論文證據沒有 RTX 4090 單次回答的平均延遲測量。,提供的論文證據沒有足夠資料回答。,,P20 P16 P15,,,True,True,True,True
+dense,Q24,unsupported,論文對本課程 Charge C2 行動電源錄影，報告了多少影片問答準確率？,這支課程示範影片不屬於論文的實驗資料，無此準確率。,提供的論文證據沒有足夠資料回答。,,P25 P10 P16,,,True,True,True,True
+graph_1hop,Q01,fact,論文實作選哪個影片模型來取得檢索向量？,InternVideo2。,InternVideo2,P02,P05 P02 P25,P02,1.0,True,True,True,True
+graph_1hop,Q02,fact,為了縮小選幀搜尋，作者用什麼分群演算法？每一群用哪張畫面當代表？,使用 k-means++ 分群，每一群取距離群中心最近的畫格。,作者使用 k-means++ 分群演算法；每一群使用距離群中心最近的一張畫面當代表。,P06,P07 P06 P05,P06,1.0,True,True,True,True
+graph_1hop,Q03,fact,人工評估使用幾道題、幾位評審，以及幾點量尺？,50 道問題、12 位評審，採五點 Likert 量尺。,人工評估使用50道題、12位評審，以及五點量尺。,P22,P22 P15 P23,P22,1.0,True,True,True,True
+graph_1hop,Q04,fact,附錄的生成畫格評分器使用哪個視覺模型的特徵？加上幾層 MLP，如何比較畫格和問題？,CLIP 特徵上加三層 MLP，對平均畫格表示和問題表示做內積。,附錄的生成畫格評分器使用 CLIP 特徵，加上三層 MLP。它通過對平均畫格表示和問題表示做內積來比較畫格和問題。,P08,P08 P16 P05,P08,1.0,True,True,True,True
+graph_1hop,Q05,fact,論文使用哪四種自動指標衡量答案品質？,ROUGE-L、BLEU-4、BERTScore 和 G-Eval。,ROUGE-L、BLEU-4、BERTScore、G-Eval,P14,P14 P20 P05,P14,1.0,True,True,True,True
+graph_1hop,Q06,fact,附錄 A.1 的生成實作最後使用幾支檢索影片？增加影片數的代價是什麼？,使用一支影片。加入更多影片計算成本變高，生成表現差異有限。,1支检索影片；增加影片数的代价是计算成本较高，而生成表现差异不大。,P26,P26 P05 P21,P26,1.0,True,True,True,True
+graph_1hop,Q07,fact,自動產生的教學問答，為什麼要避免只問某一個畫格的偶然細節？,較通用的查詢能由多支相關影片回答，也更適合在大型影片庫檢索。,避免只問某一個畫格的偶然細節，是因為這樣的問題缺乏普遍性與上下文關聯，無法由多部相關影片共同回答，且可能過度依賴個別畫面的偶然特徵（如氣球顏色）。論文透過大型視覺語言模型產生合成問答，改問較一般、具有教學意義的問題，以確保問題能涵蓋更多上下文、提升教學相關性與回答的穩定性。此做法在附錄 A.2 中明確指出，目的是避免綁死單一畫面，提高問答的適用性與教育價值。,P11,P04 P16 P11,P11,1.0,True,True,True,True
+graph_1hop,Q08,fact,在論文的融合設定中，文字權重 α 約落在哪個範圍時最佳？,約 0.5 到 0.7。,0.5到0.7,P18,P18 P03 P24,P18,1.0,True,True,True,True
+graph_1hop,Q09,number,表 2 的 R@10 究竟是多少？請分別提供純視覺、純文字和特徵融合的三個值。,純視覺 0.288、純文字 0.388、融合 0.442。,"純視覺: 0.288, 純文字: 0.388, 特徵融合: 0.442",P17,P17 P19 P18,P17,1.0,True,True,True,True
+graph_1hop,Q10,number,依表 3，均勻取樣和自適應畫格取樣的生成 ROUGE-L 各是多少？,均勻取樣 21.04，自適應取樣 23.24。,均勻取樣: 21.04，自適應取樣: 23.24,P20,P20 P08 P19,P20,1.0,True,True,True,True
+graph_1hop,Q11,number,表 5 人工評分中，Naïve 與 VideoRAG-VT 的平均各是多少？,Naïve 1.833，VideoRAG-VT 4.043。,"Naïve: 1.833, VideoRAG-VT: 4.043",P23,P23 P22 P20,P23,1.0,True,True,True,True
+graph_1hop,Q12,number,表 4 在 VideoRAG-VT 加入一般文字文件前後，G-Eval 各是多少？,加入前 2.104，加入後 2.048。,加入前：2.104，加入後：2.048,P24,P24 P23 P14,P24,1.0,True,True,True,True
+graph_1hop,Q13,number,表 6 的隨機影片、模型檢索影片、Oracle 影片，ROUGE-L 各是多少？,隨機 24.29、模型檢索 25.42、Oracle 26.19。,隨機影片：24.29，模型檢索影片：25.42，Oracle 影片：26.19,P25,P25 P21 P26,P25,1.0,True,True,True,True
+graph_1hop,Q14,number,表 3 的純視覺檢索 R@5，從均勻取樣改為自適應畫格後是多少到多少？,由 0.193 改為 0.249。,0.193到0.249,P19,P19 P20 P04,P19,1.0,True,True,True,True
+graph_1hop,Q15,multi,資料沒有字幕時，作者用哪個模型補出文字？補出的文字可用在哪兩個階段？,Whisper 將音訊轉成文字，補上的文字可用於影片檢索與回答生成。,作者使用自動語音辨識（ASR）模型補出文字；補出的文字可用在影片檢索和回答生成兩個階段。,P09 P16,P03 P09 P12,P09,0.5,False,False,True,False
+graph_1hop,Q16,multi,把一則文字查詢對到影片時，哪個編碼模型提供表示？最後又用什麼相似度對影片排名？,以 InternVideo2 編碼，使用餘弦相似度排名。,文字使用文字編碼器編碼，影片使用InternVideo2作為影片編碼器進行表示；最後使用餘弦相似度對影片進行排名。,P01 P02,P03 P01 P02,P02 P01,1.0,True,True,True,True
+graph_1hop,Q17,multi,等距抽畫格有什麼風險？以表 3 純視覺檢索為例，替代方案將 R@1 從多少推到多少？,可能錯過關鍵畫格而保留重複或無關畫格。自適應取樣將純視覺 R@1 由 0.054 提到 0.079。,替代方案（自適應取樣）將 R@1 從 0.054 推到 0.079,P04 P19,P16 P04 P19,P19,1.0,False,False,True,False
+graph_1hop,Q18,multi,檢索和生成各自選幀時，哪個階段會額外用問題決定選哪些畫格？論文中兩個階段各設定多少張畫格？,只有生成階段會用問題來選幀。檢索實作用 4 張，生成用 32 張。,生成階段會額外用問題決定選哪些畫格；檢索階段設定為4張畫格，生成階段設定為32張畫格。,P05 P16,P16 P05 P04,P16 P05,1.0,True,True,True,True
+graph_1hop,Q19,multi,Oracle 從哪裡拿到影片？在附錄 B 裡，它和模型檢索的 ROUGE-L 各是多少？,Oracle 取 HowTo100M 與題目預先標註配對的正確影片，ROUGE-L 26.19；模型檢索是 25.42。,Oracle從HowTo100M資料集中拿取已為問題配對的標註正確影片；附錄B中，Oracle的ROUGE-L為26.19，模型檢索的ROUGE-L為25.42。,P21 P25,P25 P21 P26,P21 P25,1.0,True,True,True,True
+graph_1hop,Q20,multi,有人工參考答案的原始教學題庫是什麼？實驗使用哪個檢索影片庫，又從前者抽幾題做人評？,WikiHowQA 提供人工問答，檢索影片來源 HowTo100M，人工評估抽 50 題。,提供的論文證據沒有足夠資料回答。,P10 P22,P05 P10 P02,,0.5,False,False,False,False
+graph_1hop,Q21,multi,VideoRAG-V 和 VideoRAG-VT 的生成上下文差在哪裡？VT 在人工評估中平均幾分？,V 只用影片畫格，VT 加入影片的字幕或轉錄文字。VT 的人工平均分為 4.043。,VideoRAG-V 的生成上下文只包含影片畫格，而 VideoRAG-VT 的生成上下文同時包含影片畫格和影片文字轉錄。VideoRAG-VT 在人工評估中平均得分为 4.043。,P13 P23,P23 P13 P22,P13 P23,1.0,True,True,True,True
+graph_1hop,Q22,multi,表 2 為何文字特徵通常比純視覺更擅長對齊查詢？兩者融合後 R@1 是多少？,文字查詢和文字特徵在語意上較接近，純視覺存在模態落差，融合的 R@1 是 0.103。,文字特徵通常比純視覺更擅長對齊查詢，是因為文字問題在語意上更靠近影片的文字特徵，且模態落差導致純視覺特徵表現較差；融合後的檢索表現最佳，其 R@1 為 0.103。,P17 P18,P17 P18 P19,P17 P18,1.0,True,True,True,True
+graph_1hop,Q23,unsupported,論文有多少毫秒的 RTX 4090 平均單次作答延遲？請給精確數值。,所提供的論文證據沒有 RTX 4090 單次回答的平均延遲測量。,提供的論文證據沒有足夠資料回答。,,P04 P07 P20,,,True,True,True,True
+graph_1hop,Q24,unsupported,論文對本課程 Charge C2 行動電源錄影，報告了多少影片問答準確率？,這支課程示範影片不屬於論文的實驗資料，無此準確率。,提供的論文證據沒有足夠資料回答。,,P10 P01 P02,,,True,True,True,True
+graph_2hop,Q01,fact,論文實作選哪個影片模型來取得檢索向量？,InternVideo2。,InternVideo2,P02,P05 P02 P25,P02,1.0,True,True,True,True
+graph_2hop,Q02,fact,為了縮小選幀搜尋，作者用什麼分群演算法？每一群用哪張畫面當代表？,使用 k-means++ 分群，每一群取距離群中心最近的畫格。,作者使用 k-means++ 分群演算法；每一群使用距離群中心最近的一張畫面當代表。,P06,P07 P06 P05,P06,1.0,True,True,True,True
+graph_2hop,Q03,fact,人工評估使用幾道題、幾位評審，以及幾點量尺？,50 道問題、12 位評審，採五點 Likert 量尺。,人工評估使用50道題、12位評審，以及五點量尺。,P22,P22 P15 P23,P22,1.0,True,True,True,True
+graph_2hop,Q04,fact,附錄的生成畫格評分器使用哪個視覺模型的特徵？加上幾層 MLP，如何比較畫格和問題？,CLIP 特徵上加三層 MLP，對平均畫格表示和問題表示做內積。,附錄的生成畫格評分器使用 CLIP 特徵，加上三層 MLP。它通過對平均畫格表示和問題表示做內積來比較畫格和問題。,P08,P08 P05 P16,P08,1.0,True,True,True,True
+graph_2hop,Q05,fact,論文使用哪四種自動指標衡量答案品質？,ROUGE-L、BLEU-4、BERTScore 和 G-Eval。,ROUGE-L、BLEU-4、BERTScore、G-Eval,P14,P14 P15 P02,P14,1.0,True,True,True,True
+graph_2hop,Q06,fact,附錄 A.1 的生成實作最後使用幾支檢索影片？增加影片數的代價是什麼？,使用一支影片。加入更多影片計算成本變高，生成表現差異有限。,1支,P26,P26 P05 P16,P26,1.0,False,True,True,False
+graph_2hop,Q07,fact,自動產生的教學問答，為什麼要避免只問某一個畫格的偶然細節？,較通用的查詢能由多支相關影片回答，也更適合在大型影片庫檢索。,避免只問某一個畫格的偶然細節，是因為這樣的問題缺乏普遍性與上下文支持，無法由多部相關影片共同回答，容易導致教學內容的不穩定與不具代表性。根據證據 P11，論文透過大型視覺語言模型產生合成問答，刻意避免只問特定畫格內的偶然細節（如單一片中的氣球顏色），而是改問能由多部相關影片回答、較一般的教學問題，以提升問題的可泛化性與教學價值。這與 P04 中提到的「固定時間間隔取樣可能漏掉關鍵動作，卻留下重複或無關畫面」相呼應，強調需避免過度依賴單一畫格的偶然細節，以確保問答內容能反映完整上下文與教學意義。,P11,P04 P11 P16,P11 P04,1.0,True,True,True,True
+graph_2hop,Q08,fact,在論文的融合設定中，文字權重 α 約落在哪個範圍時最佳？,約 0.5 到 0.7。,0.5到0.7,P18,P18 P05 P03,P18,1.0,True,True,True,True
+graph_2hop,Q09,number,表 2 的 R@10 究竟是多少？請分別提供純視覺、純文字和特徵融合的三個值。,純視覺 0.288、純文字 0.388、融合 0.442。,"純視覺: 0.288, 純文字: 0.388, 特徵融合: 0.442",P17,P17 P19 P18,P17,1.0,True,True,True,True
+graph_2hop,Q10,number,依表 3，均勻取樣和自適應畫格取樣的生成 ROUGE-L 各是多少？,均勻取樣 21.04，自適應取樣 23.24。,均勻取樣：21.04，自適應取樣：23.24,P20,P20 P08 P19,P20,1.0,True,True,True,True
+graph_2hop,Q11,number,表 5 人工評分中，Naïve 與 VideoRAG-VT 的平均各是多少？,Naïve 1.833，VideoRAG-VT 4.043。,"Naïve: 1.833, VideoRAG-VT: 4.043",P23,P23 P22 P15,P23,1.0,True,True,True,True
+graph_2hop,Q12,number,表 4 在 VideoRAG-VT 加入一般文字文件前後，G-Eval 各是多少？,加入前 2.104，加入後 2.048。,加入前：2.104，加入後：2.048,P24,P24 P14 P15,P24,1.0,True,True,True,True
+graph_2hop,Q13,number,表 6 的隨機影片、模型檢索影片、Oracle 影片，ROUGE-L 各是多少？,隨機 24.29、模型檢索 25.42、Oracle 26.19。,隨機影片: 24.29，模型檢索影片: 25.42，Oracle 影片: 26.19,P25,P25 P26 P21,P25,1.0,True,True,True,True
+graph_2hop,Q14,number,表 3 的純視覺檢索 R@5，從均勻取樣改為自適應畫格後是多少到多少？,由 0.193 改為 0.249。,0.193到0.249,P19,P19 P20 P17,P19,1.0,True,True,True,True
+graph_2hop,Q15,multi,資料沒有字幕時，作者用哪個模型補出文字？補出的文字可用在哪兩個階段？,Whisper 將音訊轉成文字，補上的文字可用於影片檢索與回答生成。,作者使用自動語音辨識（ASR）模型補出文字；補出的文字可用在影片檢索和回答生成兩個階段。,P09 P16,P03 P09 P12,P09,0.5,False,False,True,False
+graph_2hop,Q16,multi,把一則文字查詢對到影片時，哪個編碼模型提供表示？最後又用什麼相似度對影片排名？,以 InternVideo2 編碼，使用餘弦相似度排名。,影片使用 InternVideo2 的影片編碼器進行表示，文字問題使用文字編碼器編碼；最後使用餘弦相似度對影片進行排名。,P01 P02,P03 P01 P02,P02 P01,1.0,True,True,True,True
+graph_2hop,Q17,multi,等距抽畫格有什麼風險？以表 3 純視覺檢索為例，替代方案將 R@1 從多少推到多少？,可能錯過關鍵畫格而保留重複或無關畫格。自適應取樣將純視覺 R@1 由 0.054 提到 0.079。,替代方案將 R@1 從 0.054 推到 0.079,P04 P19,P04 P16 P19,P19,1.0,False,False,True,False
+graph_2hop,Q18,multi,檢索和生成各自選幀時，哪個階段會額外用問題決定選哪些畫格？論文中兩個階段各設定多少張畫格？,只有生成階段會用問題來選幀。檢索實作用 4 張，生成用 32 張。,檢索階段不會額外用問題決定選哪些畫格，生成階段會用問題決定選哪些畫格。檢索階段設定為每支影片使用 4 張畫格，生成階段設定為 32 張畫格。若影片短於 32 秒，則按每秒 1 張取樣並使用可取的全部畫格。,P05 P16,P05 P16 P04,P05 P16,1.0,True,True,True,True
+graph_2hop,Q19,multi,Oracle 從哪裡拿到影片？在附錄 B 裡，它和模型檢索的 ROUGE-L 各是多少？,Oracle 取 HowTo100M 與題目預先標註配對的正確影片，ROUGE-L 26.19；模型檢索是 25.42。,Oracle從HowTo100M資料集中拿取已為問題配對的標註正確影片；附錄B中，Oracle的ROUGE-L為26.19，模型檢索的ROUGE-L為25.42。,P21 P25,P25 P21 P26,P21 P25,1.0,True,True,True,True
+graph_2hop,Q20,multi,有人工參考答案的原始教學題庫是什麼？實驗使用哪個檢索影片庫，又從前者抽幾題做人評？,WikiHowQA 提供人工問答，檢索影片來源 HowTo100M，人工評估抽 50 題。,有人工參考答案的原始教學題庫是 WikiHowQA；實驗使用 HowTo100M 作為檢索影片庫；從 WikiHowQA 抽題做人評。,P10 P22,P10 P05 P02,P10,0.5,False,False,True,False
+graph_2hop,Q21,multi,VideoRAG-V 和 VideoRAG-VT 的生成上下文差在哪裡？VT 在人工評估中平均幾分？,V 只用影片畫格，VT 加入影片的字幕或轉錄文字。VT 的人工平均分為 4.043。,VideoRAG-V 的生成上下文只包含影片畫格，而 VideoRAG-VT 的生成上下文同時包含影片畫格和影片文字轉錄。VideoRAG-VT 在人工評估中平均得分为 4.043。,P13 P23,P23 P13 P22,P13 P23,1.0,True,True,True,True
+graph_2hop,Q22,multi,表 2 為何文字特徵通常比純視覺更擅長對齊查詢？兩者融合後 R@1 是多少？,文字查詢和文字特徵在語意上較接近，純視覺存在模態落差，融合的 R@1 是 0.103。,文字特徵通常比純視覺更擅長對齊查詢，是因為文字問題在語意上更靠近影片的文字特徵，且模態落差導致純視覺特徵表現較差；融合後的檢索表現最佳，其 R@1 為 0.103。,P17 P18,P17 P18 P19,P17 P18,1.0,True,True,True,True
+graph_2hop,Q23,unsupported,論文有多少毫秒的 RTX 4090 平均單次作答延遲？請給精確數值。,所提供的論文證據沒有 RTX 4090 單次回答的平均延遲測量。,提供的論文證據沒有足夠資料回答。,,P04 P16 P07,,,True,True,True,True
+graph_2hop,Q24,unsupported,論文對本課程 Charge C2 行動電源錄影，報告了多少影片問答準確率？,這支課程示範影片不屬於論文的實驗資料，無此準確率。,提供的論文證據沒有足夠資料回答。,,P25 P10 P01,,,True,True,True,True

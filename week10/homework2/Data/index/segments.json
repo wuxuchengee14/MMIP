@@ -1,0 +1,197 @@
+{
+  "models": {
+    "whisper": [
+      "openai/whisper-base",
+      "e37978b90ca9030d5170a5c07aadb050351a65bb"
+    ],
+    "vlm": [
+      "Qwen/Qwen3-VL-2B-Instruct",
+      "89644892e4d85e24eaac8bacfd4f463576704203"
+    ],
+    "bge": [
+      "BAAI/bge-small-zh-v1.5",
+      "7999e1d3359715c523056ef9478215996d62a620"
+    ]
+  },
+  "videos": [
+    {
+      "id": "dock",
+      "file": "videos/dock.mp4",
+      "sha256": "53ab43e19471ff6d4c061b945e530980a5e1909879518bf2da646eccc1a21758",
+      "audio_stream": true,
+      "duration_seconds": 21.0
+    },
+    {
+      "id": "keyboard",
+      "file": "videos/keyboard.mp4",
+      "sha256": "08777e705ca9e31f09955652ce1f8c3bd23ceead0ddc2a22cd4b62d0746f4f49",
+      "audio_stream": true,
+      "duration_seconds": 21.0
+    },
+    {
+      "id": "battery",
+      "file": "videos/battery.mp4",
+      "sha256": "2c8183d3cdca51b2cec4f2a929e70e7e0e2b24505d9d9a878993d3811dc93814",
+      "audio_stream": false,
+      "duration_seconds": 21.0
+    }
+  ],
+  "segments": [
+    {
+      "id": "dock-01",
+      "video": "dock",
+      "start": 0,
+      "end": 7,
+      "frames": [
+        "frames/dock-01-1.jpg",
+        "frames/dock-01-2.jpg"
+      ],
+      "frame_times": [
+        2.8,
+        5.11
+      ],
+      "transcript": "外接螢幕以前,電源至少需要60瓦。",
+      "caption": "- 被選取的按鈕：Connect host\n- 右側面板顯示的欄位與值：Host port, USB-C\n- 按鈕的顏色：深綠色\n- 面板的背景色：深綠色\n- 面板文字的顏色：淺綠色\n- 面板文字的字體：粗體\n- 面板文字的大小：大\n-",
+      "visual_evidence": "被選取的按鈕：Connect host\n右側面板顯示的欄位與值：Host port, USB-C\n顯示項目：主機連接埠"
+    },
+    {
+      "id": "dock-02",
+      "video": "dock",
+      "start": 7,
+      "end": 14,
+      "frames": [
+        "frames/dock-02-1.jpg",
+        "frames/dock-02-2.jpg"
+      ],
+      "frame_times": [
+        9.8,
+        12.11
+      ],
+      "transcript": "插上螢幕線後,請等待5秒鐘。",
+      "caption": "- 被選取的按鈕：Connect HDI\n- 右側面板顯示的欄位與值：Display output\n- 欄位值：HDMI 2\n- 按鈕顏色：綠色\n- 面板背景色：深綠色\n- 文字顏色：白色\n- 文字大小：中等\n- 按鈕文字：Connect host\n- 按",
+      "visual_evidence": "被選取的按鈕：Connect HDI\n右側面板顯示的欄位與值：Display output\n欄位值：HDMI 2\n顯示項目：螢幕輸出"
+    },
+    {
+      "id": "dock-03",
+      "video": "dock",
+      "start": 14,
+      "end": 21,
+      "frames": [
+        "frames/dock-03-1.jpg",
+        "frames/dock-03-2.jpg"
+      ],
+      "frame_times": [
+        16.8,
+        19.11
+      ],
+      "transcript": "卻認設定前,請把螢幕接換為延伸模式。",
+      "caption": "- 被選取的按鈕：Check resolution\n- 右側面板顯示的欄位與值：Resolution\n- 欄位值：2560 × 1440\n- 按鈕顏色：深綠色\n- 面板背景色：深綠色\n- 按鈕文字：Check resolution\n- 按鈕文字：Connect host\n- �",
+      "visual_evidence": "被選取的按鈕：Check resolution\n右側面板顯示的欄位與值：Resolution\n欄位值：2560 × 1440\n顯示項目：解析度"
+    },
+    {
+      "id": "keyboard-01",
+      "video": "keyboard",
+      "start": 0,
+      "end": 7,
+      "frames": [
+        "frames/keyboard-01-1.jpg",
+        "frames/keyboard-01-2.jpg"
+      ],
+      "frame_times": [
+        2.8,
+        5.11
+      ],
+      "transcript": "這次是飯食用第二組藍牙頻道。",
+      "caption": "- 被選取的按鈕：Select channel\n- 右側面板顯示的欄位與值：Bluetooth channel, CH 2\n- 按鈕的顏色：深綠色\n- 面板的背景色：深綠色\n- 面板文字的顏色：淺綠色\n- 面板文字的字體：粗體\n- 面板文字的大小：大",
+      "visual_evidence": "被選取的按鈕：Select channel\n右側面板顯示的欄位與值：Bluetooth channel, CH 2\n顯示項目：藍牙頻道"
+    },
+    {
+      "id": "keyboard-02",
+      "video": "keyboard",
+      "start": 7,
+      "end": 14,
+      "frames": [
+        "frames/keyboard-02-1.jpg",
+        "frames/keyboard-02-2.jpg"
+      ],
+      "frame_times": [
+        9.8,
+        12.11
+      ],
+      "transcript": "開始配對時,配對件需要長暗3秒。",
+      "caption": "- 被選取的按鈕：Enter pairing node\n- 右側面板顯示的欄位與值：Status light, BLUE / BLINKING",
+      "visual_evidence": "被選取的按鈕：Enter pairing node\n右側面板顯示的欄位與值：Status light, BLUE / BLINKING\n顯示項目：狀態燈"
+    },
+    {
+      "id": "keyboard-03",
+      "video": "keyboard",
+      "start": 14,
+      "end": 21,
+      "frames": [
+        "frames/keyboard-03-1.jpg",
+        "frames/keyboard-03-2.jpg"
+      ],
+      "frame_times": [
+        16.8,
+        19.11
+      ],
+      "transcript": "選取裝置後,鍵盤就可以開始輸入。",
+      "caption": "- 被選取的按鈕：Connect device\n- 右側面板顯示的欄位與值：Connected device, Key Mini\n\n- 被選取的按鈕：Connect device\n- 右側面板顯示的欄位與值：Connected device, Key Mini",
+      "visual_evidence": "被選取的按鈕：Connect device\n右側面板顯示的欄位與值：Connected device, Key Mini\n顯示項目：已連線的裝置名稱"
+    },
+    {
+      "id": "battery-01",
+      "video": "battery",
+      "start": 0,
+      "end": 7,
+      "frames": [
+        "frames/battery-01-1.jpg",
+        "frames/battery-01-2.jpg"
+      ],
+      "frame_times": [
+        2.8,
+        5.11
+      ],
+      "transcript": "",
+      "caption": "- 被選取的按鈕：Check charge\n- 右側面板顯示的欄位與值：Battery level\n- 值：75%",
+      "visual_evidence": "被選取的按鈕：Check charge\n右側面板顯示的欄位與值：Battery level\n值：75%\n顯示項目：電量"
+    },
+    {
+      "id": "battery-02",
+      "video": "battery",
+      "start": 7,
+      "end": 14,
+      "frames": [
+        "frames/battery-02-1.jpg",
+        "frames/battery-02-2.jpg"
+      ],
+      "frame_times": [
+        9.8,
+        12.11
+      ],
+      "transcript": "",
+      "caption": "- 被選取的按鈕：Enable low-current mode\n- 右側面板顯示的欄位與值：Status light\n- 值：GREEN",
+      "visual_evidence": "被選取的按鈕：Enable low-current mode\n右側面板顯示的欄位與值：Status light\n值：GREEN\n顯示項目：狀態燈"
+    },
+    {
+      "id": "battery-03",
+      "video": "battery",
+      "start": 14,
+      "end": 21,
+      "frames": [
+        "frames/battery-03-1.jpg",
+        "frames/battery-03-2.jpg"
+      ],
+      "frame_times": [
+        16.8,
+        19.11
+      ],
+      "transcript": "",
+      "caption": "- 被選取的按鈕：Connect accessory\n- 右側面板顯示的欄位與值：Output port, USB-A",
+      "visual_evidence": "被選取的按鈕：Connect accessory\n右側面板顯示的欄位與值：Output port, USB-A\n顯示項目：輸出連接埠"
+    }
+  ],
+  "dimensions": 512,
+  "vectors_sha256": "22afba1559d95a1e282a0c90e20d4bab8b949d06a9cb4505314d6275d00d3432",
+  "device": "cuda"
+}

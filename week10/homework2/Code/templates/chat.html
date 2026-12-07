@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EriXNet｜影片操作助手</title>
+<style>
+:root{color-scheme:light;--forest:#152f28;--ink:#18312a;--muted:#53675e;--surface:#f6f5ec;--line:#ced8c8;--accent:#ccf1a4}*{box-sizing:border-box}body{margin:0;background:var(--surface);color:var(--ink);font:16px/1.55 "Microsoft JhengHei","Segoe UI",sans-serif}button,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:wait;opacity:.65}button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #168665;outline-offset:3px}header{background:var(--forest);color:#f1f8ec}header div{max-width:1160px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px}header strong{letter-spacing:.07em;}header span{color:#d7e8d2;font-size:.9rem}main{max-width:1160px;margin:auto;padding:27px 24px 42px;display:grid;gap:25px;grid-template-columns:minmax(315px,.95fr) minmax(0,1.25fr);align-items:start}.section{border:1px solid var(--line);border-radius:17px;background:#fff;padding:20px;min-width:0}h1{font-size:28px;line-height:1.2;margin:0 0 5px}h2{font-size:19px;margin:0 0 12px}.info{margin:0;color:var(--muted)}video{width:100%;aspect-ratio:16/9;background:#11281f;border-radius:10px;display:block}#playing{display:block;padding:10px 0 13px;color:var(--muted);font-size:.9rem;min-height:42px}.library-list{display:grid;gap:7px}.library-list button{background:#eef4e9;text-align:left;border:1px solid #d5e1d1;color:#1a4230;border-radius:8px;padding:9px 11px}.header-row{display:flex;gap:12px;align-items:start;justify-content:space-between}#reset{flex:none;background:white;padding:6px 11px;border:1px solid var(--line);border-radius:8px;color:var(--ink)}#scope{min-height:26px;margin:14px 0 6px;color:#355844;font-size:.91rem}.history{min-height:155px;max-height:53vh;overflow:auto;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:13px;padding:6px 3px 10px}.msg{width:fit-content;max-width:94%;border-radius:11px;background:#eff3ed;border:1px solid #e1e9df;padding:9px 12px}.msg.user{align-self:flex-end;background:var(--forest);color:#fff;border-color:var(--forest)}.answer-text{white-space:pre-wrap}.sources{display:grid;gap:6px;margin-top:8px}.source{border:1px solid #86a691;background:#f7fff1;text-align:left;border-radius:7px;padding:6px 9px;color:#244a32;font-size:.87rem}.chips{display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid var(--line);padding-top:12px}.chips button{background:#f9fcf6;border:1px solid var(--line);border-radius:8px;padding:6px 9px;color:#244a32;font-size:.9rem}form{display:flex;gap:9px;margin-top:12px}textarea{flex:1;min-width:0;min-height:47px;max-height:135px;resize:vertical;border:1px solid #9fb4a4;border-radius:8px;padding:9px 11px;color:var(--ink)}#send{border:0;border-radius:8px;background:var(--accent);color:#193c26;padding:8px 15px;font-weight:700}details{margin-top:10px;color:#355844;font-size:.9rem}details p{margin:7px 0}details img{display:block;width:100%;border-radius:8px;margin-top:6px}.metadata{font-size:.82rem;color:var(--muted)}#status{color:#465b50;margin:7px 0 0;font-size:.85rem;min-height:1.4em}@media(max-width:790px){main{grid-template-columns:1fr;padding:16px 12px 30px;gap:14px}header div{padding:12px 14px}.section{padding:15px}.history{max-height:45vh}h1{font-size:25px}}
+</style>
+</head>
+<body>
+<header><div><strong>EriXNet Workshop</strong><span>影片操作助手</span></div></header>
+<main>
+  <section class="section" id="media-panel" aria-label="影片播放區">
+    <h2>操作影片</h2>
+    <video id="player" controls preload="metadata" playsinline aria-label="引用影片播放器"></video>
+    <span id="playing">選擇影片，或點擊聊天中的時間引用。</span>
+    <div class="library-list" aria-label="影片清單">
+      {% for clip in videos %}
+      <button type="button" class="library" data-video="{{ clip.id }}" data-title="{{ clip.title }}">{{ clip.title }}{% if clip.audio == 'none' %}（無聲）{% endif %}</button>
+      {% endfor %}
+    </div>
+    <details id="evidence" hidden><summary>查看關鍵畫格與轉錄</summary><p id="transcript"></p><img id="frame" alt="引用影片片段的關鍵畫格"></details>
+  </section>
+  <section class="section" aria-label="操作問答">
+    <div class="header-row"><div><h1>問影片裡的操作</h1><p class="info">可繼續追問同一支影片。點擊來源就能查看操作時間點。</p></div><button id="reset" type="button">新對話</button></div>
+    <p id="scope" aria-live="polite">目前搜尋全部影片</p>
+    <div class="history" id="messages" role="log" aria-live="polite"></div>
+    <div class="chips" aria-label="示範問題">
+      <button type="button">擴充座接螢幕時畫面顯示哪個輸出？</button>
+      <button type="button">Key Mini 鍵盤配對時燈號是什麼顏色？</button>
+      <button type="button">行動電源的初始電量是多少？</button>
+    </div>
+    <form id="ask"><textarea id="question" maxlength="450" rows="1" aria-label="輸入操作問題" placeholder="例如：那下一步要做什麼？" required></textarea><button id="send">送出</button></form>
+    <p id="status" role="status"></p>
+  </section>
+</main>
+<script>
+const get = (id) => document.getElementById(id);
+const questions = [];
+let busy = false;
+let revision = 0;
+const timestamp = (time) => `${Math.floor(time/60)}:${String(Math.floor(time%60)).padStart(2, '0')}`;
+function openVideo(id, title, start = 0, end = null) {
+  const player = get('player');
+  const source = `/media/${encodeURIComponent(id)}.mp4`;
+  const locate = () => { player.currentTime = start; };
+  player.onloadedmetadata = null;
+  if (player.getAttribute('src') !== source) {
+    player.onloadedmetadata = locate;
+    player.src = source;
+  } else if (player.readyState >= 1) {
+    locate();
+  } else {
+    player.onloadedmetadata = locate;
+  }
+  get('playing').textContent = title + (end === null ? '' : ` · ${timestamp(start)}–${timestamp(end)}`);
+}
+document.querySelectorAll('.library').forEach(button => button.addEventListener('click', () => {
+  get('evidence').hidden = true;
+  openVideo(button.dataset.video, button.dataset.title);
+}));
+function showReference(reference) {
+  openVideo(reference.video, reference.title, reference.start, reference.end);
+  get('evidence').hidden = false;
+  get('evidence').open = true;
+  get('frame').src = `/frame/${reference.frame.split('/').map(encodeURIComponent).join('/')}`;
+  get('transcript').textContent = reference.transcript ? `旁白辨識：${reference.transcript}` : '這個片段只有畫面。';
+  if (matchMedia('(max-width: 790px)').matches) get('media-panel').scrollIntoView({behavior:'smooth'});
+}
+function append(text, type, references = []) {
+  const message = document.createElement('article');
+  message.className = `msg ${type}`;
+  const body = document.createElement('div');
+  body.className = 'answer-text';
+  body.textContent = text;
+  message.append(body);
+  if (references.length) {
+    const links = document.createElement('div');
+    links.className = 'sources';
+    for (const reference of references) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'source';
+      button.textContent = `${timestamp(reference.start)}–${timestamp(reference.end)} · ${reference.title}`;
+      button.addEventListener('click', () => showReference(reference));
+      links.append(button);
+    }
+    message.append(links);
+  }
+  const messages = get('messages');
+  messages.append(message);
+  messages.scrollTop = messages.scrollHeight;
+}
+get('ask').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const input = get('question');
+  const question = input.value.trim();
+  if (!question || busy) return;
+  const current = revision;
+  busy = get('send').disabled = true;
+  get('status').textContent = '正在檢索影片片段…';
+  append(question, 'user');
+  input.value = '';
+  try {
+    const response = await fetch('/api/chat', {method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({question, history:questions.slice(-16)})});
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || '請求失敗');
+    if (revision !== current) return;
+    questions.push(question);
+    append(result.answer, 'assistant', result.references);
+    get('scope').textContent = result.scope.length ? `目前影片　${result.scope.join('、')}` : '目前搜尋全部影片';
+    get('status').textContent = `完成 · ${Number(result.latency_s).toFixed(2)} 秒`;
+  } catch (error) {
+    if (revision === current) get('status').textContent = `請求未完成，可以再次送出。${error.message}`;
+  } finally {
+    busy = get('send').disabled = false;
+  }
+});
+get('reset').addEventListener('click', () => {
+  ++revision;
+  questions.length = 0;
+  get('messages').replaceChildren();
+  get('question').value = '';
+  get('status').textContent = '';
+  get('scope').textContent = '目前搜尋全部影片';
+  const player = get('player');
+  player.pause(); player.removeAttribute('src'); player.load();
+  get('evidence').hidden = true;
+  get('playing').textContent = '選擇影片，或點擊聊天中的時間引用。';
+  get('question').focus();
+});
+document.querySelectorAll('.chips button').forEach(button => button.addEventListener('click', () => {
+  get('question').value = button.textContent; get('question').focus();
+}));
+get('question').addEventListener('keydown', (event) => {
+  if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) { event.preventDefault(); get('ask').requestSubmit(); }
+});
+</script>
+</body>
+</html>

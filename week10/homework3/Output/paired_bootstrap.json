@@ -1,0 +1,23 @@
+{
+  "joint_original": {
+    "mean": 0.9166666666666666,
+    "low": 0.7916666666666666,
+    "high": 1.0,
+    "turns": 24,
+    "dialogues": 16
+  },
+  "ragas_context_recall": {
+    "mean": 0.9583333333333334,
+    "low": 0.8695652173913043,
+    "high": 1.0,
+    "turns": 24,
+    "dialogues": 16
+  },
+  "ragas_faithfulness": {
+    "mean": 0.17391304347826086,
+    "low": 0.043478260869565216,
+    "high": 0.3181818181818182,
+    "turns": 23,
+    "dialogues": 15
+  }
+}

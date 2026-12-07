@@ -42,3 +42,7 @@ weekN/
 ## Week 9
 
 [多模態多輪客服分流](week9/README.md)包含分流規格、四種方法的實測結果，以及聊天室整合與優化。
+
+## Week 10
+
+[RAG、VideoRAG 與 GraphRAG](week10/README.md)包含多輪文字與影片問答、RAGAS 評估、論文知識圖譜和逐項驗收結果。

@@ -1,0 +1,5 @@
+.runtime/
+__pycache__/
+*.tmp
+*.tmp.mp4
+Week10_Homework2.zip

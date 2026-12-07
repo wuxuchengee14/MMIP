@@ -1,0 +1,240 @@
+{
+  "judge": [
+    "Qwen/Qwen3-VL-2B-Instruct",
+    "89644892e4d85e24eaac8bacfd4f463576704203"
+  ],
+  "device": "cuda",
+  "frozen_sha256": "eedd14718a328a6a98db898c3fc750856675bee8b1e60060803c8338901725f6",
+  "frames": {
+    "dock-01": {
+      "file": "frames/dock-01.jpg",
+      "timestamp_s": 3.8,
+      "video": "dock",
+      "sha256": "34a195a9e5e5f6867f3812b61e53381ae841a837d0b693c4ba19d1e3db0aa56d"
+    },
+    "dock-02": {
+      "file": "frames/dock-02.jpg",
+      "timestamp_s": 10.8,
+      "video": "dock",
+      "sha256": "a7ee8a0f15730d8760152e06c163135404c22c818dad1179217abeb84802e9c1"
+    },
+    "dock-03": {
+      "file": "frames/dock-03.jpg",
+      "timestamp_s": 17.65,
+      "video": "dock",
+      "sha256": "99a620495b22b59a60c854939fb70d851812b779ae3fbfbca5efa7a72c1fc3a6"
+    },
+    "keyboard-01": {
+      "file": "frames/keyboard-01.jpg",
+      "timestamp_s": 3.7,
+      "video": "keyboard",
+      "sha256": "e441350aacaa58072b60c40a27ff2a98bd3718df1e9a9699b493ce7ad476db1b"
+    },
+    "keyboard-02": {
+      "file": "frames/keyboard-02.jpg",
+      "timestamp_s": 10.7,
+      "video": "keyboard",
+      "sha256": "133edba27e954ff284486ee2b571b8d08f26fc0706966bc5a29835f7f21e78f7"
+    },
+    "keyboard-03": {
+      "file": "frames/keyboard-03.jpg",
+      "timestamp_s": 17.6,
+      "video": "keyboard",
+      "sha256": "a0f620ebc9e20351c6faf72210fe94c5a07be7abdfe8d228fe09724533351aa8"
+    },
+    "battery-01": {
+      "file": "frames/battery-01.jpg",
+      "timestamp_s": 3.7,
+      "video": "battery",
+      "sha256": "2271850cfc22b254d0d6c1b52e9c108bdb215d23f654c91f4aa335bde75b6608"
+    },
+    "battery-02": {
+      "file": "frames/battery-02.jpg",
+      "timestamp_s": 10.7,
+      "video": "battery",
+      "sha256": "9506bdbf39c6a2d0fa819971ff79c94e363af3a25e02573b29e53ae9214cb627"
+    },
+    "battery-03": {
+      "file": "frames/battery-03.jpg",
+      "timestamp_s": 17.6,
+      "video": "battery",
+      "sha256": "907442d44e28af4b3d4545bc5e246af582312a5e3e93573fd8116d9e99b8ab3d"
+    }
+  },
+  "rows": [
+    {
+      "id": "dock-followup/1",
+      "kind": "visual",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Dock D4 擴充座 · 外接螢幕。Dock D4 擴充座第一步連接主機時，用的是哪種連接埠？ Short answer: USB-C",
+      "evidence": [
+        "Source video ID: dock; citation starts at 0 seconds.",
+        "frames/dock-01.jpg"
+      ]
+    },
+    {
+      "id": "dock-followup/2",
+      "kind": "audio",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Dock D4 擴充座 · 外接螢幕。插上螢幕線後，旁白說要等幾秒？ Short answer: 5秒鐘",
+      "evidence": [
+        "Source video ID: dock; citation starts at 7 seconds.",
+        "旁白：插上螢幕線後,請等待5秒鐘。"
+      ]
+    },
+    {
+      "id": "dock-followup/3",
+      "kind": "visual",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Dock D4 擴充座 · 外接螢幕。最後畫面上顯示的解析度是多少？ Short answer: 2560 × 1440",
+      "evidence": [
+        "Source video ID: dock; citation starts at 14 seconds.",
+        "frames/dock-03.jpg"
+      ]
+    },
+    {
+      "id": "keyboard-followup/1",
+      "kind": "both",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Key Mini 鍵盤 · 藍牙配對。Key Mini 鍵盤示範選的是第幾個藍牙頻道？ Short answer: CH 2",
+      "evidence": [
+        "Source video ID: keyboard; citation starts at 0 seconds.",
+        "frames/keyboard-01.jpg",
+        "旁白：這次是飯食用第二組藍牙頻道。"
+      ]
+    },
+    {
+      "id": "keyboard-followup/2",
+      "kind": "audio",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Key Mini 鍵盤 · 藍牙配對。旁白說配對鍵要長按多久？ Short answer: 長按3秒",
+      "evidence": [
+        "Source video ID: keyboard; citation starts at 7 seconds.",
+        "旁白：開始配對時,配對件需要長暗3秒。"
+      ]
+    },
+    {
+      "id": "keyboard-followup/4",
+      "kind": "visual",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Key Mini 鍵盤 · 藍牙配對。最後畫面顯示連線裝置是什麼名稱？ Short answer: Key Mini",
+      "evidence": [
+        "Source video ID: keyboard; citation starts at 14 seconds.",
+        "frames/keyboard-03.jpg"
+      ]
+    },
+    {
+      "id": "silent-followup/1",
+      "kind": "visual",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Charge C2 行動電源 · 低電流模式。Charge C2 行動電源的初始顯示電量是多少？ Short answer: 75%",
+      "evidence": [
+        "Source video ID: battery; citation starts at 0 seconds.",
+        "frames/battery-01.jpg"
+      ]
+    },
+    {
+      "id": "silent-followup/2",
+      "kind": "visual",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Charge C2 行動電源 · 低電流模式。開啟低電流模式後，狀態燈是什麼顏色？ Short answer: 綠色",
+      "evidence": [
+        "Source video ID: battery; citation starts at 7 seconds.",
+        "frames/battery-02.jpg"
+      ]
+    },
+    {
+      "id": "silent-followup/3",
+      "kind": "visual",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Charge C2 行動電源 · 低電流模式。最後接配件用了哪種輸出連接埠？ Short answer: USB-A",
+      "evidence": [
+        "Source video ID: battery; citation starts at 14 seconds.",
+        "frames/battery-03.jpg"
+      ]
+    },
+    {
+      "id": "switch/1",
+      "kind": "visual",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Dock D4 擴充座 · 外接螢幕。擴充座接螢幕時，畫面右側的 Display output 顯示什麼？ Short answer: HDMI 2",
+      "evidence": [
+        "Source video ID: dock; citation starts at 7 seconds.",
+        "frames/dock-02.jpg"
+      ]
+    },
+    {
+      "id": "switch/2",
+      "kind": "visual",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Key Mini 鍵盤 · 藍牙配對。換到藍牙鍵盤，示範進入配對模式時燈號是什麼顏色？ Short answer: 藍色",
+      "evidence": [
+        "Source video ID: keyboard; citation starts at 7 seconds.",
+        "frames/keyboard-02.jpg"
+      ]
+    },
+    {
+      "id": "switch/3",
+      "kind": "visual",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Key Mini 鍵盤 · 藍牙配對。最後已連上的裝置名稱呢？ Short answer: Key Mini",
+      "evidence": [
+        "Source video ID: keyboard; citation starts at 14 seconds.",
+        "frames/keyboard-03.jpg"
+      ]
+    },
+    {
+      "id": "switch/4",
+      "kind": "audio",
+      "expected": null,
+      "scored": 1.0,
+      "claim": "Question: 影片 Dock D4 擴充座 · 外接螢幕。換回擴充座，外接螢幕之前旁白說電源最少幾瓦？ Short answer: 60瓦",
+      "evidence": [
+        "Source video ID: dock; citation starts at 0 seconds.",
+        "旁白：外接螢幕以前,電源至少需要60瓦。"
+      ]
+    },
+    {
+      "id": "control_battery_supported",
+      "kind": "visual",
+      "expected": 1,
+      "scored": 1.0,
+      "claim": "The displayed Battery level is 75%.",
+      "evidence": [
+        "frames/battery-01.jpg"
+      ]
+    },
+    {
+      "id": "control_battery_wrong_value",
+      "kind": "visual",
+      "expected": 0,
+      "scored": 0.0,
+      "claim": "The displayed Battery level is 15%.",
+      "evidence": [
+        "frames/battery-01.jpg"
+      ]
+    },
+    {
+      "id": "control_keyboard_wrong_colour",
+      "kind": "visual",
+      "expected": 0,
+      "scored": 0.0,
+      "claim": "The displayed Status light is GREEN.",
+      "evidence": [
+        "frames/keyboard-02.jpg"
+      ]
+    }
+  ]
+}

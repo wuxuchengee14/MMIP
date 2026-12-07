@@ -1,0 +1,46 @@
+﻿node,label,kind,aliases
+video_retrieval,影片檢索,stage,檢索階段 / 搜尋影片 / 搜片
+generation,回答生成,stage,生成階段 / 作答階段 / 產生答案
+cosine,餘弦相似度,technique,cosine
+internvideo,InternVideo2,model,InternVideo 2
+qwen,Qwen2.5-VL,model,Qwen2.5-VL (3B)
+llava,LLaVA-Video,model,LLaVA
+internvl,InternVL 2.5,model,InternVL2.5
+frames,影片畫格,modality,影格 / 畫格 / 取幀
+subtitles,字幕與轉錄,modality,字幕 / 逐字稿 / 旁白文字
+asr,自動語音辨識,technique,ASR / 語音辨識 / 輔助文字
+whisper,Whisper,model,
+uniform,均勻取樣,technique,固定間隔 / 等距取樣 / 均勻抽樣
+adaptive,自適應畫格選擇,technique,自適應取樣 / 動態選幀 / 自適應選幀 / 自適應
+clustering,k-means++ 分群,technique,分群 / 群聚 / 聚類 / k-means++ / k-means
+centroid,群中心,concept,質心 / 代表畫格
+random_subsets,隨機抽取候選組合,technique,組合空間 / 候選組合 / 隨機子集
+frame_scorer,畫格評分函數,technique,評分器 / 評分函數 / 打分函數 / 打分器
+clip,CLIP,model,3 層 MLP / 三層 MLP
+wikihow,WikiHowQA,dataset,WikiHow
+howto,HowTo100M,dataset,影片語料庫 / 操作影片語料
+synthetic,合成問答,dataset,Synthetic QA / 合成 QA / 自動產生題目
+naive,Naïve,baseline,Naive / 無上下文基線
+text_rag,TextRAG,baseline,BM25 / DPR / 維基百科文字
+text_image,TextImageRAG,baseline,文本圖像基線
+text_video,TextVideoRAG,baseline,影片轉文字 / 文字化影片
+variant_v,VideoRAG-V,variant,純畫格版本 / 只有視覺的版本
+variant_vt,VideoRAG-VT,variant,畫格與文字版本 / 影片與字幕版
+oracle,Oracle,baseline,理想檢索 / 正確標註影片
+rouge,ROUGE-L,metric,ROUGE / 最長共同子序列
+bleu,BLEU-4,metric,BLEU
+bert,BERTScore,metric,BERT Score
+geval,G-Eval,metric,GPT-4o-mini / LLM 打分
+human,人工評估,evaluation,人工打分 / 人類評審 / 人工評審
+visual,視覺特徵,modality,純視覺特徵 / Visual 特徵
+textual,文字特徵,modality,文本特徵 / 純文字特徵
+ensemble,視覺文字融合,technique,特徵融合 / 融合特徵 / Ensemble / 插值
+modality_gap,模態落差,concept,模態差距 / modality gap
+recall,檢索 Recall,metric,R@1 / R@5 / R@10 / 召回率
+random_video,隨機影片,baseline,Random 影片 / 隨機抽影片
+random_frames,隨機選幀訓練資料,technique,正負樣本 / 最高三組 / 最佳三組
+cost,推論成本,concept,計算成本 / 效率 / 昂貴
+noise,額外文件噪音,concept,冗餘資訊 / 額外文件 / 模態消融
+youtube,YouTube,source,
+wikipedia,Wikipedia,source,維基百科
+query,文字問題,concept,問題文字 / 文字查詢 / 文字向量

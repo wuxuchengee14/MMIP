@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>EriXNet Workshop</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8eeea;color:#14271f;font:18px 'Segoe UI',sans-serif}main{max-width:960px;padding:35px 47px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding-bottom:28px}header strong{font-size:26px}header span{color:#3b594c}h1{font-size:32px;margin:0 0 21px}.rack{display:grid;grid-template-columns:265px 1fr;gap:20px}.steps{display:grid;gap:10px}.steps button{font:600 19px 'Segoe UI',sans-serif;text-align:left;padding:16px;border:1px solid #a9c2b5;border-radius:9px;background:#f5faf6;color:#17352a;cursor:pointer}.steps button.active{background:#15523d;color:white}.display{display:flex;flex-direction:column;justify-content:center;position:relative;padding:29px;background:#112c23;border:3px solid #45826d;border-radius:16px;color:#e9fff3;min-height:230px}.display .field{color:#9bd9ba;font-size:25px}.display strong{font-size:55px;line-height:1.2;margin:10px 0}.display strong[data-light="blue"]{color:#80beff}.display strong[data-light="green"]{color:#8feca7}#pointer{position:fixed;left:0;top:0;width:18px;height:18px;border:2px solid white;border-radius:50%;background:#cb4e2b;pointer-events:none;transform:translate(-50%,-50%);opacity:0}footer{padding-top:28px;color:#3b594c;font-size:16px}
+</style>
+<main>
+  <header><strong>EriXNet Workshop</strong><span>Device simulator</span></header>
+  <h1 id="title"></h1>
+  <section class="rack"><div class="steps" id="steps"></div>
+    <article class="display"><span class="field" id="field">Device status</span><strong id="value">Ready</strong></article>
+  </section>
+  <footer>Training demo · Simulated devices</footer>
+</main>
+<span id="pointer" aria-hidden="true"></span>
+<script>
+const demo = JSON.parse(atob(location.hash.slice(1)));
+document.querySelector('#title').textContent = demo.title;
+const steps = document.querySelector('#steps');
+const field = document.querySelector('#field');
+const value = document.querySelector('#value');
+demo.actions.forEach((label, i) => {
+  const button = document.createElement('button');
+  button.id = `step-${i}`;
+  button.textContent = label;
+  button.addEventListener('click', () => {
+    steps.querySelector('.active')?.classList.remove('active');
+    button.classList.add('active');
+    [field.textContent, value.textContent] = demo.states[i];
+    value.dataset.light = value.textContent.startsWith('BLUE') ? 'blue' : value.textContent === 'GREEN' ? 'green' : '';
+  });
+  steps.append(button);
+});
+document.addEventListener('pointermove', (event) => {
+  const pointer = document.querySelector('#pointer');
+  pointer.style.left = `${event.clientX}px`;
+  pointer.style.top = `${event.clientY}px`;
+  pointer.style.opacity = 1;
+});
+</script>
+</html>

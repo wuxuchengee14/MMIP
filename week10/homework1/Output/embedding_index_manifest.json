@@ -1,0 +1,13 @@
+{
+  "shape": [
+    1152,
+    512
+  ],
+  "dtype": "float32",
+  "embedding_model": [
+    "BAAI/bge-small-zh-v1.5",
+    "7999e1d3359715c523056ef9478215996d62a620"
+  ],
+  "source_documents_sha256": "5677ded734633192a425d16394d5c3bde682aa56e9b2a5b20d4210e5e3ee3b5f",
+  "vectors_file_sha256": "dff86dabf67bbd64eb5876c29e1e7570984f14d3e5288c0310be17d15a69b1b4"
+}

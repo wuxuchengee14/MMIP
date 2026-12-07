@@ -1,0 +1,6 @@
+# Some evaluation reports verify the exact bytes of their JSON inputs.
+*.json -text
+*.npz binary
+*.mp4 binary
+*.jpg binary
+*.png binary

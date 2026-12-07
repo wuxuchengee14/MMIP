@@ -47,3 +47,10 @@ week9/**/adapter/
 week9/**/*.pkl
 week9/**/*.log
 week9/**/*.zip
+
+# Week 10 contains small, reproducible datasets and evaluation artifacts.
+!week10/**/Data/**
+week10/**/.runtime/
+week10/**/*.log
+week10/**/*.tmp
+week10/**/*.zip

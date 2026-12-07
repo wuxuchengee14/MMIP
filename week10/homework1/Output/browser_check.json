@@ -1,0 +1,61 @@
+{
+  "verified": true,
+  "screenshots": [
+    "chat_desktop.png",
+    "chat_mobile.png"
+  ],
+  "tested": [
+    "desktop 4-turn conversation",
+    "implicit SKU follow-up",
+    "explicit alias or SKU switch",
+    "out-of-knowledge reply",
+    "expand source",
+    "reset conversation",
+    "reject empty request",
+    "mobile source layout"
+  ],
+  "turns": [
+    {
+      "question": "請問 EX-179，接筆電充電最多幾瓦？",
+      "answer": "100 W",
+      "active": [
+        "EX-179"
+      ],
+      "references": [
+        "EX-179-01:0"
+      ],
+      "insufficient": false
+    },
+    {
+      "question": "那它的保固期限是多久？用月數回答。",
+      "answer": "12 個月",
+      "active": [
+        "EX-179"
+      ],
+      "references": [
+        "EX-179-06:0"
+      ],
+      "insufficient": false
+    },
+    {
+      "question": "我改看 EX-221。換這款後，隨盒附的主機線長幾公分？",
+      "answer": "50 公分",
+      "active": [
+        "EX-221"
+      ],
+      "references": [
+        "EX-221-05:0"
+      ],
+      "insufficient": false
+    },
+    {
+      "question": "可以告訴我這款商品目前的售價嗎？",
+      "answer": "知識庫沒有足夠資料回答這個問題。",
+      "active": [
+        "EX-221"
+      ],
+      "references": [],
+      "insufficient": true
+    }
+  ]
+}

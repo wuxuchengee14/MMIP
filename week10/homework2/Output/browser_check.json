@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "case": "desktop_narrated_followup_and_timestamp_playback",
+      "answers": [
+        "USB-C",
+        "5秒鐘"
+      ],
+      "seconds": 7
+    },
+    {
+      "case": "switch_and_followup",
+      "answers": [
+        "藍色",
+        "Key Mini"
+      ]
+    },
+    {
+      "case": "reset_invalid_input_and_byte_range",
+      "statuses": [
+        400,
+        206
+      ]
+    },
+    {
+      "case": "mobile_silent_video_followup_and_layout",
+      "answers": [
+        "75%",
+        "USB-A"
+      ],
+      "seconds": 14
+    }
+  ]
+}

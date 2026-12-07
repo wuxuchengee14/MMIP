@@ -1,0 +1,681 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="edge" attr.name="source_url" attr.type="string" />
+  <key id="d4" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d3" for="edge" attr.name="predicate" attr.type="string" />
+  <key id="d2" for="node" attr.name="aliases" attr.type="string" />
+  <key id="d1" for="node" attr.name="kind" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="video_retrieval">
+      <data key="d0">影片檢索</data>
+      <data key="d1">stage</data>
+      <data key="d2">檢索階段 / 搜尋影片 / 搜片</data>
+    </node>
+    <node id="generation">
+      <data key="d0">回答生成</data>
+      <data key="d1">stage</data>
+      <data key="d2">生成階段 / 作答階段 / 產生答案</data>
+    </node>
+    <node id="cosine">
+      <data key="d0">餘弦相似度</data>
+      <data key="d1">technique</data>
+      <data key="d2">cosine</data>
+    </node>
+    <node id="internvideo">
+      <data key="d0">InternVideo2</data>
+      <data key="d1">model</data>
+      <data key="d2">InternVideo 2</data>
+    </node>
+    <node id="qwen">
+      <data key="d0">Qwen2.5-VL</data>
+      <data key="d1">model</data>
+      <data key="d2">Qwen2.5-VL (3B)</data>
+    </node>
+    <node id="llava">
+      <data key="d0">LLaVA-Video</data>
+      <data key="d1">model</data>
+      <data key="d2">LLaVA</data>
+    </node>
+    <node id="internvl">
+      <data key="d0">InternVL 2.5</data>
+      <data key="d1">model</data>
+      <data key="d2">InternVL2.5</data>
+    </node>
+    <node id="frames">
+      <data key="d0">影片畫格</data>
+      <data key="d1">modality</data>
+      <data key="d2">影格 / 畫格 / 取幀</data>
+    </node>
+    <node id="subtitles">
+      <data key="d0">字幕與轉錄</data>
+      <data key="d1">modality</data>
+      <data key="d2">字幕 / 逐字稿 / 旁白文字</data>
+    </node>
+    <node id="asr">
+      <data key="d0">自動語音辨識</data>
+      <data key="d1">technique</data>
+      <data key="d2">ASR / 語音辨識 / 輔助文字</data>
+    </node>
+    <node id="whisper">
+      <data key="d0">Whisper</data>
+      <data key="d1">model</data>
+      <data key="d2" />
+    </node>
+    <node id="uniform">
+      <data key="d0">均勻取樣</data>
+      <data key="d1">technique</data>
+      <data key="d2">固定間隔 / 等距取樣 / 均勻抽樣</data>
+    </node>
+    <node id="adaptive">
+      <data key="d0">自適應畫格選擇</data>
+      <data key="d1">technique</data>
+      <data key="d2">自適應取樣 / 動態選幀 / 自適應選幀 / 自適應</data>
+    </node>
+    <node id="clustering">
+      <data key="d0">k-means++ 分群</data>
+      <data key="d1">technique</data>
+      <data key="d2">分群 / 群聚 / 聚類 / k-means++ / k-means</data>
+    </node>
+    <node id="centroid">
+      <data key="d0">群中心</data>
+      <data key="d1">concept</data>
+      <data key="d2">質心 / 代表畫格</data>
+    </node>
+    <node id="random_subsets">
+      <data key="d0">隨機抽取候選組合</data>
+      <data key="d1">technique</data>
+      <data key="d2">組合空間 / 候選組合 / 隨機子集</data>
+    </node>
+    <node id="frame_scorer">
+      <data key="d0">畫格評分函數</data>
+      <data key="d1">technique</data>
+      <data key="d2">評分器 / 評分函數 / 打分函數 / 打分器</data>
+    </node>
+    <node id="clip">
+      <data key="d0">CLIP</data>
+      <data key="d1">model</data>
+      <data key="d2">3 層 MLP / 三層 MLP</data>
+    </node>
+    <node id="wikihow">
+      <data key="d0">WikiHowQA</data>
+      <data key="d1">dataset</data>
+      <data key="d2">WikiHow</data>
+    </node>
+    <node id="howto">
+      <data key="d0">HowTo100M</data>
+      <data key="d1">dataset</data>
+      <data key="d2">影片語料庫 / 操作影片語料</data>
+    </node>
+    <node id="synthetic">
+      <data key="d0">合成問答</data>
+      <data key="d1">dataset</data>
+      <data key="d2">Synthetic QA / 合成 QA / 自動產生題目</data>
+    </node>
+    <node id="naive">
+      <data key="d0">Naïve</data>
+      <data key="d1">baseline</data>
+      <data key="d2">Naive / 無上下文基線</data>
+    </node>
+    <node id="text_rag">
+      <data key="d0">TextRAG</data>
+      <data key="d1">baseline</data>
+      <data key="d2">BM25 / DPR / 維基百科文字</data>
+    </node>
+    <node id="text_image">
+      <data key="d0">TextImageRAG</data>
+      <data key="d1">baseline</data>
+      <data key="d2">文本圖像基線</data>
+    </node>
+    <node id="text_video">
+      <data key="d0">TextVideoRAG</data>
+      <data key="d1">baseline</data>
+      <data key="d2">影片轉文字 / 文字化影片</data>
+    </node>
+    <node id="variant_v">
+      <data key="d0">VideoRAG-V</data>
+      <data key="d1">variant</data>
+      <data key="d2">純畫格版本 / 只有視覺的版本</data>
+    </node>
+    <node id="variant_vt">
+      <data key="d0">VideoRAG-VT</data>
+      <data key="d1">variant</data>
+      <data key="d2">畫格與文字版本 / 影片與字幕版</data>
+    </node>
+    <node id="oracle">
+      <data key="d0">Oracle</data>
+      <data key="d1">baseline</data>
+      <data key="d2">理想檢索 / 正確標註影片</data>
+    </node>
+    <node id="rouge">
+      <data key="d0">ROUGE-L</data>
+      <data key="d1">metric</data>
+      <data key="d2">ROUGE / 最長共同子序列</data>
+    </node>
+    <node id="bleu">
+      <data key="d0">BLEU-4</data>
+      <data key="d1">metric</data>
+      <data key="d2">BLEU</data>
+    </node>
+    <node id="bert">
+      <data key="d0">BERTScore</data>
+      <data key="d1">metric</data>
+      <data key="d2">BERT Score</data>
+    </node>
+    <node id="geval">
+      <data key="d0">G-Eval</data>
+      <data key="d1">metric</data>
+      <data key="d2">GPT-4o-mini / LLM 打分</data>
+    </node>
+    <node id="human">
+      <data key="d0">人工評估</data>
+      <data key="d1">evaluation</data>
+      <data key="d2">人工打分 / 人類評審 / 人工評審</data>
+    </node>
+    <node id="visual">
+      <data key="d0">視覺特徵</data>
+      <data key="d1">modality</data>
+      <data key="d2">純視覺特徵 / Visual 特徵</data>
+    </node>
+    <node id="textual">
+      <data key="d0">文字特徵</data>
+      <data key="d1">modality</data>
+      <data key="d2">文本特徵 / 純文字特徵</data>
+    </node>
+    <node id="ensemble">
+      <data key="d0">視覺文字融合</data>
+      <data key="d1">technique</data>
+      <data key="d2">特徵融合 / 融合特徵 / Ensemble / 插值</data>
+    </node>
+    <node id="modality_gap">
+      <data key="d0">模態落差</data>
+      <data key="d1">concept</data>
+      <data key="d2">模態差距 / modality gap</data>
+    </node>
+    <node id="recall">
+      <data key="d0">檢索 Recall</data>
+      <data key="d1">metric</data>
+      <data key="d2">R@1 / R@5 / R@10 / 召回率</data>
+    </node>
+    <node id="random_video">
+      <data key="d0">隨機影片</data>
+      <data key="d1">baseline</data>
+      <data key="d2">Random 影片 / 隨機抽影片</data>
+    </node>
+    <node id="random_frames">
+      <data key="d0">隨機選幀訓練資料</data>
+      <data key="d1">technique</data>
+      <data key="d2">正負樣本 / 最高三組 / 最佳三組</data>
+    </node>
+    <node id="cost">
+      <data key="d0">推論成本</data>
+      <data key="d1">concept</data>
+      <data key="d2">計算成本 / 效率 / 昂貴</data>
+    </node>
+    <node id="noise">
+      <data key="d0">額外文件噪音</data>
+      <data key="d1">concept</data>
+      <data key="d2">冗餘資訊 / 額外文件 / 模態消融</data>
+    </node>
+    <node id="youtube">
+      <data key="d0">YouTube</data>
+      <data key="d1">source</data>
+      <data key="d2" />
+    </node>
+    <node id="wikipedia">
+      <data key="d0">Wikipedia</data>
+      <data key="d1">source</data>
+      <data key="d2">維基百科</data>
+    </node>
+    <node id="query">
+      <data key="d0">文字問題</data>
+      <data key="d1">concept</data>
+      <data key="d2">問題文字 / 文字查詢 / 文字向量</data>
+    </node>
+    <edge source="video_retrieval" target="cosine" id="P01/1">
+      <data key="d3">ranks_with</data>
+      <data key="d4">P01</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS2</data>
+    </edge>
+    <edge source="video_retrieval" target="query" id="P01/2">
+      <data key="d3">embeds</data>
+      <data key="d4">P01</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS2</data>
+    </edge>
+    <edge source="video_retrieval" target="subtitles" id="P01/3">
+      <data key="d3">can_use</data>
+      <data key="d4">P01</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS2</data>
+    </edge>
+    <edge source="video_retrieval" target="frames" id="P01/4">
+      <data key="d3">can_use</data>
+      <data key="d4">P01</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS2</data>
+    </edge>
+    <edge source="video_retrieval" target="frames" id="P16/1">
+      <data key="d3">sets_frame_budget_for</data>
+      <data key="d4">P16</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="video_retrieval" target="internvideo" id="P02/1">
+      <data key="d3">uses_encoder</data>
+      <data key="d4">P02</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS1</data>
+    </edge>
+    <edge source="video_retrieval" target="generation" id="P03/4">
+      <data key="d3">feeds</data>
+      <data key="d4">P03</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS2</data>
+    </edge>
+    <edge source="video_retrieval" target="asr" id="P09/2">
+      <data key="d3">can_use</data>
+      <data key="d4">P09</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS4</data>
+    </edge>
+    <edge source="video_retrieval" target="oracle" id="P25/2">
+      <data key="d3">compared_to</data>
+      <data key="d4">P25</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.T6</data>
+    </edge>
+    <edge source="generation" target="frames" id="P03/1">
+      <data key="d3">consumes</data>
+      <data key="d4">P03</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS2</data>
+    </edge>
+    <edge source="generation" target="frames" id="P16/2">
+      <data key="d3">sets_frame_budget_for</data>
+      <data key="d4">P16</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="generation" target="subtitles" id="P03/2">
+      <data key="d3">consumes</data>
+      <data key="d4">P03</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS2</data>
+    </edge>
+    <edge source="generation" target="query" id="P03/3">
+      <data key="d3">appends</data>
+      <data key="d4">P03</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS2</data>
+    </edge>
+    <edge source="generation" target="query" id="P05/3">
+      <data key="d3">conditions_frame_scores_on</data>
+      <data key="d4">P05</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="generation" target="asr" id="P09/3">
+      <data key="d3">can_use</data>
+      <data key="d4">P09</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS4</data>
+    </edge>
+    <edge source="generation" target="rouge" id="P14/1">
+      <data key="d3">measured_by</data>
+      <data key="d4">P14</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="generation" target="bleu" id="P14/2">
+      <data key="d3">measured_by</data>
+      <data key="d4">P14</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="generation" target="bert" id="P14/3">
+      <data key="d3">measured_by</data>
+      <data key="d4">P14</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="generation" target="geval" id="P14/4">
+      <data key="d3">measured_by</data>
+      <data key="d4">P14</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="generation" target="llava" id="P26/1">
+      <data key="d3">tested_with</data>
+      <data key="d4">P26</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS1</data>
+    </edge>
+    <edge source="generation" target="internvl" id="P26/2">
+      <data key="d3">tested_with</data>
+      <data key="d4">P26</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS1</data>
+    </edge>
+    <edge source="generation" target="qwen" id="P26/3">
+      <data key="d3">tested_with</data>
+      <data key="d4">P26</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS1</data>
+    </edge>
+    <edge source="generation" target="cost" id="P26/4">
+      <data key="d3">limits_video_count_for</data>
+      <data key="d4">P26</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS1</data>
+    </edge>
+    <edge source="internvideo" target="query" id="P02/2">
+      <data key="d3">aligns_with</data>
+      <data key="d4">P02</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS1</data>
+    </edge>
+    <edge source="frames" target="cost" id="P04/2">
+      <data key="d3">affect</data>
+      <data key="d4">P04</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="asr" target="subtitles" id="P09/1">
+      <data key="d3">produces</data>
+      <data key="d4">P09</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS4</data>
+    </edge>
+    <edge source="asr" target="whisper" id="P16/3">
+      <data key="d3">implemented_by</data>
+      <data key="d4">P16</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="uniform" target="adaptive" id="P04/1">
+      <data key="d3">motivates</data>
+      <data key="d4">P04</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="uniform" target="recall" id="P19/2">
+      <data key="d3">evaluated_by</data>
+      <data key="d4">P19</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T3</data>
+    </edge>
+    <edge source="adaptive" target="video_retrieval" id="P05/1">
+      <data key="d3">operates_during</data>
+      <data key="d4">P05</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="adaptive" target="generation" id="P05/2">
+      <data key="d3">operates_during</data>
+      <data key="d4">P05</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="adaptive" target="frame_scorer" id="P05/4">
+      <data key="d3">uses</data>
+      <data key="d4">P05</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="adaptive" target="clustering" id="P06/1">
+      <data key="d3">reduces_candidates_with</data>
+      <data key="d4">P06</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="adaptive" target="uniform" id="P19/1">
+      <data key="d3">improves_retrieval_against</data>
+      <data key="d4">P19</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T3</data>
+    </edge>
+    <edge source="adaptive" target="uniform" id="P20/1">
+      <data key="d3">improves_generation_against</data>
+      <data key="d4">P20</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T3</data>
+    </edge>
+    <edge source="adaptive" target="ensemble" id="P19/3">
+      <data key="d3">improves</data>
+      <data key="d4">P19</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T3</data>
+    </edge>
+    <edge source="adaptive" target="rouge" id="P20/2">
+      <data key="d3">evaluated_by</data>
+      <data key="d4">P20</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T3</data>
+    </edge>
+    <edge source="adaptive" target="bleu" id="P20/3">
+      <data key="d3">evaluated_by</data>
+      <data key="d4">P20</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T3</data>
+    </edge>
+    <edge source="adaptive" target="bert" id="P20/4">
+      <data key="d3">evaluated_by</data>
+      <data key="d4">P20</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T3</data>
+    </edge>
+    <edge source="clustering" target="centroid" id="P06/2">
+      <data key="d3">selects_nearest_to</data>
+      <data key="d4">P06</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="clustering" target="random_subsets" id="P06/3">
+      <data key="d3">reduces</data>
+      <data key="d4">P06</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="clustering" target="random_subsets" id="P07/1">
+      <data key="d3">precedes</data>
+      <data key="d4">P07</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="random_subsets" target="frame_scorer" id="P07/2">
+      <data key="d3">are_scored_by</data>
+      <data key="d4">P07</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="random_subsets" target="cost" id="P07/3">
+      <data key="d3">reduces</data>
+      <data key="d4">P07</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S2.SS3</data>
+    </edge>
+    <edge source="frame_scorer" target="clip" id="P08/1">
+      <data key="d3">builds_on</data>
+      <data key="d4">P08</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS3</data>
+    </edge>
+    <edge source="frame_scorer" target="random_frames" id="P08/2">
+      <data key="d3">trained_with</data>
+      <data key="d4">P08</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS3</data>
+    </edge>
+    <edge source="wikihow" target="howto" id="P10/1">
+      <data key="d3">paired_with_collection</data>
+      <data key="d4">P10</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="howto" target="youtube" id="P10/2">
+      <data key="d3">sourced_from</data>
+      <data key="d4">P10</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="synthetic" target="howto" id="P10/3">
+      <data key="d3">derived_from</data>
+      <data key="d4">P10</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="synthetic" target="howto" id="P11/3">
+      <data key="d3">grounded_in</data>
+      <data key="d4">P11</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS2</data>
+    </edge>
+    <edge source="synthetic" target="video_retrieval" id="P11/1">
+      <data key="d3">designed_for</data>
+      <data key="d4">P11</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS2</data>
+    </edge>
+    <edge source="synthetic" target="wikihow" id="P11/2">
+      <data key="d3">supplements</data>
+      <data key="d4">P11</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS2</data>
+    </edge>
+    <edge source="naive" target="generation" id="P12/1">
+      <data key="d3">generates_without_retrieval</data>
+      <data key="d4">P12</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="text_rag" target="wikipedia" id="P12/2">
+      <data key="d3">retrieves_from</data>
+      <data key="d4">P12</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="text_rag" target="noise" id="P24/1">
+      <data key="d3">can_introduce</data>
+      <data key="d4">P24</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T4</data>
+    </edge>
+    <edge source="text_image" target="visual" id="P12/3">
+      <data key="d3">uses</data>
+      <data key="d4">P12</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="text_video" target="subtitles" id="P12/4">
+      <data key="d3">uses</data>
+      <data key="d4">P12</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="variant_v" target="frames" id="P13/1">
+      <data key="d3">generates_with</data>
+      <data key="d4">P13</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="variant_v" target="variant_vt" id="P13/4">
+      <data key="d3">variants_with</data>
+      <data key="d4">P13</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="variant_vt" target="frames" id="P13/2">
+      <data key="d3">generates_with</data>
+      <data key="d4">P13</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="variant_vt" target="subtitles" id="P13/3">
+      <data key="d3">also_uses</data>
+      <data key="d4">P13</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="variant_vt" target="geval" id="P23/4">
+      <data key="d3">also_rated_by</data>
+      <data key="d4">P23</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T5</data>
+    </edge>
+    <edge source="variant_vt" target="geval" id="P24/3">
+      <data key="d3">tested_by</data>
+      <data key="d4">P24</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T4</data>
+    </edge>
+    <edge source="oracle" target="howto" id="P21/1">
+      <data key="d3">reads_gold_from</data>
+      <data key="d4">P21</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="oracle" target="video_retrieval" id="P21/2">
+      <data key="d3">estimates_headroom_for</data>
+      <data key="d4">P21</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="oracle" target="generation" id="P21/3">
+      <data key="d3">feeds</data>
+      <data key="d4">P21</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="oracle" target="rouge" id="P25/3">
+      <data key="d3">wins_on</data>
+      <data key="d4">P25</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.T6</data>
+    </edge>
+    <edge source="oracle" target="bert" id="P25/4">
+      <data key="d3">wins_on</data>
+      <data key="d4">P25</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.T6</data>
+    </edge>
+    <edge source="geval" target="human" id="P15/1">
+      <data key="d3">automated_counterpart_of</data>
+      <data key="d4">P15</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="geval" target="generation" id="P15/2">
+      <data key="d3">evaluates</data>
+      <data key="d4">P15</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS1</data>
+    </edge>
+    <edge source="human" target="wikihow" id="P22/1">
+      <data key="d3">sampled_from</data>
+      <data key="d4">P22</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS2</data>
+    </edge>
+    <edge source="human" target="geval" id="P22/2">
+      <data key="d3">complements</data>
+      <data key="d4">P22</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS2</data>
+    </edge>
+    <edge source="human" target="generation" id="P22/3">
+      <data key="d3">evaluates</data>
+      <data key="d4">P22</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS2</data>
+    </edge>
+    <edge source="human" target="naive" id="P23/1">
+      <data key="d3">rates</data>
+      <data key="d4">P23</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T5</data>
+    </edge>
+    <edge source="human" target="variant_vt" id="P23/2">
+      <data key="d3">rates</data>
+      <data key="d4">P23</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T5</data>
+    </edge>
+    <edge source="human" target="text_video" id="P23/3">
+      <data key="d3">rates</data>
+      <data key="d4">P23</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T5</data>
+    </edge>
+    <edge source="visual" target="recall" id="P17/1">
+      <data key="d3">compared_by</data>
+      <data key="d4">P17</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T2</data>
+    </edge>
+    <edge source="textual" target="recall" id="P17/2">
+      <data key="d3">compared_by</data>
+      <data key="d4">P17</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T2</data>
+    </edge>
+    <edge source="ensemble" target="recall" id="P17/3">
+      <data key="d3">compared_by</data>
+      <data key="d4">P17</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T2</data>
+    </edge>
+    <edge source="ensemble" target="recall" id="P18/5">
+      <data key="d3">uses_metric</data>
+      <data key="d4">P18</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS2</data>
+    </edge>
+    <edge source="ensemble" target="textual" id="P18/3">
+      <data key="d3">weights</data>
+      <data key="d4">P18</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS2</data>
+    </edge>
+    <edge source="ensemble" target="visual" id="P18/4">
+      <data key="d3">weights</data>
+      <data key="d4">P18</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS2</data>
+    </edge>
+    <edge source="modality_gap" target="visual" id="P18/1">
+      <data key="d3">separates</data>
+      <data key="d4">P18</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS2</data>
+    </edge>
+    <edge source="modality_gap" target="textual" id="P18/2">
+      <data key="d3">leaves_query_closer_to</data>
+      <data key="d4">P18</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.SS2</data>
+    </edge>
+    <edge source="random_video" target="video_retrieval" id="P25/1">
+      <data key="d3">compared_to</data>
+      <data key="d4">P25</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.T6</data>
+    </edge>
+    <edge source="random_frames" target="rouge" id="P08/3">
+      <data key="d3">classified_by</data>
+      <data key="d4">P08</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS3</data>
+    </edge>
+    <edge source="random_frames" target="llava" id="P08/4">
+      <data key="d3">uses_generation_model</data>
+      <data key="d4">P08</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#A1.SS3</data>
+    </edge>
+    <edge source="noise" target="variant_vt" id="P24/2">
+      <data key="d3">can_conflict_with</data>
+      <data key="d4">P24</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T4</data>
+    </edge>
+    <edge source="noise" target="rouge" id="P24/4">
+      <data key="d3">can_reduce</data>
+      <data key="d4">P24</data>
+      <data key="d5">https://arxiv.org/html/2501.05874v2#S3.T4</data>
+    </edge>
+  </graph>
+</graphml>

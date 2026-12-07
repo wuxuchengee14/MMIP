@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EriXNet 商品知識庫</title>
+<style>
+:root{color-scheme:light;--ink:#152822;--muted:#566962;--accent:#135f4c;--line:#d9e2da;--cream:#f5f6ee;--white:#fff;font:16px/1.65 system-ui,"Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#eef2e9;color:var(--ink)}button,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:wait;opacity:.55}button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #bc6529;outline-offset:2px}
+.layout{max-width:1290px;margin:auto;min-height:100dvh;display:grid;grid-template-columns:260px minmax(0,1fr);padding:24px;gap:18px}
+aside,main{background:var(--white);border:1px solid var(--line);border-radius:20px}aside{padding:24px;align-self:start}main{min-width:0;display:flex;flex-direction:column;min-height:calc(100dvh - 48px)}
+.wordmark{font-size:1.4rem;font-weight:780;letter-spacing:.04em}.wordmark::before{content:'';display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--accent);margin-right:9px}.sub,.help,.metrics{color:var(--muted);font-size:.86rem}
+aside p{margin:5px 0 22px}.outline{background:white;color:var(--accent);border:1px solid #9fb7aa;border-radius:10px;padding:8px 15px;font-weight:650}.outline:hover{background:#ecf4ef}
+aside h2{font-size:.84rem;margin:25px 0 8px;color:var(--muted)}.context{font:650 .94rem/1.5 system-ui,sans-serif;overflow-wrap:anywhere}.details{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted)}
+.mast{padding:24px 34px;border-bottom:1px solid var(--line)}.mast h1{margin:0;font-size:clamp(1.55rem,4vw,2.7rem);font-weight:750;letter-spacing:-.04em}.mast p{margin:3px 0 0;color:var(--muted)}
+#thread{display:flex;flex-direction:column;align-items:flex-start;flex:1;gap:14px;padding:25px 34px;min-height:300px}.empty{max-width:650px}.empty p{margin:0 0 14px}.examples{display:flex;flex-wrap:wrap;gap:8px}.examples button{font-size:.9rem}.bubble{max-width:92%;width:max-content;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:14px;padding:11px 15px;background:#f1f4ee}.mine{align-self:flex-end;background:var(--accent);color:#fff}.error{background:#fbede6;color:#7e3620}.answer{max-width:100%;width:min(100%,670px)}.answer .bubble{width:auto;max-width:none}.answer .metrics{margin:5px 1px}
+.refs{display:grid;gap:7px;margin-top:9px}.refs details{padding:6px 12px;border:1px solid var(--line);border-radius:9px;background:#fbfcfa}.refs summary{font-size:.84rem;font-weight:680;color:var(--accent);cursor:pointer}.refs p{margin:7px 0 4px;font-size:.9rem;white-space:pre-wrap;overflow-wrap:anywhere}.refs code{font-size:.75rem;color:var(--muted)}
+form{padding:14px 34px 23px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:flex-end}textarea{flex:1;min-width:0;min-height:54px;padding:11px 13px;resize:vertical;max-height:132px;border:1px solid #a9b7ad;border-radius:11px;background:#fcfdfb;color:var(--ink)}.submit{background:var(--accent);color:white;border:0;border-radius:11px;padding:13px 22px;font-weight:650;white-space:nowrap}
+@media(max-width:730px){.layout{display:flex;flex-direction:column;padding:10px;gap:9px}aside{width:100%;padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}aside p,aside h2,aside .details{display:none}aside .context{flex:1;min-width:105px}.mast,#thread,form{padding-left:15px;padding-right:15px}main{min-height:calc(100dvh - 78px)}.wordmark{font-size:1rem}.outline{padding:6px 10px}}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside aria-label="對話設定">
+    <div class="wordmark">EriXNet</div><p class="sub">擴充座商品知識庫</p>
+    <button class="outline" id="reset" type="button">新對話</button>
+    <div><h2>目前商品</h2><div class="context" id="context">尚未選擇</div></div>
+    <div class="details">{{ model }}<br>{{ '{:,}'.format(vectors) }} 個檢索向量</div>
+  </aside>
+  <main>
+    <header class="mast"><h1>商品查詢</h1><p>可問規格、保固、退貨期限，也能接著追問同一款商品。</p></header>
+    <div id="thread" aria-live="polite" aria-label="對話記錄"></div>
+    <form id="composer"><textarea id="question" aria-label="商品問題" placeholder="輸入商品型號和想知道的事" rows="1" maxlength="500" required></textarea><button class="submit" id="send">送出</button></form>
+  </main>
+</div>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const thread = el('thread'), input = el('question'), button = el('send'), reset = el('reset');
+let history = [], busy = false;
+function append(parent, tag, text, cls) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (text !== undefined) node.textContent = text;
+  parent.append(node); return node;
+}
+function begin() {
+  history = []; el('context').textContent = '尚未選擇'; thread.replaceChildren();
+  const welcome = append(thread,'div',undefined,'empty'); welcome.id = 'empty';
+  append(welcome,'p','先指定型號。回答下方可展開引用的知識庫原文。');
+  const examples = append(welcome,'div',undefined,'examples');
+  for (const text of ['EX-101 可以同時接幾台外接螢幕？','EX-118 的保固期限是多久？','改查 EX-164，主機線長幾公分？']) {
+    const b = append(examples,'button',text,'outline'); b.type = 'button'; b.onclick = () => {input.value = text; input.focus();};
+  }
+}
+function answer(data) {
+  const pane = append(thread,'article',undefined,'answer');
+  append(pane,'div',data.answer,'bubble');
+  append(pane,'div',`${data.references.length ? '引用 '+data.references.length+' 個來源' : '沒有可引用的來源'} · ${(data.elapsed_ms/1000).toFixed(2)} 秒`,'metrics');
+  const refs = append(pane,'div',undefined,'refs');
+  for(const ref of data.references) {
+    const card = append(refs,'details');
+    append(card,'summary',`[${ref.number}] ${ref.title} · ${ref.topic}`);
+    append(card,'p',ref.text); append(card,'code',ref.id);
+  }
+  el('context').textContent = data.active.length ? data.active.join('、') : '尚未選擇';
+}
+el('composer').onsubmit = async event => {
+  event.preventDefault();
+  const question = input.value.trim();
+  if (busy || !question) return;
+  busy = true; button.disabled = reset.disabled = true;
+  el('empty')?.remove(); input.value = '';
+  append(thread,'div',question,'bubble mine');
+  const waiting = append(thread,'div','正在檢索知識庫與整理回答…','metrics');
+  waiting.scrollIntoView({block:'nearest'});
+  try {
+    const response = await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,history:history.slice(-12)})});
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || '暫時無法回答');
+    answer(data); history.push(question);
+  } catch (error) {
+    append(thread,'div',error.message,'bubble error');
+    if (!input.value) input.value = question;
+  } finally {
+    waiting.remove(); busy = false; button.disabled = reset.disabled = false;
+    thread.lastElementChild?.scrollIntoView({block:'nearest'}); input.focus({preventScroll:true});
+  }
+};
+input.addEventListener('keydown',event => {if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {event.preventDefault(); el('composer').requestSubmit();}});
+reset.onclick = () => {input.value = ''; begin(); input.focus();};
+begin();
+</script>
+</body>
+</html>
