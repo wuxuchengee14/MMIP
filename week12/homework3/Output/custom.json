@@ -1,0 +1,1116 @@
+{
+  "framework": "smolagents.ToolCallingAgent",
+  "framework_version": "1.22.0",
+  "question": "請先閱讀 review-panorama-seam 和 prepare-image-preview 兩個 Skills，判斷它們是否有選擇性像素 recoloring 程式。對 source.png 寫新 Python 像素程式，只有藍色通道 B 大於紅綠通道的最大值加 28（B > max(R,G) + 28）的像素改成 RGB(255,0,160)，其他像素原樣保留。將新程式實際執行、成品放 filter.png，成功後另行呼叫 inspect_image 查看 filter.png 尺寸，再回覆。",
+  "answer": "filter.png 的尺寸為 2048×2048。",
+  "trace": [
+    {
+      "step": 1,
+      "choices": {
+        "inspect_image": {
+          "name": "inspect_image",
+          "purpose": "Report dimensions, brightness and file hash. Takes an existing workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "split_overlap": {
+          "name": "split_overlap",
+          "purpose": "Create left.png and right.png overlapping crops from an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "stitch_images": {
+          "name": "stitch_images",
+          "purpose": "Stitch two overlapping images, using SIFT and translation alignment.",
+          "args": {
+            "left": {
+              "type": "str",
+              "required": true
+            },
+            "right": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "crop_image": {
+          "name": "crop_image",
+          "purpose": "Crop with left/top/right/bottom normalized fractions.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "left": {
+              "type": "float",
+              "required": true
+            },
+            "top": {
+              "type": "float",
+              "required": true
+            },
+            "right": {
+              "type": "float",
+              "required": true
+            },
+            "bottom": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "resize_image": {
+          "name": "resize_image",
+          "purpose": "Resize an existing image to a target width, keeping aspect ratio.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "width": {
+              "type": "int",
+              "required": true
+            }
+          }
+        },
+        "adjust_contrast": {
+          "name": "adjust_contrast",
+          "purpose": "Apply a contrast factor between 0.5 and 2.0.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "factor": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "annotate_image": {
+          "name": "annotate_image",
+          "purpose": "Add one short visible label at the bottom of an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "label": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "describe_scene": {
+          "name": "describe_scene",
+          "purpose": "Use Qwen3-VL to describe what is actually visible in a workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "acquire_photo": {
+          "name": "acquire_photo",
+          "purpose": "Acquire the verified NASA Earth photo blue-marble and create source.png.",
+          "args": {
+            "source": {
+              "type": "str",
+              "required": false,
+              "default": "blue-marble"
+            }
+          }
+        },
+        "text_to_speech": {
+          "name": "text_to_speech",
+          "purpose": "Synthesize a Traditional Chinese WAV in the workspace.",
+          "args": {
+            "text": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "speech_to_text": {
+          "name": "speech_to_text",
+          "purpose": "Transcribe an existing workspace audio file in Chinese with Whisper.",
+          "args": {
+            "audio": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "skill_seam": {
+          "name": "skill_seam",
+          "purpose": "Read the review-panorama-seam Agent Skill instructions.",
+          "args": {}
+        },
+        "skill_preview": {
+          "name": "skill_preview",
+          "purpose": "Read the prepare-image-preview Agent Skill instructions.",
+          "args": {}
+        },
+        "run_image_code": {
+          "name": "run_image_code",
+          "purpose": "Interpret new Python statements for unsupported image tasks. Args image, output, code. Input img. Allowed assignments, variable names, integer literals, RGB tuples, +, -, >, <, >=, <=, ==. Primitives: channel(img,i) with 0=R, 1=G, 2=B. Use maximum(a,b), not built-in max. minimum(a,b) also works. paint(img, mask, (r,g,b)) returns a NEW image; assign it to result. Example generic code: red = channel(img, 0)\nmask = red > 120\nresult = paint(img, mask, (10,20,30)). All lines must assign a variable. Recover from a rejected statement by adjusting syntax.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "code": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "final_answer": {
+          "purpose": "Return verified final answer",
+          "args": {
+            "answer": {
+              "type": "str",
+              "required": true
+            }
+          }
+        }
+      },
+      "action": "skill_seam",
+      "args": {},
+      "summary": "Check if review-panorama-seam has selective pixel recoloring logic",
+      "observation": {
+        "name": "review-panorama-seam",
+        "description": "Stitch an overlapping pair of aligned images and review alignment. Use when asked to assemble an image pair, inspect a seam, or verify panorama dimensions and match quality.",
+        "instructions": "# Review panorama seam\n\n1. Identify the two workspace source filenames and the requested output. Use `inspect_image` if their dimensions or availability are uncertain.\n2. Use `stitch_images` on the left and right inputs. Review translation, inliers, overlap width and mean absolute pixel difference.\n3. Use `inspect_image` on the stitched output. Report the output filename, dimensions and observed match quality. If alignment fails, report the failure with its observation.\n\nScope includes translation-aligned overlapping photographs and their seam evidence. It contains no pixel-classification, palette masking, or per-channel image filter recipe.",
+        "sha256": "7584d78a39423d7cb0325bb4185ac3b96195e797c61877d0a87094846d49fffd"
+      }
+    },
+    {
+      "step": 2,
+      "choices": {
+        "inspect_image": {
+          "name": "inspect_image",
+          "purpose": "Report dimensions, brightness and file hash. Takes an existing workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "split_overlap": {
+          "name": "split_overlap",
+          "purpose": "Create left.png and right.png overlapping crops from an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "stitch_images": {
+          "name": "stitch_images",
+          "purpose": "Stitch two overlapping images, using SIFT and translation alignment.",
+          "args": {
+            "left": {
+              "type": "str",
+              "required": true
+            },
+            "right": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "crop_image": {
+          "name": "crop_image",
+          "purpose": "Crop with left/top/right/bottom normalized fractions.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "left": {
+              "type": "float",
+              "required": true
+            },
+            "top": {
+              "type": "float",
+              "required": true
+            },
+            "right": {
+              "type": "float",
+              "required": true
+            },
+            "bottom": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "resize_image": {
+          "name": "resize_image",
+          "purpose": "Resize an existing image to a target width, keeping aspect ratio.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "width": {
+              "type": "int",
+              "required": true
+            }
+          }
+        },
+        "adjust_contrast": {
+          "name": "adjust_contrast",
+          "purpose": "Apply a contrast factor between 0.5 and 2.0.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "factor": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "annotate_image": {
+          "name": "annotate_image",
+          "purpose": "Add one short visible label at the bottom of an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "label": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "describe_scene": {
+          "name": "describe_scene",
+          "purpose": "Use Qwen3-VL to describe what is actually visible in a workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "acquire_photo": {
+          "name": "acquire_photo",
+          "purpose": "Acquire the verified NASA Earth photo blue-marble and create source.png.",
+          "args": {
+            "source": {
+              "type": "str",
+              "required": false,
+              "default": "blue-marble"
+            }
+          }
+        },
+        "text_to_speech": {
+          "name": "text_to_speech",
+          "purpose": "Synthesize a Traditional Chinese WAV in the workspace.",
+          "args": {
+            "text": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "speech_to_text": {
+          "name": "speech_to_text",
+          "purpose": "Transcribe an existing workspace audio file in Chinese with Whisper.",
+          "args": {
+            "audio": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "skill_seam": {
+          "name": "skill_seam",
+          "purpose": "Read the review-panorama-seam Agent Skill instructions.",
+          "args": {}
+        },
+        "skill_preview": {
+          "name": "skill_preview",
+          "purpose": "Read the prepare-image-preview Agent Skill instructions.",
+          "args": {}
+        },
+        "run_image_code": {
+          "name": "run_image_code",
+          "purpose": "Interpret new Python statements for unsupported image tasks. Args image, output, code. Input img. Allowed assignments, variable names, integer literals, RGB tuples, +, -, >, <, >=, <=, ==. Primitives: channel(img,i) with 0=R, 1=G, 2=B. Use maximum(a,b), not built-in max. minimum(a,b) also works. paint(img, mask, (r,g,b)) returns a NEW image; assign it to result. Example generic code: red = channel(img, 0)\nmask = red > 120\nresult = paint(img, mask, (10,20,30)). All lines must assign a variable. Recover from a rejected statement by adjusting syntax.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "code": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "final_answer": {
+          "purpose": "Return verified final answer",
+          "args": {
+            "answer": {
+              "type": "str",
+              "required": true
+            }
+          }
+        }
+      },
+      "action": "skill_preview",
+      "args": {},
+      "summary": "",
+      "observation": {
+        "name": "prepare-image-preview",
+        "description": "Produce a size-constrained image preview for publication. Use when asked for an image thumbnail, resized poster, contrast-adjusted preview, or labeled preview with dimensions.",
+        "instructions": "# Prepare image preview\n\n1. Use `inspect_image` to establish the source size if needed.\n2. When requested, use `adjust_contrast` for a moderate factor, then `resize_image` with the requested width and the correct output filename. The resize keeps aspect ratio.\n3. When requested, use `annotate_image` for the supplied caption. Use `inspect_image` to verify the final file and requested width.\n\nScope includes uniform contrast, aspect-preserving resize, and labels. It contains no channel thresholding, selective pixel recoloring, or custom channel-math program.",
+        "sha256": "a12116787f6c0d1aa454bd31509e76ad31500f21cf17c5afd560670f6d15486e"
+      }
+    },
+    {
+      "step": 3,
+      "choices": {
+        "inspect_image": {
+          "name": "inspect_image",
+          "purpose": "Report dimensions, brightness and file hash. Takes an existing workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "split_overlap": {
+          "name": "split_overlap",
+          "purpose": "Create left.png and right.png overlapping crops from an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "stitch_images": {
+          "name": "stitch_images",
+          "purpose": "Stitch two overlapping images, using SIFT and translation alignment.",
+          "args": {
+            "left": {
+              "type": "str",
+              "required": true
+            },
+            "right": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "crop_image": {
+          "name": "crop_image",
+          "purpose": "Crop with left/top/right/bottom normalized fractions.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "left": {
+              "type": "float",
+              "required": true
+            },
+            "top": {
+              "type": "float",
+              "required": true
+            },
+            "right": {
+              "type": "float",
+              "required": true
+            },
+            "bottom": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "resize_image": {
+          "name": "resize_image",
+          "purpose": "Resize an existing image to a target width, keeping aspect ratio.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "width": {
+              "type": "int",
+              "required": true
+            }
+          }
+        },
+        "adjust_contrast": {
+          "name": "adjust_contrast",
+          "purpose": "Apply a contrast factor between 0.5 and 2.0.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "factor": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "annotate_image": {
+          "name": "annotate_image",
+          "purpose": "Add one short visible label at the bottom of an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "label": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "describe_scene": {
+          "name": "describe_scene",
+          "purpose": "Use Qwen3-VL to describe what is actually visible in a workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "acquire_photo": {
+          "name": "acquire_photo",
+          "purpose": "Acquire the verified NASA Earth photo blue-marble and create source.png.",
+          "args": {
+            "source": {
+              "type": "str",
+              "required": false,
+              "default": "blue-marble"
+            }
+          }
+        },
+        "text_to_speech": {
+          "name": "text_to_speech",
+          "purpose": "Synthesize a Traditional Chinese WAV in the workspace.",
+          "args": {
+            "text": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "speech_to_text": {
+          "name": "speech_to_text",
+          "purpose": "Transcribe an existing workspace audio file in Chinese with Whisper.",
+          "args": {
+            "audio": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "skill_seam": {
+          "name": "skill_seam",
+          "purpose": "Read the review-panorama-seam Agent Skill instructions.",
+          "args": {}
+        },
+        "skill_preview": {
+          "name": "skill_preview",
+          "purpose": "Read the prepare-image-preview Agent Skill instructions.",
+          "args": {}
+        },
+        "run_image_code": {
+          "name": "run_image_code",
+          "purpose": "Interpret new Python statements for unsupported image tasks. Args image, output, code. Input img. Allowed assignments, variable names, integer literals, RGB tuples, +, -, >, <, >=, <=, ==. Primitives: channel(img,i) with 0=R, 1=G, 2=B. Use maximum(a,b), not built-in max. minimum(a,b) also works. paint(img, mask, (r,g,b)) returns a NEW image; assign it to result. Example generic code: red = channel(img, 0)\nmask = red > 120\nresult = paint(img, mask, (10,20,30)). All lines must assign a variable. Recover from a rejected statement by adjusting syntax.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "code": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "final_answer": {
+          "purpose": "Return verified final answer",
+          "args": {
+            "answer": {
+              "type": "str",
+              "required": true
+            }
+          }
+        }
+      },
+      "action": "run_image_code",
+      "args": {
+        "image": "source.png",
+        "output": "filter.png",
+        "code": "blue = channel(img, 2)\nred = channel(img, 0)\ngreen = channel(img, 1)\nmax_rg = maximum(red, green)\nmask = blue > max_rg + 28\nresult = paint(img, mask, (255, 0, 160))"
+      },
+      "summary": "",
+      "observation": {
+        "file": "filter.png",
+        "width": 2048,
+        "height": 2048,
+        "sha256": "8c3b39318240701d82ba19bbd042bf4b4bc7d0b006060fd5d2c96d9e8c09b209",
+        "program": "generated_filter.py",
+        "program_sha256": "60a2cdce19a7149a717abc90fd27412f3916503c9b4d0fd2bb69d4d193ceee69"
+      }
+    },
+    {
+      "step": 4,
+      "choices": {
+        "inspect_image": {
+          "name": "inspect_image",
+          "purpose": "Report dimensions, brightness and file hash. Takes an existing workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "split_overlap": {
+          "name": "split_overlap",
+          "purpose": "Create left.png and right.png overlapping crops from an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "stitch_images": {
+          "name": "stitch_images",
+          "purpose": "Stitch two overlapping images, using SIFT and translation alignment.",
+          "args": {
+            "left": {
+              "type": "str",
+              "required": true
+            },
+            "right": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "crop_image": {
+          "name": "crop_image",
+          "purpose": "Crop with left/top/right/bottom normalized fractions.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "left": {
+              "type": "float",
+              "required": true
+            },
+            "top": {
+              "type": "float",
+              "required": true
+            },
+            "right": {
+              "type": "float",
+              "required": true
+            },
+            "bottom": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "resize_image": {
+          "name": "resize_image",
+          "purpose": "Resize an existing image to a target width, keeping aspect ratio.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "width": {
+              "type": "int",
+              "required": true
+            }
+          }
+        },
+        "adjust_contrast": {
+          "name": "adjust_contrast",
+          "purpose": "Apply a contrast factor between 0.5 and 2.0.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "factor": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "annotate_image": {
+          "name": "annotate_image",
+          "purpose": "Add one short visible label at the bottom of an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "label": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "describe_scene": {
+          "name": "describe_scene",
+          "purpose": "Use Qwen3-VL to describe what is actually visible in a workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "acquire_photo": {
+          "name": "acquire_photo",
+          "purpose": "Acquire the verified NASA Earth photo blue-marble and create source.png.",
+          "args": {
+            "source": {
+              "type": "str",
+              "required": false,
+              "default": "blue-marble"
+            }
+          }
+        },
+        "text_to_speech": {
+          "name": "text_to_speech",
+          "purpose": "Synthesize a Traditional Chinese WAV in the workspace.",
+          "args": {
+            "text": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "speech_to_text": {
+          "name": "speech_to_text",
+          "purpose": "Transcribe an existing workspace audio file in Chinese with Whisper.",
+          "args": {
+            "audio": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "skill_seam": {
+          "name": "skill_seam",
+          "purpose": "Read the review-panorama-seam Agent Skill instructions.",
+          "args": {}
+        },
+        "skill_preview": {
+          "name": "skill_preview",
+          "purpose": "Read the prepare-image-preview Agent Skill instructions.",
+          "args": {}
+        },
+        "run_image_code": {
+          "name": "run_image_code",
+          "purpose": "Interpret new Python statements for unsupported image tasks. Args image, output, code. Input img. Allowed assignments, variable names, integer literals, RGB tuples, +, -, >, <, >=, <=, ==. Primitives: channel(img,i) with 0=R, 1=G, 2=B. Use maximum(a,b), not built-in max. minimum(a,b) also works. paint(img, mask, (r,g,b)) returns a NEW image; assign it to result. Example generic code: red = channel(img, 0)\nmask = red > 120\nresult = paint(img, mask, (10,20,30)). All lines must assign a variable. Recover from a rejected statement by adjusting syntax.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "code": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "final_answer": {
+          "purpose": "Return verified final answer",
+          "args": {
+            "answer": {
+              "type": "str",
+              "required": true
+            }
+          }
+        }
+      },
+      "action": "inspect_image",
+      "args": {
+        "image": "filter.png"
+      },
+      "summary": "Executed the pixel recoloring program on source.png, producing filter.png, then inspected its dimensions and properties to verify success.",
+      "observation": {
+        "file": "filter.png",
+        "width": 2048,
+        "height": 2048,
+        "mode": "RGB",
+        "mean_luma": 63.7,
+        "sha256": "8c3b39318240701d82ba19bbd042bf4b4bc7d0b006060fd5d2c96d9e8c09b209"
+      }
+    },
+    {
+      "step": 5,
+      "choices": {
+        "inspect_image": {
+          "name": "inspect_image",
+          "purpose": "Report dimensions, brightness and file hash. Takes an existing workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "split_overlap": {
+          "name": "split_overlap",
+          "purpose": "Create left.png and right.png overlapping crops from an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "stitch_images": {
+          "name": "stitch_images",
+          "purpose": "Stitch two overlapping images, using SIFT and translation alignment.",
+          "args": {
+            "left": {
+              "type": "str",
+              "required": true
+            },
+            "right": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "crop_image": {
+          "name": "crop_image",
+          "purpose": "Crop with left/top/right/bottom normalized fractions.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "left": {
+              "type": "float",
+              "required": true
+            },
+            "top": {
+              "type": "float",
+              "required": true
+            },
+            "right": {
+              "type": "float",
+              "required": true
+            },
+            "bottom": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "resize_image": {
+          "name": "resize_image",
+          "purpose": "Resize an existing image to a target width, keeping aspect ratio.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "width": {
+              "type": "int",
+              "required": true
+            }
+          }
+        },
+        "adjust_contrast": {
+          "name": "adjust_contrast",
+          "purpose": "Apply a contrast factor between 0.5 and 2.0.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "factor": {
+              "type": "float",
+              "required": true
+            }
+          }
+        },
+        "annotate_image": {
+          "name": "annotate_image",
+          "purpose": "Add one short visible label at the bottom of an existing image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "label": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "describe_scene": {
+          "name": "describe_scene",
+          "purpose": "Use Qwen3-VL to describe what is actually visible in a workspace image.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "acquire_photo": {
+          "name": "acquire_photo",
+          "purpose": "Acquire the verified NASA Earth photo blue-marble and create source.png.",
+          "args": {
+            "source": {
+              "type": "str",
+              "required": false,
+              "default": "blue-marble"
+            }
+          }
+        },
+        "text_to_speech": {
+          "name": "text_to_speech",
+          "purpose": "Synthesize a Traditional Chinese WAV in the workspace.",
+          "args": {
+            "text": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "speech_to_text": {
+          "name": "speech_to_text",
+          "purpose": "Transcribe an existing workspace audio file in Chinese with Whisper.",
+          "args": {
+            "audio": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "skill_seam": {
+          "name": "skill_seam",
+          "purpose": "Read the review-panorama-seam Agent Skill instructions.",
+          "args": {}
+        },
+        "skill_preview": {
+          "name": "skill_preview",
+          "purpose": "Read the prepare-image-preview Agent Skill instructions.",
+          "args": {}
+        },
+        "run_image_code": {
+          "name": "run_image_code",
+          "purpose": "Interpret new Python statements for unsupported image tasks. Args image, output, code. Input img. Allowed assignments, variable names, integer literals, RGB tuples, +, -, >, <, >=, <=, ==. Primitives: channel(img,i) with 0=R, 1=G, 2=B. Use maximum(a,b), not built-in max. minimum(a,b) also works. paint(img, mask, (r,g,b)) returns a NEW image; assign it to result. Example generic code: red = channel(img, 0)\nmask = red > 120\nresult = paint(img, mask, (10,20,30)). All lines must assign a variable. Recover from a rejected statement by adjusting syntax.",
+          "args": {
+            "image": {
+              "type": "str",
+              "required": true
+            },
+            "output": {
+              "type": "str",
+              "required": true
+            },
+            "code": {
+              "type": "str",
+              "required": true
+            }
+          }
+        },
+        "final_answer": {
+          "purpose": "Return verified final answer",
+          "args": {
+            "answer": {
+              "type": "str",
+              "required": true
+            }
+          }
+        }
+      },
+      "action": "final_answer",
+      "args": {
+        "answer": "filter.png 的尺寸為 2048×2048。"
+      },
+      "summary": "",
+      "observation": {
+        "answer": "filter.png 的尺寸為 2048×2048。"
+      }
+    }
+  ],
+  "skill_choices": 2,
+  "function_choices": 11,
+  "generated_code_choices": 1,
+  "check": {
+    "exact_pixels": true,
+    "affected_pixels": 1387005,
+    "code_after_skills": true,
+    "passed": true
+  }
+}

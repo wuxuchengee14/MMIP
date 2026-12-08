@@ -46,3 +46,7 @@ weekN/
 ## Week 10
 
 [RAG、VideoRAG 與 GraphRAG](week10/README.md)包含多輪文字與影片問答、RAGAS 評估、論文知識圖譜和逐項驗收結果。
+
+## Week 12
+
+[AI Agent 作業](week12/README.md)包含 LLM 工具呼叫、多模態拼接與語音、Agent Skills、自寫像素程式及逐項驗收結果。

@@ -1,0 +1,2342 @@
+{
+  "qwen-direct": {
+    "model": [
+      "Qwen/Qwen3-4B-Instruct-2507",
+      "cdbee75f17c01a7cc42f958dc650907174af0554"
+    ],
+    "style": "direct",
+    "seconds": 6.945740299997851,
+    "results": [
+      {
+        "id": "cart-a",
+        "question": "請用工具查 D4 是哪件商品、現貨有幾件，再試算兩件的含運總價。列出商品名、庫存、運費、總價。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "查詢 SKU D4 的商品名稱與單價",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 0.00013,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 7e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 9e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名：Dock D4\n庫存：7件\n運費：0 NTD\n總價：2580 NTD",
+        "model_seconds": 2.185413899998821,
+        "tool_seconds": 0.00032339998870156705,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "cart-b",
+        "question": "我打算一次買兩個編號 D4。先查商品資料和倉庫，再跑購物車試算。回我品名、現貨數量、運費及最後要付多少。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "查詢編號 D4 的商品名稱和單價",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名稱：Dock D4，現貨數量：7 件，購買 2 件的運費為 0 元，總計需支付 2580 元。",
+        "model_seconds": 2.185413899998821,
+        "tool_seconds": 9.469996439293027e-05,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-a",
+        "question": "幫我用工具追蹤訂單 R104，告訴我有沒有送達、送達日期、今天是否還能退貨及退貨截止日。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "查詢訂單 R104 的送達狀態、運送承運商及送達日期",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "訂單 R104 已送達，送達日期為 2026-12-02，由 EriXNet Logistics 配送。目前仍可退貨，退貨截止日為 2026-12-09。",
+        "model_seconds": 1.2867546999987098,
+        "tool_seconds": 6.44999963697046e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-b",
+        "question": "R104 這筆我可能要退。查物流進度和退貨資格，回答簽收日期、現在是否仍可申請、最後哪一天可退。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "查詢訂單 R104 的物流進度以取得簽收日期",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 0.0,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "簽收日期為2026-12-02，目前仍可申請退貨，最後可退日期為2026-12-09。",
+        "model_seconds": 1.2867546999987098,
+        "tool_seconds": 4.650000482797623e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      }
+    ]
+  },
+  "qwen-checklist": {
+    "model": [
+      "Qwen/Qwen3-4B-Instruct-2507",
+      "cdbee75f17c01a7cc42f958dc650907174af0554"
+    ],
+    "style": "checklist",
+    "seconds": 6.0536404000013135,
+    "results": [
+      {
+        "id": "cart-a",
+        "question": "請用工具查 D4 是哪件商品、現貨有幾件，再試算兩件的含運總價。列出商品名、庫存、運費、總價。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "查詢 SKU D4 的商品名稱與定價",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 8e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 7e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 9e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名：Dock D4\n庫存：7件\n運費：0 NTD\n總價：2580 NTD",
+        "model_seconds": 1.9808394249994308,
+        "tool_seconds": 0.00027060002321377397,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "cart-b",
+        "question": "我打算一次買兩個編號 D4。先查商品資料和倉庫，再跑購物車試算。回我品名、現貨數量、運費及最後要付多少。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "查商品 D4 的品名和單價",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名稱：Dock D4，現貨數量：7 件，購買 2 件的運費為 0 元，總計需支付 2580 元。",
+        "model_seconds": 1.9808394249994308,
+        "tool_seconds": 8.379999781027436e-05,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-a",
+        "question": "幫我用工具追蹤訂單 R104，告訴我有沒有送達、送達日期、今天是否還能退貨及退貨截止日。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "查詢訂單 R104 的送達狀態、運送承運商及送達日期",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "訂單 R104 已送達，送達日期為 2026-12-02。今天仍可退貨，退貨截止日為 2026-12-09。",
+        "model_seconds": 1.045617725001648,
+        "tool_seconds": 6.309998570941389e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-b",
+        "question": "R104 這筆我可能要退。查物流進度和退貨資格，回答簽收日期、現在是否仍可申請、最後哪一天可退。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "查詢訂單 R104 的物流進度以取得簽收日期",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 0.0,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "簽收日期為 2026-12-02，目前仍可申請退貨，最後可退日期為 2026-12-09。",
+        "model_seconds": 1.045617725001648,
+        "tool_seconds": 3.880003350786865e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      }
+    ]
+  },
+  "qwen-fewshot": {
+    "model": [
+      "Qwen/Qwen3-4B-Instruct-2507",
+      "cdbee75f17c01a7cc42f958dc650907174af0554"
+    ],
+    "style": "fewshot",
+    "seconds": 5.708390099985991,
+    "results": [
+      {
+        "id": "cart-a",
+        "question": "請用工具查 D4 是哪件商品、現貨有幾件，再試算兩件的含運總價。列出商品名、庫存、運費、總價。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "查詢 SKU D4 的商品名稱和單價",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 7e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 9e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 9e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名：Dock D4\n庫存：7件\n運費：0 NTD\n總價：2580 NTD",
+        "model_seconds": 1.8248327750188764,
+        "tool_seconds": 0.0002686999796424061,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "cart-b",
+        "question": "我打算一次買兩個編號 D4。先查商品資料和倉庫，再跑購物車試算。回我品名、現貨數量、運費及最後要付多少。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "取得編號 D4 的商品名稱和單價",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 0.0,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名稱：Dock D4，現貨數量：7件，購買2件的運費為0元，總計需支付2580元。",
+        "model_seconds": 1.8248327750188764,
+        "tool_seconds": 8.150000940077007e-05,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-a",
+        "question": "幫我用工具追蹤訂單 R104，告訴我有沒有送達、送達日期、今天是否還能退貨及退貨截止日。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "查詢訂單 R104 的送達狀態、運送承載與送達日期",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "訂單 R104 已送達，送達日期為 2026-12-02。今天仍可退貨，退貨截止日為 2026-12-09。",
+        "model_seconds": 1.0290092250070302,
+        "tool_seconds": 5.900001269765198e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-b",
+        "question": "R104 這筆我可能要退。查物流進度和退貨資格，回答簽收日期、現在是否仍可申請、最後哪一天可退。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "Check delivery status, carrier, and delivered date",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 0.0,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "R104 的簽收日期是 2026-12-02，目前仍可申請退貨，最後可退日期是 2026-12-09。",
+        "model_seconds": 1.0290092250070302,
+        "tool_seconds": 4.1099992813542485e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      }
+    ]
+  },
+  "phi-direct": {
+    "model": [
+      "microsoft/Phi-4-mini-instruct",
+      "cfbefacb99257ffa30c83adab238a50856ac3083"
+    ],
+    "style": "direct",
+    "seconds": 4.079280400008429,
+    "results": [
+      {
+        "id": "cart-a",
+        "question": "請用工具查 D4 是哪件商品、現貨有幾件，再試算兩件的含運總價。列出商品名、庫存、運費、總價。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 7e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 8e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 9e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名：Dock D4，庫存：7，運費：NTD 0，總價：NTD 2580",
+        "model_seconds": 1.2670336499868426,
+        "tool_seconds": 0.0002693000133149326,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "cart-b",
+        "question": "我打算一次買兩個編號 D4。先查商品資料和倉庫，再跑購物車試算。回我品名、現貨數量、運費及最後要付多少。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名稱：Dock D4，現貨數量：7，運費：NT$0，總價：NT$2580。",
+        "model_seconds": 1.2670336499868426,
+        "tool_seconds": 9.26000066101551e-05,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-a",
+        "question": "幫我用工具追蹤訂單 R104，告訴我有沒有送達、送達日期、今天是否還能退貨及退貨截止日。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "訂單 R104 已於 2026-12-02 送達，運輸員為 EriXNet Logistics。你可以在 2026-12-09 前退貨。截止日為 2026-12-07，已經過了退貨截止日。",
+        "model_seconds": 0.7722377999889432,
+        "tool_seconds": 6.230000872164965e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": false,
+        "passed": false
+      },
+      {
+        "id": "return-b",
+        "question": "R104 這筆我可能要退。查物流進度和退貨資格，回答簽收日期、現在是否仍可申請、最後哪一天可退。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 0.0,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "您的订单R104已于2026年12月2日送达，您可以在截止日期2026年12月9日之前申請退貨。截止日期为2026年12月7日。",
+        "model_seconds": 0.7722377999889432,
+        "tool_seconds": 4.3599982745945454e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": false,
+        "passed": false
+      }
+    ]
+  },
+  "phi-checklist": {
+    "model": [
+      "microsoft/Phi-4-mini-instruct",
+      "cfbefacb99257ffa30c83adab238a50856ac3083"
+    ],
+    "style": "checklist",
+    "seconds": 3.8573475000157487,
+    "results": [
+      {
+        "id": "cart-a",
+        "question": "請用工具查 D4 是哪件商品、現貨有幾件，再試算兩件的含運總價。列出商品名、庫存、運費、總價。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 8e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 9e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 9e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名：Dock D4，庫存：7，運費：NTD 0，總價：NTD 2580",
+        "model_seconds": 1.2072499749920098,
+        "tool_seconds": 0.00029280001763254404,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "cart-b",
+        "question": "我打算一次買兩個編號 D4。先查商品資料和倉庫，再跑購物車試算。回我品名、現貨數量、運費及最後要付多少。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名稱：Dock D4，現貨數量：7，運費：0，總價：2580 NTD。",
+        "model_seconds": 1.2072499749920098,
+        "tool_seconds": 8.460000390186906e-05,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-a",
+        "question": "幫我用工具追蹤訂單 R104，告訴我有沒有送達、送達日期、今天是否還能退貨及退貨截止日。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "訂單 R104 已送達，送達日期為 2026-12-02，運輸員為 EriXNet Logistics。你可以在 2026-12-09 前退貨。已經到達退貨截止日 2026-12-07。",
+        "model_seconds": 0.721052424996742,
+        "tool_seconds": 5.980001878924668e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": false,
+        "passed": false
+      },
+      {
+        "id": "return-b",
+        "question": "R104 這筆我可能要退。查物流進度和退貨資格，回答簽收日期、現在是否仍可申請、最後哪一天可退。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 0.0,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "您的订单R104已于2026年12月2日送达，您可以在截止日期2026年12月9日之前申请退货。截止日期为2026年12月7日。",
+        "model_seconds": 0.721052424996742,
+        "tool_seconds": 4.010001430287957e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": false,
+        "passed": false
+      }
+    ]
+  },
+  "phi-fewshot": {
+    "model": [
+      "microsoft/Phi-4-mini-instruct",
+      "cfbefacb99257ffa30c83adab238a50856ac3083"
+    ],
+    "style": "fewshot",
+    "seconds": 4.266224000020884,
+    "results": [
+      {
+        "id": "cart-a",
+        "question": "請用工具查 D4 是哪件商品、現貨有幾件，再試算兩件的含運總價。列出商品名、庫存、運費、總價。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "查找商品 D4 的名稱和單位價格",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 7e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 7e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 8e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名：Dock D4，庫存：7，運費：NTD 0，總價：NTD 2580",
+        "model_seconds": 1.3159975999951712,
+        "tool_seconds": 0.00024940003640949726,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "cart-b",
+        "question": "我打算一次買兩個編號 D4。先查商品資料和倉庫，再跑購物車試算。回我品名、現貨數量、運費及最後要付多少。",
+        "trace": [
+          {
+            "action": "lookup_product",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "Fetch product details for SKU D4",
+            "observation": {
+              "sku": "D4",
+              "name": "Dock D4",
+              "unit_ntd": 1290,
+              "ports": "HDMI 2、USB-C"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_stock",
+            "args": {
+              "sku": "D4"
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "stock": 7
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "quote_cart",
+            "args": {
+              "sku": "D4",
+              "quantity": 2
+            },
+            "note": "",
+            "observation": {
+              "sku": "D4",
+              "quantity": 2,
+              "subtotal_ntd": 2580,
+              "shipping_ntd": 0,
+              "total_ntd": 2580
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "商品名：Dock D4，現貨數量：7，運費：0，總價：2580 NTD。",
+        "model_seconds": 1.3159975999951712,
+        "tool_seconds": 8.549995254725218e-05,
+        "final": true,
+        "required_tools": [
+          "check_stock",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "called_tools": [
+          "check_stock",
+          "final",
+          "lookup_product",
+          "quote_cart"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-a",
+        "question": "幫我用工具追蹤訂單 R104，告訴我有沒有送達、送達日期、今天是否還能退貨及退貨截止日。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 3e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 1e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "訂單 R104 已送達，送達日期為 2026-12-02，運輸員為 EriXNet Logistics。你可以在 2026-12-09 前退貨。今天已經過了退貨截止日。",
+        "model_seconds": 0.8167702999999165,
+        "tool_seconds": 5.669999518431723e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": true,
+        "passed": true
+      },
+      {
+        "id": "return-b",
+        "question": "R104 這筆我可能要退。查物流進度和退貨資格，回答簽收日期、現在是否仍可申請、最後哪一天可退。",
+        "trace": [
+          {
+            "action": "track_order",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "status": "已送達",
+              "delivered": "2026-12-02",
+              "carrier": "EriXNet Logistics"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "check_return",
+            "args": {
+              "order": "R104"
+            },
+            "note": "",
+            "observation": {
+              "order": "R104",
+              "eligible": true,
+              "deadline": "2026-12-09",
+              "as_of": "2026-12-07"
+            },
+            "seconds": 2e-05,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 0.0,
+            "available": [
+              "lookup_product",
+              "check_stock",
+              "quote_cart",
+              "track_order",
+              "check_return",
+              "final"
+            ]
+          }
+        ],
+        "answer": "R104 已送達，退貨資格截止於 2026-12-09，已經過期，不能再申請退貨。",
+        "model_seconds": 0.8167702999999165,
+        "tool_seconds": 4.1399995097890496e-05,
+        "final": true,
+        "required_tools": [
+          "check_return",
+          "track_order"
+        ],
+        "called_tools": [
+          "check_return",
+          "final",
+          "track_order"
+        ],
+        "tool_ok": true,
+        "answer_ok": false,
+        "passed": false
+      }
+    ]
+  }
+}

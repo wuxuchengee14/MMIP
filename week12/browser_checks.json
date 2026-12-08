@@ -1,0 +1,16 @@
+{
+  "homework1": {
+    "five_actual_returns": true,
+    "six_experiment_rows": true
+  },
+  "homework2": {
+    "used_simulated_microphone": true,
+    "uploaded_followup": true,
+    "browser_audio_played": true,
+    "messages": "你：請使用工具查看拼接完成的圖片,告訴我它的寬度和高度。\n\n助手：拼接完成的圖片 panorama.png 的寬度為 2048 像素，高度為 2048 像素。\n\n你：那寬度是多少?\n\n助手：2048"
+  },
+  "homework3": {
+    "three_output_images": true,
+    "generated_program_visible": true
+  }
+}

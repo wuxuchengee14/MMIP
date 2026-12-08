@@ -54,3 +54,10 @@ week10/**/.runtime/
 week10/**/*.log
 week10/**/*.tmp
 week10/**/*.zip
+
+# Week 12 contains the source image, tool traces, and runnable examples.
+!week12/**/Data/**
+week12/**/.runtime/
+week12/**/*.log
+week12/**/*.tmp
+week12/**/*.zip

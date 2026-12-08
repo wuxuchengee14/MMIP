@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Panorama Seam"
+  short_description: "Stitch overlapping images and verify alignment"
+  default_prompt: "Use $review-panorama-seam to stitch and inspect a pair of photos."

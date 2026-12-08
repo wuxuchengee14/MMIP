@@ -1,0 +1,7 @@
+# Preserve the exact bytes covered by the tool, cache, and skill evidence hashes.
+*.json -text
+*.md -text
+*.py -text
+*.jpg binary
+*.png binary
+*.wav binary

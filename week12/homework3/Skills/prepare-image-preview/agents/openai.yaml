@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare Image Preview"
+  short_description: "Resize, style, and verify an image preview"
+  default_prompt: "Use $prepare-image-preview to prepare a publication preview."

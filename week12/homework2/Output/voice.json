@@ -1,0 +1,109 @@
+{
+  "fixture": "zh-TW Windows synthesized test speech",
+  "spoken_prompt": "請使用工具查看拼接完成的圖片，告訴我它的寬度和高度。",
+  "input_audio": {
+    "file": "input.wav",
+    "seconds": 6.48,
+    "voice": "Windows zh-TW",
+    "sha256": "e34c9ee407d0c5779560420e25d3a30eb18517af37d949c1ecf1b5ed6d481b22"
+  },
+  "incoming": {
+    "file": "input.wav",
+    "text": "請使用工具查看拼接完成的圖片,告訴我它的寬度和高度。",
+    "seconds": 6.48,
+    "model": "Whisper base"
+  },
+  "agent": {
+    "question": "請使用工具查看拼接完成的圖片,告訴我它的寬度和高度。",
+    "trace": [
+      {
+        "action": "tool",
+        "args": {
+          "image": "panorama.png"
+        },
+        "note": "檢查拼接圖片的尺寸",
+        "observation": {
+          "error": "Use one of ['inspect_image', 'split_overlap', 'stitch_images', 'crop_image', 'resize_image', 'adjust_contrast', 'annotate_image', 'describe_scene', 'acquire_photo', 'text_to_speech', 'speech_to_text']"
+        },
+        "seconds": 3e-05,
+        "available": [
+          "inspect_image",
+          "split_overlap",
+          "stitch_images",
+          "crop_image",
+          "resize_image",
+          "adjust_contrast",
+          "annotate_image",
+          "describe_scene",
+          "acquire_photo",
+          "text_to_speech",
+          "speech_to_text",
+          "final"
+        ]
+      },
+      {
+        "action": "inspect_image",
+        "args": {
+          "image": "panorama.png"
+        },
+        "note": "",
+        "observation": {
+          "file": "panorama.png",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB",
+          "mean_luma": 58.98,
+          "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb"
+        },
+        "seconds": 0.0647,
+        "available": [
+          "inspect_image",
+          "split_overlap",
+          "stitch_images",
+          "crop_image",
+          "resize_image",
+          "adjust_contrast",
+          "annotate_image",
+          "describe_scene",
+          "acquire_photo",
+          "text_to_speech",
+          "speech_to_text",
+          "final"
+        ]
+      },
+      {
+        "action": "final",
+        "args": {},
+        "note": "",
+        "observation": {
+          "final": true
+        },
+        "seconds": 2e-05,
+        "available": [
+          "inspect_image",
+          "split_overlap",
+          "stitch_images",
+          "crop_image",
+          "resize_image",
+          "adjust_contrast",
+          "annotate_image",
+          "describe_scene",
+          "acquire_photo",
+          "text_to_speech",
+          "speech_to_text",
+          "final"
+        ]
+      }
+    ],
+    "answer": "拼接完成的圖片 panorama.png 的寬度為 2048 像素，高度為 2048 像素。",
+    "model_seconds": 2.8959311999497004,
+    "tool_seconds": 0.0647593000321649,
+    "final": true
+  },
+  "outgoing": {
+    "file": "reply.wav",
+    "seconds": 8.81,
+    "voice": "Windows zh-TW",
+    "sha256": "6d410088521e1d214a5f73b2a5622734e2d9d82076e8705c4b8d718529d4c797"
+  }
+}

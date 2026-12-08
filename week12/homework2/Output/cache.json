@@ -1,0 +1,897 @@
+{
+  "question": "取得 `blue-marble` 的公開照片，用 split_overlap 製作 left.png 和 right.png，再用 stitch_images 把兩張拼成 panorama.png。請用 inspect_image 查驗 panorama.png 的尺寸，回覆檔名、尺寸與成功與否。",
+  "disabled": {
+    "seconds": 8.847715900017647,
+    "cache_hit": false,
+    "executed_calls": 4,
+    "trace": {
+      "question": "取得 `blue-marble` 的公開照片，用 split_overlap 製作 left.png 和 right.png，再用 stitch_images 把兩張拼成 panorama.png。請用 inspect_image 查驗 panorama.png 的尺寸，回覆檔名、尺寸與成功與否。",
+      "trace": [
+        {
+          "action": "acquire_photo",
+          "args": {
+            "source": "blue-marble"
+          },
+          "note": "取得藍色地球-marble照片並存為source.png",
+          "observation": {
+            "file": "source.png",
+            "width": 2048,
+            "height": 2048,
+            "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/NASA_Earth_America_2002.jpg",
+            "credit": "NASA Goddard Space Flight Center",
+            "provenance": "verified_snapshot",
+            "original_sha256": "8f894b34149eca7be94d34edf0bd8ac19447ea7a4b9f124efd0130218f8b214e"
+          },
+          "seconds": 0.19076,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        },
+        {
+          "action": "split_overlap",
+          "args": {
+            "image": "source.png"
+          },
+          "note": "",
+          "observation": {
+            "left": {
+              "file": "left.png",
+              "width": 1331,
+              "height": 2048,
+              "sha256": "65adae1cb60cc6de54cc78b929812bfe52865ca892304e284a2a6c9158bf8d06"
+            },
+            "right": {
+              "file": "right.png",
+              "width": 1331,
+              "height": 2048,
+              "sha256": "d141f13a4bcff14e9d4bc49077ca545e7771126d4ad8741d0e1178ca8ce81313"
+            },
+            "overlap_px": 614
+          },
+          "seconds": 0.29828,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        },
+        {
+          "action": "stitch_images",
+          "args": {
+            "left": "left.png",
+            "right": "right.png",
+            "output": "panorama.png"
+          },
+          "note": "",
+          "observation": {
+            "file": "panorama.png",
+            "width": 2048,
+            "height": 2048,
+            "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+            "dx": 717,
+            "dy": 0,
+            "good_matches": 1711,
+            "inliers": 1696,
+            "overlap_width": 614,
+            "mean_overlap_abs_error": 0.0
+          },
+          "seconds": 0.57411,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        },
+        {
+          "action": "inspect_image",
+          "args": {
+            "image": "panorama.png"
+          },
+          "note": "",
+          "observation": {
+            "file": "panorama.png",
+            "width": 2048,
+            "height": 2048,
+            "mode": "RGB",
+            "mean_luma": 58.98,
+            "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb"
+          },
+          "seconds": 0.05816,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        },
+        {
+          "action": "final",
+          "args": {},
+          "note": "",
+          "observation": {
+            "final": true
+          },
+          "seconds": 2e-05,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        }
+      ],
+      "answer": "檔名：panorama.png，尺寸：2048×2048，成功。",
+      "model_seconds": 7.725197499996284,
+      "tool_seconds": 1.1213411999633536,
+      "final": true
+    },
+    "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+    "exact_pixels": true,
+    "mae": 0.0,
+    "width": 2048,
+    "height": 2048,
+    "cache_key": "32edecf2bee06700c5059447d8fd5872cffcff1e2c6ef1e4903a67d9ea4d2d55"
+  },
+  "cold": {
+    "seconds": 5.566246500005946,
+    "cache_hit": false,
+    "executed_calls": 4,
+    "trace": {
+      "question": "取得 `blue-marble` 的公開照片，用 split_overlap 製作 left.png 和 right.png，再用 stitch_images 把兩張拼成 panorama.png。請用 inspect_image 查驗 panorama.png 的尺寸，回覆檔名、尺寸與成功與否。",
+      "trace": [
+        {
+          "action": "acquire_photo",
+          "args": {
+            "source": "blue-marble"
+          },
+          "note": "取得藍色地球-marble照片並存為source.png",
+          "observation": {
+            "file": "source.png",
+            "width": 2048,
+            "height": 2048,
+            "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/NASA_Earth_America_2002.jpg",
+            "credit": "NASA Goddard Space Flight Center",
+            "provenance": "verified_snapshot",
+            "original_sha256": "8f894b34149eca7be94d34edf0bd8ac19447ea7a4b9f124efd0130218f8b214e"
+          },
+          "seconds": 0.1853,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        },
+        {
+          "action": "split_overlap",
+          "args": {
+            "image": "source.png"
+          },
+          "note": "",
+          "observation": {
+            "left": {
+              "file": "left.png",
+              "width": 1331,
+              "height": 2048,
+              "sha256": "65adae1cb60cc6de54cc78b929812bfe52865ca892304e284a2a6c9158bf8d06"
+            },
+            "right": {
+              "file": "right.png",
+              "width": 1331,
+              "height": 2048,
+              "sha256": "d141f13a4bcff14e9d4bc49077ca545e7771126d4ad8741d0e1178ca8ce81313"
+            },
+            "overlap_px": 614
+          },
+          "seconds": 0.30195,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        },
+        {
+          "action": "stitch_images",
+          "args": {
+            "left": "left.png",
+            "right": "right.png",
+            "output": "panorama.png"
+          },
+          "note": "",
+          "observation": {
+            "file": "panorama.png",
+            "width": 2048,
+            "height": 2048,
+            "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+            "dx": 717,
+            "dy": 0,
+            "good_matches": 1711,
+            "inliers": 1696,
+            "overlap_width": 614,
+            "mean_overlap_abs_error": 0.0
+          },
+          "seconds": 0.55992,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        },
+        {
+          "action": "inspect_image",
+          "args": {
+            "image": "panorama.png"
+          },
+          "note": "",
+          "observation": {
+            "file": "panorama.png",
+            "width": 2048,
+            "height": 2048,
+            "mode": "RGB",
+            "mean_luma": 58.98,
+            "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb"
+          },
+          "seconds": 0.05768,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        },
+        {
+          "action": "final",
+          "args": {},
+          "note": "",
+          "observation": {
+            "final": true
+          },
+          "seconds": 2e-05,
+          "available": [
+            "inspect_image",
+            "split_overlap",
+            "stitch_images",
+            "crop_image",
+            "resize_image",
+            "adjust_contrast",
+            "annotate_image",
+            "describe_scene",
+            "acquire_photo",
+            "text_to_speech",
+            "speech_to_text",
+            "final"
+          ]
+        }
+      ],
+      "answer": "檔名：panorama.png，尺寸：2048×2048，成功。",
+      "model_seconds": 4.410411200020462,
+      "tool_seconds": 1.1048720999679063,
+      "final": true
+    },
+    "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+    "exact_pixels": true,
+    "mae": 0.0,
+    "width": 2048,
+    "height": 2048,
+    "cache_key": "32edecf2bee06700c5059447d8fd5872cffcff1e2c6ef1e4903a67d9ea4d2d55"
+  },
+  "warm": [
+    {
+      "seconds": 0.04087300001992844,
+      "cache_hit": true,
+      "executed_calls": 0,
+      "trace": {
+        "question": "取得 `blue-marble` 的公開照片，用 split_overlap 製作 left.png 和 right.png，再用 stitch_images 把兩張拼成 panorama.png。請用 inspect_image 查驗 panorama.png 的尺寸，回覆檔名、尺寸與成功與否。",
+        "trace": [
+          {
+            "action": "acquire_photo",
+            "args": {
+              "source": "blue-marble"
+            },
+            "note": "取得藍色地球-marble照片並存為source.png",
+            "observation": {
+              "file": "source.png",
+              "width": 2048,
+              "height": 2048,
+              "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+              "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/NASA_Earth_America_2002.jpg",
+              "credit": "NASA Goddard Space Flight Center",
+              "provenance": "verified_snapshot",
+              "original_sha256": "8f894b34149eca7be94d34edf0bd8ac19447ea7a4b9f124efd0130218f8b214e"
+            },
+            "seconds": 0.1853,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "split_overlap",
+            "args": {
+              "image": "source.png"
+            },
+            "note": "",
+            "observation": {
+              "left": {
+                "file": "left.png",
+                "width": 1331,
+                "height": 2048,
+                "sha256": "65adae1cb60cc6de54cc78b929812bfe52865ca892304e284a2a6c9158bf8d06"
+              },
+              "right": {
+                "file": "right.png",
+                "width": 1331,
+                "height": 2048,
+                "sha256": "d141f13a4bcff14e9d4bc49077ca545e7771126d4ad8741d0e1178ca8ce81313"
+              },
+              "overlap_px": 614
+            },
+            "seconds": 0.30195,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "stitch_images",
+            "args": {
+              "left": "left.png",
+              "right": "right.png",
+              "output": "panorama.png"
+            },
+            "note": "",
+            "observation": {
+              "file": "panorama.png",
+              "width": 2048,
+              "height": 2048,
+              "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+              "dx": 717,
+              "dy": 0,
+              "good_matches": 1711,
+              "inliers": 1696,
+              "overlap_width": 614,
+              "mean_overlap_abs_error": 0.0
+            },
+            "seconds": 0.55992,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "inspect_image",
+            "args": {
+              "image": "panorama.png"
+            },
+            "note": "",
+            "observation": {
+              "file": "panorama.png",
+              "width": 2048,
+              "height": 2048,
+              "mode": "RGB",
+              "mean_luma": 58.98,
+              "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb"
+            },
+            "seconds": 0.05768,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 2e-05,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          }
+        ],
+        "answer": "檔名：panorama.png，尺寸：2048×2048，成功。",
+        "model_seconds": 4.410411200020462,
+        "tool_seconds": 1.1048720999679063,
+        "final": true
+      },
+      "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+      "exact_pixels": true,
+      "mae": 0.0,
+      "width": 2048,
+      "height": 2048,
+      "cache_key": "32edecf2bee06700c5059447d8fd5872cffcff1e2c6ef1e4903a67d9ea4d2d55"
+    },
+    {
+      "seconds": 0.011930300010135397,
+      "cache_hit": true,
+      "executed_calls": 0,
+      "trace": {
+        "question": "取得 `blue-marble` 的公開照片，用 split_overlap 製作 left.png 和 right.png，再用 stitch_images 把兩張拼成 panorama.png。請用 inspect_image 查驗 panorama.png 的尺寸，回覆檔名、尺寸與成功與否。",
+        "trace": [
+          {
+            "action": "acquire_photo",
+            "args": {
+              "source": "blue-marble"
+            },
+            "note": "取得藍色地球-marble照片並存為source.png",
+            "observation": {
+              "file": "source.png",
+              "width": 2048,
+              "height": 2048,
+              "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+              "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/NASA_Earth_America_2002.jpg",
+              "credit": "NASA Goddard Space Flight Center",
+              "provenance": "verified_snapshot",
+              "original_sha256": "8f894b34149eca7be94d34edf0bd8ac19447ea7a4b9f124efd0130218f8b214e"
+            },
+            "seconds": 0.1853,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "split_overlap",
+            "args": {
+              "image": "source.png"
+            },
+            "note": "",
+            "observation": {
+              "left": {
+                "file": "left.png",
+                "width": 1331,
+                "height": 2048,
+                "sha256": "65adae1cb60cc6de54cc78b929812bfe52865ca892304e284a2a6c9158bf8d06"
+              },
+              "right": {
+                "file": "right.png",
+                "width": 1331,
+                "height": 2048,
+                "sha256": "d141f13a4bcff14e9d4bc49077ca545e7771126d4ad8741d0e1178ca8ce81313"
+              },
+              "overlap_px": 614
+            },
+            "seconds": 0.30195,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "stitch_images",
+            "args": {
+              "left": "left.png",
+              "right": "right.png",
+              "output": "panorama.png"
+            },
+            "note": "",
+            "observation": {
+              "file": "panorama.png",
+              "width": 2048,
+              "height": 2048,
+              "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+              "dx": 717,
+              "dy": 0,
+              "good_matches": 1711,
+              "inliers": 1696,
+              "overlap_width": 614,
+              "mean_overlap_abs_error": 0.0
+            },
+            "seconds": 0.55992,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "inspect_image",
+            "args": {
+              "image": "panorama.png"
+            },
+            "note": "",
+            "observation": {
+              "file": "panorama.png",
+              "width": 2048,
+              "height": 2048,
+              "mode": "RGB",
+              "mean_luma": 58.98,
+              "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb"
+            },
+            "seconds": 0.05768,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 2e-05,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          }
+        ],
+        "answer": "檔名：panorama.png，尺寸：2048×2048，成功。",
+        "model_seconds": 4.410411200020462,
+        "tool_seconds": 1.1048720999679063,
+        "final": true
+      },
+      "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+      "exact_pixels": true,
+      "mae": 0.0,
+      "width": 2048,
+      "height": 2048,
+      "cache_key": "32edecf2bee06700c5059447d8fd5872cffcff1e2c6ef1e4903a67d9ea4d2d55"
+    },
+    {
+      "seconds": 0.010273599997162819,
+      "cache_hit": true,
+      "executed_calls": 0,
+      "trace": {
+        "question": "取得 `blue-marble` 的公開照片，用 split_overlap 製作 left.png 和 right.png，再用 stitch_images 把兩張拼成 panorama.png。請用 inspect_image 查驗 panorama.png 的尺寸，回覆檔名、尺寸與成功與否。",
+        "trace": [
+          {
+            "action": "acquire_photo",
+            "args": {
+              "source": "blue-marble"
+            },
+            "note": "取得藍色地球-marble照片並存為source.png",
+            "observation": {
+              "file": "source.png",
+              "width": 2048,
+              "height": 2048,
+              "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+              "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/NASA_Earth_America_2002.jpg",
+              "credit": "NASA Goddard Space Flight Center",
+              "provenance": "verified_snapshot",
+              "original_sha256": "8f894b34149eca7be94d34edf0bd8ac19447ea7a4b9f124efd0130218f8b214e"
+            },
+            "seconds": 0.1853,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "split_overlap",
+            "args": {
+              "image": "source.png"
+            },
+            "note": "",
+            "observation": {
+              "left": {
+                "file": "left.png",
+                "width": 1331,
+                "height": 2048,
+                "sha256": "65adae1cb60cc6de54cc78b929812bfe52865ca892304e284a2a6c9158bf8d06"
+              },
+              "right": {
+                "file": "right.png",
+                "width": 1331,
+                "height": 2048,
+                "sha256": "d141f13a4bcff14e9d4bc49077ca545e7771126d4ad8741d0e1178ca8ce81313"
+              },
+              "overlap_px": 614
+            },
+            "seconds": 0.30195,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "stitch_images",
+            "args": {
+              "left": "left.png",
+              "right": "right.png",
+              "output": "panorama.png"
+            },
+            "note": "",
+            "observation": {
+              "file": "panorama.png",
+              "width": 2048,
+              "height": 2048,
+              "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+              "dx": 717,
+              "dy": 0,
+              "good_matches": 1711,
+              "inliers": 1696,
+              "overlap_width": 614,
+              "mean_overlap_abs_error": 0.0
+            },
+            "seconds": 0.55992,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "inspect_image",
+            "args": {
+              "image": "panorama.png"
+            },
+            "note": "",
+            "observation": {
+              "file": "panorama.png",
+              "width": 2048,
+              "height": 2048,
+              "mode": "RGB",
+              "mean_luma": 58.98,
+              "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb"
+            },
+            "seconds": 0.05768,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          },
+          {
+            "action": "final",
+            "args": {},
+            "note": "",
+            "observation": {
+              "final": true
+            },
+            "seconds": 2e-05,
+            "available": [
+              "inspect_image",
+              "split_overlap",
+              "stitch_images",
+              "crop_image",
+              "resize_image",
+              "adjust_contrast",
+              "annotate_image",
+              "describe_scene",
+              "acquire_photo",
+              "text_to_speech",
+              "speech_to_text",
+              "final"
+            ]
+          }
+        ],
+        "answer": "檔名：panorama.png，尺寸：2048×2048，成功。",
+        "model_seconds": 4.410411200020462,
+        "tool_seconds": 1.1048720999679063,
+        "final": true
+      },
+      "sha256": "8fd2ab25c17c07b03214d46e52344525c221d694e94dd1fef59930be944a52cb",
+      "exact_pixels": true,
+      "mae": 0.0,
+      "width": 2048,
+      "height": 2048,
+      "cache_key": "32edecf2bee06700c5059447d8fd5872cffcff1e2c6ef1e4903a67d9ea4d2d55"
+    }
+  ],
+  "warm_median_s": 0.011930300010135397,
+  "source": "same verified stored photo bytes"
+}

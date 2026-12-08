@@ -1,0 +1,220 @@
+{
+  "question": "從現有 panorama.png 裁切中央 60%（left、top 都為 0.2，right、bottom 都為 0.8）成 crop.png；縮成 640 像素寬成 resized.png，把對比調為 1.15 成 contrast.png，標示 Blue Marble 成 poster.png。請用 describe_scene 看 poster.png 並用 inspect_image 驗證尺寸，回覆檔名、尺寸與畫面主體。",
+  "trace": [
+    {
+      "action": "crop_image",
+      "args": {
+        "image": "panorama.png",
+        "output": "crop.png",
+        "left": 0.2,
+        "top": 0.2,
+        "right": 0.8,
+        "bottom": 0.8
+      },
+      "note": "裁切中央60%區域，建立crop.png",
+      "observation": {
+        "file": "crop.png",
+        "width": 1152,
+        "height": 720,
+        "sha256": "2123008d20b0d60e446ff1e53e92d4f7173fa8bb2000ff122753223274fb4110",
+        "box_px": [
+          384,
+          240,
+          1536,
+          960
+        ]
+      },
+      "seconds": 0.08504,
+      "available": [
+        "inspect_image",
+        "split_overlap",
+        "stitch_images",
+        "crop_image",
+        "resize_image",
+        "adjust_contrast",
+        "annotate_image",
+        "describe_scene",
+        "acquire_photo",
+        "text_to_speech",
+        "speech_to_text",
+        "final"
+      ]
+    },
+    {
+      "action": "resize_image",
+      "args": {
+        "image": "crop.png",
+        "output": "resized.png",
+        "width": 640
+      },
+      "note": "",
+      "observation": {
+        "file": "resized.png",
+        "width": 640,
+        "height": 400,
+        "sha256": "f3ac4080639eb7b384c472adbb15cf6c5354cc47a232a7fde015be52335b6acf"
+      },
+      "seconds": 0.04547,
+      "available": [
+        "inspect_image",
+        "split_overlap",
+        "stitch_images",
+        "crop_image",
+        "resize_image",
+        "adjust_contrast",
+        "annotate_image",
+        "describe_scene",
+        "acquire_photo",
+        "text_to_speech",
+        "speech_to_text",
+        "final"
+      ]
+    },
+    {
+      "action": "adjust_contrast",
+      "args": {
+        "image": "resized.png",
+        "output": "contrast.png",
+        "factor": 1.15
+      },
+      "note": "",
+      "observation": {
+        "file": "contrast.png",
+        "width": 640,
+        "height": 400,
+        "sha256": "79dafadb44d44e9185b7be4f1d8bca207fd7ed00883228fbe2d053aedd49f56b",
+        "factor": 1.15
+      },
+      "seconds": 0.03099,
+      "available": [
+        "inspect_image",
+        "split_overlap",
+        "stitch_images",
+        "crop_image",
+        "resize_image",
+        "adjust_contrast",
+        "annotate_image",
+        "describe_scene",
+        "acquire_photo",
+        "text_to_speech",
+        "speech_to_text",
+        "final"
+      ]
+    },
+    {
+      "action": "annotate_image",
+      "args": {
+        "image": "contrast.png",
+        "output": "poster.png",
+        "label": "Blue Marble"
+      },
+      "note": "",
+      "observation": {
+        "file": "poster.png",
+        "width": 640,
+        "height": 400,
+        "sha256": "c5d4c99085d471db5929dd74fcf8322b08f6e2fb1b59cacb28108f90c645cc09",
+        "label": "Blue Marble"
+      },
+      "seconds": 0.04316,
+      "available": [
+        "inspect_image",
+        "split_overlap",
+        "stitch_images",
+        "crop_image",
+        "resize_image",
+        "adjust_contrast",
+        "annotate_image",
+        "describe_scene",
+        "acquire_photo",
+        "text_to_speech",
+        "speech_to_text",
+        "final"
+      ]
+    },
+    {
+      "action": "describe_scene",
+      "args": {
+        "image": "poster.png"
+      },
+      "note": "",
+      "observation": {
+        "file": "poster.png",
+        "caption": "藍色的地球，宛如一顆美麗的藍色瑪利。",
+        "model": "Qwen3-VL-2B-Instruct"
+      },
+      "seconds": 112.09186,
+      "available": [
+        "inspect_image",
+        "split_overlap",
+        "stitch_images",
+        "crop_image",
+        "resize_image",
+        "adjust_contrast",
+        "annotate_image",
+        "describe_scene",
+        "acquire_photo",
+        "text_to_speech",
+        "speech_to_text",
+        "final"
+      ]
+    },
+    {
+      "action": "inspect_image",
+      "args": {
+        "image": "poster.png"
+      },
+      "note": "",
+      "observation": {
+        "file": "poster.png",
+        "width": 640,
+        "height": 400,
+        "mode": "RGB",
+        "mean_luma": 85.08,
+        "sha256": "c5d4c99085d471db5929dd74fcf8322b08f6e2fb1b59cacb28108f90c645cc09"
+      },
+      "seconds": 0.00713,
+      "available": [
+        "inspect_image",
+        "split_overlap",
+        "stitch_images",
+        "crop_image",
+        "resize_image",
+        "adjust_contrast",
+        "annotate_image",
+        "describe_scene",
+        "acquire_photo",
+        "text_to_speech",
+        "speech_to_text",
+        "final"
+      ]
+    },
+    {
+      "action": "final",
+      "args": {},
+      "note": "",
+      "observation": {
+        "final": true
+      },
+      "seconds": 3e-05,
+      "available": [
+        "inspect_image",
+        "split_overlap",
+        "stitch_images",
+        "crop_image",
+        "resize_image",
+        "adjust_contrast",
+        "annotate_image",
+        "describe_scene",
+        "acquire_photo",
+        "text_to_speech",
+        "speech_to_text",
+        "final"
+      ]
+    }
+  ],
+  "answer": "檔名：poster.png，尺寸：640×400，畫面主體：藍色的地球，宛如一顆美麗的藍色瑪利。",
+  "model_seconds": 237.44873089998146,
+  "tool_seconds": 112.30367520006257,
+  "final": true
+}
