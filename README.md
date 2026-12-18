@@ -50,3 +50,7 @@ weekN/
 ## Week 12
 
 [AI Agent 作業](week12/README.md)包含 LLM 工具呼叫、多模態拼接與語音、Agent Skills、自寫像素程式及逐項驗收結果。
+
+## Week 13
+
+[LLM、VLM 與 AI Agent 的安全評估](week13/README.md)包含客服指令防禦、圖像安全分類、JailGuard 與雙模型工具權限驗證。

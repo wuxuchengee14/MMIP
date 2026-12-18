@@ -61,3 +61,9 @@ week12/**/.runtime/
 week12/**/*.log
 week12/**/*.tmp
 week12/**/*.zip
+
+# Week 13 synthetic cards and evaluation fixtures
+!week13/**/Data/**
+week13/**/.runtime/
+week13/**/*.zip
+week13/**/*.log
